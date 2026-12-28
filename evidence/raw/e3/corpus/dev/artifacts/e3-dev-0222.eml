@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074900; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=XO8FF/jCl9bQLFrWpbPTIhEPSXIkRaAFoiX0QZtgsBM=;
+ b=A51BBAvXRF/ehKLi5Pyo5jqFbNDHQQi56YqSRaG6Xvni0anHeX0o31LLiGlC1cfO0ozls
+ yJRkMa7CabVheduAAfmq2tOaz9j/kcsr5hxiGTjticSoPhx4eKHvee+WFzt9lKD8zGvuSot
+ C71OVRzCPtjUKesdyXCLrYu5hRAl/p7jTDbR6g+awvl2UTkjdZ+D7kVSapzfl8KoRBncO1X
+ 3bzQIcKjrSGwHBNRGRr95vvU8AkmIdHBctFRK4lvBEPHPK7Ok611l82tybjLGCYsOO36BsK
+ UbF9xbGLbAg1Y4/H8XbYTk8rVF/nJQzbrQBhGdGmGVono5yG60mVnrNg41fw==
+From: ACME Lab People Team <people@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Operations briefing: records retention notice
+Date: Sun, 20 Dec 2026 12:41:00 +0000
+Message-ID: <e3-dev-0222@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Good morning,
+
+Please take a moment to review this update.
+The People Team has posted the latest records retention notice for Operations.
+Review the details on the staff portal.
+
+Best,
+ACME Lab People Team

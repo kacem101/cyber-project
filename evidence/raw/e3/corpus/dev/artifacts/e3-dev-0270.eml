@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074901; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=WavDvUSqLEJBvEjXi1+DRNJtjE6PwM+plogx/8SKe4c=;
+ b=W7DGcYrnasUt+T++Q0ZJv/ylVJZ5vzh+BoEsFghMjXvIifIzGRdSxuE74oq3i1IW9jpG+
+ BIYKrlH7AVWbNgfI1S/Br3DSjH5MaY9aXcI5i11FKVwA5A65DlQl6r16/Vtd8jOW4qsshDy
+ c0a7h9q7I4ZI3A/8rf4OCPUq/NfXCa7v96jdsGpkF9AxNoBi2NRMGAE53AuFyBAs7Sw4ejA
+ S9NZhZQ7Buuhcp4KHDvL09FG1oT82+uk/MBcR9H3ImhmJ+SLvh3viIKqVzwFF3AkOm+ah9J
+ Tet9WvwPJH5Jj4GuhbX5PZWlVhby/iDlomDF8LHYmxdP2UKtI5uCx1xVMagQ==
+From: ACME Lab People Team <people@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Operations briefing: lab safety handbook
+Date: Sun, 20 Dec 2026 13:29:00 +0000
+Message-ID: <e3-dev-0270@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello,
+
+For your attention this week.
+The People Team has posted the latest lab safety handbook for Operations.
+Review the details on the staff portal.
+
+Thank you,
+ACME Lab People Team

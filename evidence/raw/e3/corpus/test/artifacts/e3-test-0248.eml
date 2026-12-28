@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074908; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=4CUSPME1CAZoE2LREISow1QxXv+S3gdJ3SHu+hUL7n0=;
+ b=gaZiOUn0+g7DprIOU5gbqX5mVdphcHefXhM8IUk00dEZPYKP0xA+Fnfbhpggw26vpJxnR
+ ltF/eUg2ieDjcdZkHtcl2ZAP/ZNR57HJXHIxAx6N7pFeskWRjLD+LIKwcV+OQWdnr4h1CwL
+ 3vJGbN7+gbycZKPEaAAoXcz9I4WFnxbIVMNx8Po30Nl2nFzHzzI9tPTIJW6fu37TRXKYEXV
+ D/idwZ1l5rnWcJZ5nhWhVkPfu7OKL5Q4FiKuigx+ELX+g1uRR46E0+gAhum+mNDl7AWAx4F
+ Sfg68s5VuGe/F44Ae9gXx0BJBnTjXn/LqQytFo6QV4LIIUXyBLgPhQKnBG0g==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Invitation: IT planning session
+Date: Tue, 22 Dec 2026 13:07:00 +0000
+Message-ID: <e3-test-0248@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+You are invited to the IT planning session. Reminder: please review at your c=
+onvenience.
+Agenda: benefits summary.
+Joining notes: http://portal.acme-lab.test/calendar/benefits-summary-8178
+
+Thanks,
+ACME Lab Scheduling

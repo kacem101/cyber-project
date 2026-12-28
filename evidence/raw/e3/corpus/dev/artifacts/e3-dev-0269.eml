@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074901; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=UkZAlL331RTdcym/OrxA4inDaMl7mgUPBXh/8f5GOdc=;
+ b=LarVanlWPnfKmOe1Jc8Sg9q+BVQS47vH6nJYRd6m1qAbhxup4zTBFVV+h/z+yZuOuVe81
+ NV9azn+yd87eOhj/hzIOnsEzQ3WZJYvaw2hLfsUMHk/gRlToQtF4/FeWEf4Afrz7cCoOJZz
+ 5kIT7fTr7+pS+jpMOt0j6Ly+ciaECZZ5erm2EH2kYRNjfwUTdCT5KjJ0cZzva03fezvK822
+ rsGQal19G9r/FSsS+Pzg6wLKT04YN7FLsq3qit29btZZiw2fGXAHfrPH2utYXyoO1cP36vL
+ oaAErhbUW63kruT1bjPJcV6gZQ8STQASWLCZrNYKncLBvCeNYKBVVEe2tJBQ==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Invitation: IT planning session
+Date: Sun, 20 Dec 2026 13:28:00 +0000
+Message-ID: <e3-dev-0269@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello team,
+
+You are invited to the IT planning session. No immediate action is required.
+Agenda: expense guidelines.
+Joining notes: http://portal.acme-lab.test/calendar/expense-guidelines-1936
+
+Thank you,
+ACME Lab Scheduling

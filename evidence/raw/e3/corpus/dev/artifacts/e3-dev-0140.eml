@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=XYUuqb4jJFQpNaTa286OcaOiecQbHz+QwS+dyOshKyg=;
+ b=TRFO+0KFX8XhaVJdUIIMw1fTa7+3YhPESTTOVAkhkAnMFjFVuy2+4BqkE+ErG6BhiLHYb
+ 90e43gMDiZsHK68f7T+wAo919XhZyUN8OQOJ2jUgeZYDkPTf8ZGpENWily+WZ67Z6GlN9Eq
+ WsIy1sK/+xB7agV71F+eZcnQX8l3qf/NAaux+k4jJlmlZUPsGRc29q/cJWRJOcL9nEd3ZCy
+ SNbD748DzznrE91dfXUGuKZHJS0O1ou4cF27U/pMCrhMyiU0zVMTIGBdmVhinOZnowrhiKr
+ 6E+tY8PbaBpR04fWauOvB4+ZZKVblW3zBB+QDWWtmiAPlFCMkV/TtNru/CZg==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-980723
+Date: Sun, 20 Dec 2026 11:19:00 +0000
+Message-ID: <e3-dev-0140@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+No immediate action is required.
+Here is the summary for invoice PL-980723 covering the Travel account and the=
+ annual security awareness module.
+Online copy: http://billing.partner-lab.test/invoices/PL-980723
+
+Best,
+Partner Lab Billing

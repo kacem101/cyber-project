@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074900; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=46kUAJBsFHolHVMPcHnW1xZ0I1S69hbgN1ip5eJeM9U=;
+ b=mbNR/XHhkdk2qm/8XPnNZ2erbo8h0y2GDI7wylxjOfe94NvJ7wJcnWZkZlcw64UvhI8OW
+ 0AvNNQmFvCoGEAimxNMZ0Yg556ccS9osCcl6gQ0Hul+Sih+fMVX1ucRkjyTreMr4MlqffXO
+ 8TcN8HzGhiUtwrA+ItsWEvE91NVl4eYH1nOCIIB9y0/Cu3WovPn10YLLnZY01Bgl66O5msP
+ ump9ubO8Pv4ymnxTcMV2sey9q6ogQTUyjbLveEHDqRiyDLsk0YdT1BsoAkTQ6Xj9kv+vKCz
+ qYxHtGEZGX1Kq2WEUlnc4l3XqxWDjOBBSGn6VTK+wmUXfsFjATzXKpneLQIw==
+From: ACME Lab People Team <people@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Policy reminder: expense guidelines
+Date: Sun, 20 Dec 2026 12:25:00 +0000
+Message-ID: <e3-dev-0206@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+Please take a moment to review this update.
+The People Team has posted the latest expense guidelines for Travel.
+Review the details here: http://portal.acme-lab.test/policies/expense-guideli=
+nes-8795
+
+Best,
+ACME Lab People Team

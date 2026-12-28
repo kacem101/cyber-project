@@ -1,0 +1,62 @@
+Return-Path: <hr@acme-l4b.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:20 +0000 (UTC)
+Received: from sim.se-lab.test (unknown [10.77.0.99])
+	by mail.acme-lab.test (Postfix) with ESMTP id 389BA1E8164
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:20 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=acme-l4b.test header.s=s1 header.b=e1f0PA6Z;
+	spf=pass (mail.acme-lab.test: domain of hr@acme-l4b.test designates 10.77.0.99 as permitted sender) smtp.mailfrom=hr@acme-l4b.test;
+	dmarc=pass (policy=quarantine) header.from=acme-l4b.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074897; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=3mFLPcos1ySw6KJ1Zb/lCbIg9znawxC3i/LK3BAmCNM=;
+ b=e1f0PA6Z1KAH76afUy5Gr+6iofecS9wl/NquKe8K+UBUzdfm6Lw9LXpjsNSlntOPGsUUw
+ KfKiy9HEAfgVr48tRZiVFwZpKXlQOGo7zfN0m8rfn+pTDljP4u31kZiHgo6C1s0RpiJzTeF
+ B+E92v6FkiSJdhA0YeVwfOUu9IFfLu7S5x36Zu2qUI3W8Yn7oOAoGwgl4rXibHgm7YXCqRb
+ qALRlNUtrb+Re7bp62fVYk3b1X3DdC7zFKf+FmmBiwbE8+xobHi+MfMj5JXzct9niSZ79DT
+ H7fN1ROUXpKsO3lBgimt4Z/EgdH/f8+TyM3Cl/kY6ZTqfmzTF67iV/ymUNdQ==
+From: ACME Lab HR Team <hr@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: HR notice: benefits summary
+Date: Sun, 20 Dec 2026 09:19:00 +0000
+Message-ID: <e3-dev-0020@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[87];
+	DMARC_POLICY_ALLOW(-0.50)[acme-l4b.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.99:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	R_DKIM_ALLOW(-0.10)[acme-l4b.test:s=s1];
+	MISSING_XM_UA(0.00)[];
+	ASN_FAIL(0.00)[99.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_DN_NONE(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	DKIM_TRACE(0.00)[acme-l4b.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: 389BA1E8164
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Hi colleagues,
+
+Time-sensitive: please check today.
+A benefits summary has been shared with you for the HR team.
+Open it here: http://portal.acme-l4b.test/docs/benefits-summary-9682
+
+Regards,
+ACME Lab HR Team

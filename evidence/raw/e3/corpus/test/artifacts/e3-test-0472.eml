@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074911; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=sSAUYVcCDzASimOjkbrrZ6jAG1e+JeAhB+lzaRYkFHs=;
+ b=CenHXqhRewBi/CdJudUEH1pceM+j4dfhMo84X/xxjhwYwX6MGbzG5yFgk0f4UydmTP427
+ aTMOop9V62cStLQeIc3EUvlCefQKv18Jd/UrGHSi5XIsF5hPj68ogFIMq46Ik+fvOE38YRw
+ Ng1ovNwTi4AKHqLEXrjiltiY8BHXtBuqB1e3tl3+OO9eF/NVFyUU2JBHh4NFGqqNg8BGscm
+ 1tbxwWczI/p2LLxJiUQoOu4gNA8MP5GZbP0ZEXl4Pc4XdDv1yL45PLq5i3vv6374bPTGhKH
+ Ihc0tUESx1RHref8j3o5rMIQfuKye+LLdLb4VklzXaMlURRzBh9M/4JoWMaw==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Travel planning session
+Date: Tue, 22 Dec 2026 16:51:00 +0000
+Message-ID: <e3-test-0472@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+You are invited to the Travel planning session. Please take a moment to revie=
+w this update.
+Agenda: equipment return form.
+Joining notes: http://portal.acme-lab.test/calendar/equipment-return-form-7555
+
+Thanks,
+ACME Lab Scheduling

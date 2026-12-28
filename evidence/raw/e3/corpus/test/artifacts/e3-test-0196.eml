@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074907; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=A+dcXnbX5XVCR4AeHenlCzdKkLnXKZaoYUlM8wMdlIA=;
+ b=h7Pvd6Qxb9q5mWU8Y++jAMo8Z3nS+vpNg1Szy/7PBfzr5MocV65MKKMIWQv1dpM8ipn5h
+ 8a2t7fefNHKtBOigc4IokHfFas/C87cNKox4tlmgrMQTV1cBRSfz96UZbYgzE2cswno5lLb
+ nU310dRCiAhsm2yZcIQw7c5gJrvIHxthRopYNW7TA348FaScIau5/r3vbyiAQWCruRa+kXQ
+ U/vOTX+0o8aSwTt9quNMQGGn8RLiaZvF0CZIeb/RwRyjM1Of1NVJRWpV5NxXmYb/+2f6+Pl
+ DfGbnEtYkDoygX4Zb3/HrLcUXL6cwKZA1fej7rGkDSZe7zQ5MQ5j32lnYGWg==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Calendar note: Finance review
+Date: Tue, 22 Dec 2026 12:15:00 +0000
+Message-ID: <e3-test-0196@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+You are invited to the Finance planning session. No immediate action is requi=
+red.
+Agenda: benefits summary.
+Joining notes: http://portal.acme-lab.test/calendar/benefits-summary-2655
+
+Thanks,
+ACME Lab Scheduling

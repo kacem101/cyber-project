@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074908; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=USF9udBqueT1qE2axeGsJxp1/TSuMVrRnWG+MXeWffs=;
+ b=HgZKEifzvx3L/7Kr1YAj5rfMAcsbIUrG5uV2+Mbwyi6AZVyiy7+ApRZbILGvxWPzDoBcO
+ jU4R0nmHmXzY6Sz2leCPMtlZjaoe2X+i2Nzgjlv2MqpeZJbWpciLT0gEZnFpadePXUMHqxk
+ h4HZtBsUBYCesOkUIbDDj48odphhSQKiKAmPPElBzHjZVg3wboMcE6AmMc0plz6fTfT1dvm
+ xzmXjW2CwARWR/8A0/uSzxslxaVwPFVQR4Afkrv4NTgdorehx9mYS+ZWdmvKadP1DWZFamI
+ yjw8t5O3IoVyRCPlraoOKezHs0IIzLQ3DlVQJ2zLPXwciFnZSAFrYafRpN8Q==
+From: ACME Lab Payroll <payroll@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: Shared document: benefits summary
+Date: Tue, 22 Dec 2026 12:51:00 +0000
+Message-ID: <e3-test-0232@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello team,
+
+Please take a moment to review this update.
+A benefits summary has been shared with you for the Facilities team.
+Open it here: http://portal.acme-l4b.test/docs/benefits-summary-8674
+
+Thank you,
+ACME Lab Payroll

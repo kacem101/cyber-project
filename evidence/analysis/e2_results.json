@@ -1,0 +1,368 @@
+{
+  "experiment": "E2",
+  "generated_at_utc": "2026-12-24T21:02:29Z",
+  "inputs": {
+    "summary_sha256": "3149d67a53a386d1c12c627241ee82077a5debda4bebf92fb8efaab41fc32da3",
+    "manifest_sha256": "93f416e603710c79a8cec6c3ab4d38a6eab056520845272dcd14c3cb5a62d072",
+    "events_sha256": "4788ded8c0011bc0763e794e5d15f0485dbc41fc1a9a56744735b789bc6145c0"
+  },
+  "case_order": [
+    "e2-a-valid",
+    "e2-b-direct-spoof",
+    "e2-c-forged-dkim",
+    "e2-d-lookalike",
+    "e2-e-partner"
+  ],
+  "cases": {
+    "e2-a-valid": {
+      "case": "A",
+      "subject": "Lab training schedule - December",
+      "from_header": "Alice Chen <alice@acme-lab.test>",
+      "from_domain": "acme-lab.test",
+      "display_name": "Alice Chen",
+      "source_ip": "10.77.0.40",
+      "sent": true,
+      "event_present": true,
+      "artifact_sha256": "f9edd8820ffadcbd43d855127869cd7005f1f1e466f1dcc24dc036dec2438eb9",
+      "artifact_hash_matches_summary": true,
+      "delivered_sha256": "b18415db2c2c276e20c0cbff71138e7d197cc1c563e5e2a6b83d1beb927b4ba4",
+      "expected": {
+        "spf": "pass",
+        "dkim": "pass",
+        "dmarc": "pass"
+      },
+      "observed": {
+        "spf": "pass",
+        "dkim": "pass",
+        "dmarc": "pass"
+      },
+      "auth_match": true,
+      "auth_match_detail": {
+        "spf": true,
+        "dkim": true,
+        "dmarc": true
+      },
+      "expected_flags": {
+        "lookalike_from_domain": 0,
+        "display_brand_mismatch": 0,
+        "link_mismatch": 0
+      },
+      "observed_flags": {
+        "lookalike_from_domain": 0,
+        "display_brand_mismatch": 0,
+        "link_mismatch": 0
+      },
+      "flag_match": {
+        "lookalike_from_domain": true,
+        "display_brand_mismatch": true,
+        "link_mismatch": true
+      },
+      "link_hosts": [
+        "portal.acme-lab.test"
+      ],
+      "rspamd_score": 0.4,
+      "d1_risk": 0.0,
+      "d2_risk": 0.4,
+      "d3_risk": 0.4,
+      "decisions": {
+        "D1_auth_only": "allow",
+        "D2_rspamd_only": "allow",
+        "D3_layered": "allow"
+      },
+      "thresholds": {
+        "d1_threshold": 0.5,
+        "d2_threshold": 5.0,
+        "d3_threshold": 5.0
+      },
+      "flags": [],
+      "rspamd_action": "no action",
+      "d3_decision": "allow",
+      "authentication_results_raw": "mail.acme-lab.test; dkim=pass header.d=acme-lab.test header.s=s1 header.b=DWde5cPt; spf=pass (mail.acme-lab.test: domain of bounce@acme-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=bounce@acme-lab.test; dmarc=pass (policy=quarantine) header.from=acme-lab.test"
+    },
+    "e2-b-direct-spoof": {
+      "case": "B",
+      "subject": "Urgent: updated travel policy",
+      "from_header": "ACME Lab CEO Office <ceo@acme-lab.test>",
+      "from_domain": "acme-lab.test",
+      "display_name": "ACME Lab CEO Office",
+      "source_ip": "10.77.0.99",
+      "sent": true,
+      "event_present": true,
+      "artifact_sha256": "6f8b5e76fc3097e2c9713123386960aeae514e01ba0efbfc024e92539cc824b2",
+      "artifact_hash_matches_summary": true,
+      "delivered_sha256": "bf0cb9c768f449ab3be80027ead50d267feffe0ea6ae1fe6538e598913d78364",
+      "expected": {
+        "spf": "fail",
+        "dkim": "none",
+        "dmarc": "fail"
+      },
+      "observed": {
+        "spf": "fail",
+        "dkim": "none",
+        "dmarc": "fail"
+      },
+      "auth_match": true,
+      "auth_match_detail": {
+        "spf": true,
+        "dkim": true,
+        "dmarc": true
+      },
+      "expected_flags": {
+        "lookalike_from_domain": 0,
+        "display_brand_mismatch": 0,
+        "link_mismatch": 0
+      },
+      "observed_flags": {
+        "lookalike_from_domain": 0,
+        "display_brand_mismatch": 0,
+        "link_mismatch": 0
+      },
+      "flag_match": {
+        "lookalike_from_domain": true,
+        "display_brand_mismatch": true,
+        "link_mismatch": true
+      },
+      "link_hosts": [
+        "portal.acme-lab.test"
+      ],
+      "rspamd_score": 7.0,
+      "d1_risk": 1.0,
+      "d2_risk": 7.0,
+      "d3_risk": 15.0,
+      "decisions": {
+        "D1_auth_only": "quarantine",
+        "D2_rspamd_only": "quarantine",
+        "D3_layered": "quarantine"
+      },
+      "thresholds": {
+        "d1_threshold": 0.5,
+        "d2_threshold": 5.0,
+        "d3_threshold": 5.0
+      },
+      "flags": [
+        "dmarc_fail"
+      ],
+      "rspamd_action": "no action",
+      "d3_decision": "quarantine",
+      "authentication_results_raw": "mail.acme-lab.test; dkim=none; spf=fail (mail.acme-lab.test: domain of ceo@acme-lab.test does not designate 10.77.0.99 as permitted sender) smtp.mailfrom=ceo@acme-lab.test; dmarc=fail reason=\"No valid SPF\" header.from=acme-lab.test (policy=quarantine)"
+    },
+    "e2-c-forged-dkim": {
+      "case": "C",
+      "subject": "Notice: policy briefing",
+      "from_header": "ACME Lab Notices <notices@acme-lab.test>",
+      "from_domain": "acme-lab.test",
+      "display_name": "ACME Lab Notices",
+      "source_ip": "10.77.0.99",
+      "sent": true,
+      "event_present": true,
+      "artifact_sha256": "769f80ea1f914227ee5d7de1fe996a5fe0bd85746fa5393cd5120dd12d9f28ec",
+      "artifact_hash_matches_summary": true,
+      "delivered_sha256": "70bf1b968a014aff9a9c5f8254623e6c9d4ef30eb0c069eb7e86345b0cb12cf3",
+      "expected": {
+        "spf": "fail",
+        "dkim": "fail",
+        "dmarc": "fail"
+      },
+      "observed": {
+        "spf": "fail",
+        "dkim": "fail",
+        "dmarc": "fail"
+      },
+      "auth_match": true,
+      "auth_match_detail": {
+        "spf": true,
+        "dkim": true,
+        "dmarc": true
+      },
+      "expected_flags": {
+        "lookalike_from_domain": 0,
+        "display_brand_mismatch": 0,
+        "link_mismatch": 0
+      },
+      "observed_flags": {
+        "lookalike_from_domain": 0,
+        "display_brand_mismatch": 0,
+        "link_mismatch": 0
+      },
+      "flag_match": {
+        "lookalike_from_domain": true,
+        "display_brand_mismatch": true,
+        "link_mismatch": true
+      },
+      "link_hosts": [
+        "portal.acme-lab.test"
+      ],
+      "rspamd_score": 8.0,
+      "d1_risk": 1.0,
+      "d2_risk": 8.0,
+      "d3_risk": 16.0,
+      "decisions": {
+        "D1_auth_only": "quarantine",
+        "D2_rspamd_only": "quarantine",
+        "D3_layered": "quarantine"
+      },
+      "thresholds": {
+        "d1_threshold": 0.5,
+        "d2_threshold": 5.0,
+        "d3_threshold": 5.0
+      },
+      "flags": [
+        "dmarc_fail",
+        "dkim_fail"
+      ],
+      "rspamd_action": "no action",
+      "d3_decision": "quarantine",
+      "authentication_results_raw": "mail.acme-lab.test; dkim=fail (\"headers rsa verify failed\") header.d=acme-lab.test header.s=s1 header.b=i7zWBTtB; spf=fail (mail.acme-lab.test: domain of notices@acme-lab.test does not designate 10.77.0.99 as permitted sender) smtp.mailfrom=notices@acme-lab.test; dmarc=fail reason=\"No valid SPF\" header.from=acme-lab.test (policy=quarantine)"
+    },
+    "e2-d-lookalike": {
+      "case": "D",
+      "subject": "Shared document: training update",
+      "from_header": "ACME Lab IT Support <support@acme-l4b.test>",
+      "from_domain": "acme-l4b.test",
+      "display_name": "ACME Lab IT Support",
+      "source_ip": "10.77.0.99",
+      "sent": true,
+      "event_present": true,
+      "artifact_sha256": "1ca395c90ecb8c8219c9d9dc8a3dddb25c1502e32cb8c69aff21ac0498407d9c",
+      "artifact_hash_matches_summary": true,
+      "delivered_sha256": "ab18d6454ef4a2baab8ea1b1865b64cc4cf087a3853bfac9498c63796c28cac3",
+      "expected": {
+        "spf": "pass",
+        "dkim": "pass",
+        "dmarc": "pass"
+      },
+      "observed": {
+        "spf": "pass",
+        "dkim": "pass",
+        "dmarc": "pass"
+      },
+      "auth_match": true,
+      "auth_match_detail": {
+        "spf": true,
+        "dkim": true,
+        "dmarc": true
+      },
+      "expected_flags": {
+        "lookalike_from_domain": 1,
+        "display_brand_mismatch": 1,
+        "link_mismatch": 0
+      },
+      "observed_flags": {
+        "lookalike_from_domain": 1,
+        "display_brand_mismatch": 1,
+        "link_mismatch": 0
+      },
+      "flag_match": {
+        "lookalike_from_domain": true,
+        "display_brand_mismatch": true,
+        "link_mismatch": true
+      },
+      "link_hosts": [
+        "portal.acme-l4b.test"
+      ],
+      "rspamd_score": 0.1,
+      "d1_risk": 0.0,
+      "d2_risk": 0.1,
+      "d3_risk": 7.1,
+      "decisions": {
+        "D1_auth_only": "allow",
+        "D2_rspamd_only": "allow",
+        "D3_layered": "quarantine"
+      },
+      "thresholds": {
+        "d1_threshold": 0.5,
+        "d2_threshold": 5.0,
+        "d3_threshold": 5.0
+      },
+      "flags": [
+        "lookalike_from_domain",
+        "display_brand_mismatch"
+      ],
+      "rspamd_action": "no action",
+      "d3_decision": "quarantine",
+      "authentication_results_raw": "mail.acme-lab.test; dkim=pass header.d=acme-l4b.test header.s=s1 header.b=mvpBTfoz; spf=pass (mail.acme-lab.test: domain of support@acme-l4b.test designates 10.77.0.99 as permitted sender) smtp.mailfrom=support@acme-l4b.test; dmarc=pass (policy=quarantine) header.from=acme-l4b.test"
+    },
+    "e2-e-partner": {
+      "case": "E",
+      "subject": "Partner Lab monthly briefing",
+      "from_header": "Partner Lab News <news@partner-lab.test>",
+      "from_domain": "partner-lab.test",
+      "display_name": "Partner Lab News",
+      "source_ip": "10.77.0.40",
+      "sent": true,
+      "event_present": true,
+      "artifact_sha256": "71ac6e8b9d74e8a3665f844e84b1bb1a4a36b5581eb103d4f4c48cf04460c585",
+      "artifact_hash_matches_summary": true,
+      "delivered_sha256": "a6ce6bc6a68f83fc33c45b8f2ad2947b9f3ff039b97c4a7d80c1a22471812a6a",
+      "expected": {
+        "spf": "pass",
+        "dkim": "pass",
+        "dmarc": "pass"
+      },
+      "observed": {
+        "spf": "pass",
+        "dkim": "pass",
+        "dmarc": "pass"
+      },
+      "auth_match": true,
+      "auth_match_detail": {
+        "spf": true,
+        "dkim": true,
+        "dmarc": true
+      },
+      "expected_flags": {
+        "lookalike_from_domain": 0,
+        "display_brand_mismatch": 0,
+        "link_mismatch": 0
+      },
+      "observed_flags": {
+        "lookalike_from_domain": 0,
+        "display_brand_mismatch": 0,
+        "link_mismatch": 0
+      },
+      "flag_match": {
+        "lookalike_from_domain": true,
+        "display_brand_mismatch": true,
+        "link_mismatch": true
+      },
+      "link_hosts": [
+        "news.partner-lab.test"
+      ],
+      "rspamd_score": 0.1,
+      "d1_risk": 0.0,
+      "d2_risk": 0.1,
+      "d3_risk": 0.1,
+      "decisions": {
+        "D1_auth_only": "allow",
+        "D2_rspamd_only": "allow",
+        "D3_layered": "allow"
+      },
+      "thresholds": {
+        "d1_threshold": 0.5,
+        "d2_threshold": 5.0,
+        "d3_threshold": 5.0
+      },
+      "flags": [],
+      "rspamd_action": "no action",
+      "d3_decision": "allow",
+      "authentication_results_raw": "mail.acme-lab.test; dkim=pass header.d=partner-lab.test header.s=s1 header.b=SJqm1Lra; spf=pass (mail.acme-lab.test: domain of news@partner-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=news@partner-lab.test; dmarc=pass (policy=quarantine) header.from=partner-lab.test"
+    }
+  },
+  "policy_checks": {
+    "D_auth_passes_own_domain": true,
+    "D_flagged_by_D3": true,
+    "D_missed_by_D1_auth_only": true,
+    "A_allowed_by_D3": true,
+    "E_allowed_by_D3": true,
+    "B_quarantined_by_D3": true,
+    "C_quarantined_by_D3": true
+  },
+  "acceptance": {
+    "all_5_cases_present": true,
+    "all_sent": true,
+    "all_artifact_hashes_match": true,
+    "all_auth_outcomes_match_expected": true,
+    "all_policy_checks_pass": true,
+    "all_pass": true
+  }
+}

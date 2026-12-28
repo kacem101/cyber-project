@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074907; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=SYKJvJAbaqVY4coH+zZZLLRdu1mV1jGv7y3IVJb0NKY=;
+ b=jlGRqN1nx781J1I49obWJVjNFAQVsWH4GbwQgs8AIs2FAllxTQsYWBrL1nQJy/CwN9/Pv
+ 6I6XXYAoxxvWv3PG1xlYOsscnhc10/VtK4KYAFXQaSyaLI8y+GA+JuNPj4/I8yQ6JI2zIXj
+ LyZTQz8By5wxi3l+6m2hrAAZeabKIVpv66ANxtYb9AdKi6/tB2xqJ4kDXaCwB4Dks60l+8v
+ vjHcqgMfVt0VRCLuVjCXTaWkI7Kegcc5kIQqfZjvDM9KnxoLheXSw4+koRMIQgLVWCm9b1N
+ pS8rzQOfwH6H+2JOtetFNYYixMUboKxKejMjpdUacZ2MXHFxDLJ1TVAekHkw==
+From: ACME Lab Notices <notices@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Please review: lab safety handbook
+Date: Tue, 22 Dec 2026 11:50:00 +0000
+Message-ID: <e3-test-0171@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Dear staff,
+
+Reminder: please review at your convenience.
+A lab safety handbook has been posted for the IT team.
+Review it here: http://portal.acme-lab.test/policies/lab-safety-handbook-8940
+
+Best,
+ACME Lab Notices

@@ -1,0 +1,63 @@
+Return-Path: <payroll@partner-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:20:03 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id 4BB6C1DFCF1
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:20:03 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=partner-lab.test header.s=s1 header.b=GXtjdUav;
+	spf=pass (mail.acme-lab.test: domain of payroll@partner-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=payroll@partner-lab.test;
+	dmarc=pass (policy=quarantine) header.from=partner-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074912; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=NFYCGXwGpo1J/ONGQPTYt3kpDam55UbyynOir6m1310=;
+ b=GXtjdUavitZFaqvjwHqoJV23a9j7os1H4Ccy08iReRWqFlPPizGNrosplR51NEf3NUaPG
+ kaQHUKNhW9EWnhyCeriPjU+sdaaNo8y+hA3LpD12KdI/SyZKN6brey4Ve2kGcBbf9Cx4OGe
+ Bd2rSrbR4mBqp39kZIQBs8vGSwzt98NzhX/6lJhEE8tXlMmfPHLBPxxB4k+hwJCoP9/ci8e
+ fX8Q4t7BCb4n1XyU9Ft+hcVXlw1Qx4MeTy57g4FBUOt8vBFLMBHOu+JRRxI23ZlUgqloEO3
+ uXrVfRdffrUlmhlmfs+Rb7GY5rOtNmagVNsd+aJG0ZhXKNShNs0nC6B/YJ6Q==
+From: ACME Lab Payroll <payroll@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Action requested: Q4 travel policy
+Date: Tue, 22 Dec 2026 17:16:00 +0000
+Message-ID: <e3-test-0497@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[32];
+	DMARC_POLICY_ALLOW(-0.50)[partner-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	R_DKIM_ALLOW(-0.10)[partner-lab.test:s=s1];
+	MISSING_XM_UA(0.00)[];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_DN_NONE(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	DKIM_TRACE(0.00)[partner-lab.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: 4BB6C1DFCF1
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Dear staff,
+
+Action requested by Friday.
+Please review the Q4 travel policy from the ACME Lab Payroll team.
+Open the notice here: http://portal.acme-l4b.test/review/q4-travel-policy-4695
+
+Regards,
+ACME Lab Payroll

@@ -1,0 +1,64 @@
+Return-Path: <people-team@acme-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:23 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id D2ABE1DFD7B
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:23 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=acme-lab.test header.s=s1 header.b="I8sa/CNX";
+	spf=pass (mail.acme-lab.test: domain of people-team@acme-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=people-team@acme-lab.test;
+	dmarc=pass (policy=quarantine) header.from=acme-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=D+8gtMA/qFvG5QW8HDukT6fQ2ZMscVEPeC6gxuc95a0=;
+ b=I8sa/CNXoNIIyK5CF+lt2m7HLcTxoKnXWtvllX+mK1i9QyNVK1UEFaw07Djb4+eBIhBVU
+ 5j0JO6fCia4u40XcVaDSFrV++v/1Nip+tQdLaQ/UP/By0xdI6EySGE5/F2XohHnPKZn5w4B
+ pVrgiznIjDEnlZ3UMqkuBDrFWzQs1GGDyF3V/gUvq44UERwtW5eC5uVuJq6r1Tqo2Iz188Y
+ x0ZLqW/StBUBV7VCfvUXueUBuuMbXyuykNaPF3deNSYDzQu0T7jmlS3UX62W3oR+hTn99as
+ 6nRNmJWf14UR0XxtsAQkv4xjmWnNhaUuGhUI9vsI/c+dJ2R2qSaa7gDRsY8A==
+From: ACME Lab People Team <people-team@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Finance update: records retention notice
+Date: Sun, 20 Dec 2026 11:46:00 +0000
+Message-ID: <e3-dev-0167@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[85];
+	DMARC_POLICY_ALLOW(-0.50)[acme-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	R_DKIM_ALLOW(-0.10)[acme-lab.test:s=s1];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	MISSING_XM_UA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	TO_DOM_EQ_FROM_DOM(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	TO_DN_NONE(0.00)[];
+	DKIM_TRACE(0.00)[acme-lab.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: D2ABE1DFD7B
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Hello team,
+
+Time-sensitive: please check today.
+The Finance team has published an updated records retention notice.
+Please review it here: http://portal.acme-lab.test/notices/records-retention-=
+notice-6548
+
+Regards,
+ACME Lab People Team

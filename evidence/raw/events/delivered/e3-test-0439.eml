@@ -1,0 +1,54 @@
+Return-Path: <it-support@acme-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:57 +0000 (UTC)
+Received: from sim.se-lab.test (unknown [10.77.0.99])
+	by mail.acme-lab.test (Postfix) with ESMTP id 365931DFCF1
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:57 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=none;
+	spf=fail (mail.acme-lab.test: domain of it-support@acme-lab.test does not designate 10.77.0.99 as permitted sender) smtp.mailfrom=it-support@acme-lab.test;
+	dmarc=fail reason="No valid SPF" header.from=acme-lab.test (policy=quarantine)
+From: ACME Lab IT Support <it-support@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Updated winter closure plan for IT
+Date: Tue, 22 Dec 2026 16:18:00 +0000
+Message-ID: <e3-test-0439@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+X-Spam-Status: No, score=7.00
+X-Spamd-Result: default: False [7.00 / 999.00];
+	VIOLATED_DIRECT_SPF(3.50)[];
+	DMARC_POLICY_QUARANTINE(1.50)[acme-lab.test : No valid SPF,acme-lab.test : No valid DKIM,quarantine];
+	R_SPF_FAIL(1.00)[-all:c];
+	DATE_IN_PAST(1.00)[33];
+	ONCE_RECEIVED(0.10)[];
+	MIME_GOOD(-0.10)[text/plain];
+	MIME_TRACE(0.00)[0:+];
+	MISSING_XM_UA(0.00)[];
+	ASN_FAIL(0.00)[99.0.77.10.asn.rspamd.com:server fail];
+	FROM_HAS_DN(0.00)[];
+	ARC_NA(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	R_DKIM_NA(0.00)[];
+	TO_DN_NONE(0.00)[];
+	TO_DOM_EQ_FROM_DOM(0.00)[];
+	RCPT_COUNT_ONE(0.00)[1];
+	RCVD_COUNT_ZERO(0.00)[0]
+X-Rspamd-Action: no action
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: 365931DFCF1
+X-Spamd-Bar: +++++++
+X-Spam-Level: *******
+
+Hello,
+
+No immediate action is required.
+Please review the updated winter closure plan for the IT team.
+The notice is available on the staff portal.
+
+Best,
+ACME Lab IT Support

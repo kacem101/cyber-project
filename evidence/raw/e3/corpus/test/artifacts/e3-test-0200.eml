@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074907; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=L1buvOTsi5OQY9ZAjLCpjo0V5Wj4kBxOM+5KVq9zoUA=;
+ b=lCyF6zRVB/a2JbMrsVlfselZW+a4nMpVeiI9c5TeQGsLv7aEsEke3ZSg0xWBQYE5SQysU
+ LDw82/Du06mAiwf54R67nwi3g/j5q1Fp86COhc8vM45ZfFNACKgoRwX+8aqzY8NP1u3EL4L
+ B4DleqFUpKuPQu89paZ1HIUXcHfSjE8/mjL09nU2qk1pr+h9Tthmb4DtzlVbvSZV85VX0Tr
+ X2HI9tpPR/oszo67lMlULOJ4ImOJGM5jtzwBEOp6KncNCRzjweW9aUbAErdbLG9/rTaRxlE
+ qcA6m8qHRBUB/UBnZdMIQ0JB/AQm2Q3W7kx2gJLPK8N7gt7OaYpK1Zj0afaw==
+From: ACME Lab People Team <people@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Updated equipment return form
+Date: Tue, 22 Dec 2026 12:19:00 +0000
+Message-ID: <e3-test-0200@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Good morning,
+
+Time-sensitive: please check today.
+The People Team has posted the latest equipment return form for HR.
+Review the details on the staff portal.
+
+Thanks,
+ACME Lab People Team

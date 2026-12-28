@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074900; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=AdQufIlJDuAa4PVn0BuErMy6e4AKGWiLUHW4EnUy/jk=;
+ b=Del7OoPkiiC6XsO3ACCMEcGT4p3imrJYruQffU0I54tuzxwB42lJezt8MzzTmNEpG5w9m
+ GXXBe/G90XvZ+hVJNpNSq4rT0OHusV4Q2TBHtz4VsXJC21DlD78hEfTUDo5b0ApO3+J9tv0
+ pEtTP2gfqZikKsj6KuXd/QOkd+QgYyqzTwSqyvms9PTBlUhudYw2d2prlbc0NFJAmwV1Sjb
+ MpDTH4PL7z3Eb3U34IcFL4mYzfQmGIH4dNSl2E6d50qihOG/Jpx4qnw6elrUtcEZsP/v0mW
+ CCsQPzTDPpT1x2C5YSvn1fsws5W7Ri3PWSiLZpPJ14h6E1V324+WjO10zPRg==
+From: ACME Lab IT Support <support@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: Review requested: workshop schedule
+Date: Sun, 20 Dec 2026 12:10:00 +0000
+Message-ID: <e3-dev-0191@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Dear staff,
+
+No immediate action is required.
+A workshop schedule has been shared with you for the Research team.
+Open it here: http://portal.acme-l4b.test/docs/workshop-schedule-9190
+
+Best,
+ACME Lab IT Support

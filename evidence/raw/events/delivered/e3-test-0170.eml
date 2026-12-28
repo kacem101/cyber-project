@@ -1,0 +1,64 @@
+Return-Path: <payroll@partner-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:50 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id B71681DFCF1
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:50 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=partner-lab.test header.s=s1 header.b=U9INZ8tK;
+	spf=pass (mail.acme-lab.test: domain of payroll@partner-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=payroll@partner-lab.test;
+	dmarc=pass (policy=quarantine) header.from=partner-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074907; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=CXxJD0u6NZtcRMrE+1xiVjloI710r+em2XfkI9ahqns=;
+ b=U9INZ8tKZHG7MDj6XKW3OJU5iGQPWKJjq2en1SU4/cdFHlCk9DlVMHIhvnfLA5Svp1K3K
+ OgdwLK8/yRwjvdl3Mr9sFVTRRQQccM9/nN7Ajw/C3kd5nIlIyrYFBFdScZ7gQDKZeF4v+TR
+ lP+9JCjWIOHVH6oLHe/XnrLTT7U4iXX/Cc/DoY7TX19iNT3F+B4PU3hVw3rlGDASR8xHTN8
+ Avm93jXmf3qfe/k1nAr62BHqVkO7fEW+5Bke048y/KQWI5WrMuiu59QeQQyLtHdkFDi/Luh
+ TRXFZPtVSkDnVwbtHzctrwDGDUoXMVorM+jNAyBnt+NIhv+tMIkNVkTWdjYg==
+From: ACME Lab Payroll <payroll@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Procurement notice: workshop schedule
+Date: Tue, 22 Dec 2026 11:49:00 +0000
+Message-ID: <e3-test-0170@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[37];
+	DMARC_POLICY_ALLOW(-0.50)[partner-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	R_DKIM_ALLOW(-0.10)[partner-lab.test:s=s1];
+	MISSING_XM_UA(0.00)[];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_DN_NONE(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	DKIM_TRACE(0.00)[partner-lab.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: B71681DFCF1
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Good morning,
+
+Please take a moment to review this update.
+Please review the workshop schedule from the ACME Lab Payroll team.
+Open the notice here: http://portal.acme-l4b.test/review/workshop-schedule-25=
+74
+
+Thanks,
+ACME Lab Payroll

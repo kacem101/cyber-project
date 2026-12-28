@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074908; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=TU3rAs+ZO5NxdtC+z9Dmna+gsegfXm8yACy2ISvlxhA=;
+ b=lfdbXhle/1myn408eP/3s02rt/V/vCQbKr74uFWdZsksPhmIH4qES1Vsn6ExDUF8MgJfi
+ y1bOGgyyPqyceRanF14w6mdpjGhV6pplvYhIvg0HtuMM6ZqyI74yDr4E7pqzFfdyRLNtwUC
+ Tyym2r6A0Dxv7R4EYQw6urq7AcALZX9ad0m6PVa2yD3V0Q9qo2c1eoF/7BxkVAi11ufwXzg
+ Tea67HlbpKb9OYfPeiVCyYbnrzY/Z8BOU9oUcj2Ke1gDRsNCAAwKTUflCf/3dC+K+6nI4YL
+ OABf2lP/IXZk67scZf4CECsj8bqMK42lO1htKUXFUNnMEDZDOvchwfMzmYLg==
+From: ACME Lab IT Desk <it-desk@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Finance update: equipment return form
+Date: Tue, 22 Dec 2026 13:26:00 +0000
+Message-ID: <e3-test-0267@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+No immediate action is required.
+The Finance team has published an updated equipment return form.
+Please review it here: http://portal.acme-lab.test/notices/equipment-return-f=
+orm-7694
+
+Best,
+ACME Lab IT Desk

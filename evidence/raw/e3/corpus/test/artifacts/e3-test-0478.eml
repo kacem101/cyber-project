@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074911; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=2YPPtZVzRE52NvYTbL2flXwgEEqwgzuShlrqTBCxQl8=;
+ b=S3Y1oSfrjztG6nv1dnC9w8kzvq9GobDMqpdgEc7LfY+D/3he/iZn9y1kJ1pthpZ2GWxsr
+ MB3+QgNzMQW4V+92A/TuEmd9fhgXxzRbV8dLwSG0iTPp5W5fbgTf7jIKTKUeaC5JeGoyzx2
+ TX36DvFvrTPTz12eZXZ2EZnbmMg2e15azgxELLDDKlgWQFFb88C6w5Sxo/eBv1nFvXS3RBS
+ iMOXDa2tH8SwiaJzxjeCJXraCkorBsOj4ZcPQ01fGtLZpalOKGIk/aO/TA6Ws/R3A/shS1m
+ cO3fOfmYrpfeTNKS0NfJoRjVMjex1pM0IC6L+LlXplK4VBPXcKrZsvfn3wvQ==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Calendar note: IT review
+Date: Tue, 22 Dec 2026 16:57:00 +0000
+Message-ID: <e3-test-0478@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+You are invited to the IT planning session. Please take a moment to review th=
+is update.
+Agenda: Q4 travel policy.
+Joining notes: http://portal.acme-lab.test/calendar/q4-travel-policy-8279
+
+Thank you,
+ACME Lab Scheduling

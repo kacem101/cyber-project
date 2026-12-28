@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074897; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=De0150MKWlPvTOo+x5AJld9Qm0pCYiH1rqspRNMkQG0=;
+ b=f06CemMnSjl69NADZ5LzIUhSMjDZ+u0yvkRV6hr+ODXz9x9vCzby0Faa1jg1x9hwgSkpu
+ L6qhAbBPuL2RQP9ujUy4LchWRpnlHG3qi2zAFmXadhPnmvGxYytU+KXfqhGfG6TVlcgA+aF
+ g3HbD0A8mAqmTJvF6g9LjNXIxsJEhOts4Pc13XKErEMQgoQi/ItXcCd0CsKS6OoR/FcBR76
+ 3bY7bLlTS5GI+zWUj34tLOKAok4mJXIXbX3GlIoVTC+a419mTcllu7T//rOSK38ioNM3mBO
+ g2iYq90PHyLpg40hU0f4HdfiQ3e5fzMiTADoY4ePirp3IjWrX7SqcALxlieg==
+From: ACME Lab HR Team <hr@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: Review requested: workshop schedule
+Date: Sun, 20 Dec 2026 09:53:00 +0000
+Message-ID: <e3-dev-0054@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello team,
+
+Action requested by Friday.
+A workshop schedule has been shared with you for the Research team.
+Open it here: http://portal.acme-l4b.test/docs/workshop-schedule-2963
+
+Thanks,
+ACME Lab HR Team

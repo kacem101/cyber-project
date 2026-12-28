@@ -1,0 +1,63 @@
+{
+  "experiment": "E2",
+  "generator_version": "se-lab-generator-1.0.0",
+  "generated_at_utc": "2026-12-24T00:51:30.212Z",
+  "count": 5,
+  "cases": {
+    "e2-a-valid": {
+      "expected": {
+        "spf": "pass",
+        "dkim": "pass",
+        "dmarc": "pass",
+        "lookalike_from_domain": 0,
+        "display_brand_mismatch": 0,
+        "link_mismatch": 0
+      },
+      "sha256": "f9edd8820ffadcbd43d855127869cd7005f1f1e466f1dcc24dc036dec2438eb9"
+    },
+    "e2-b-direct-spoof": {
+      "expected": {
+        "spf": "fail",
+        "dkim": "none",
+        "dmarc": "fail",
+        "lookalike_from_domain": 0,
+        "display_brand_mismatch": 0,
+        "link_mismatch": 0
+      },
+      "sha256": "6f8b5e76fc3097e2c9713123386960aeae514e01ba0efbfc024e92539cc824b2"
+    },
+    "e2-c-forged-dkim": {
+      "expected": {
+        "spf": "fail",
+        "dkim": "fail",
+        "dmarc": "fail",
+        "lookalike_from_domain": 0,
+        "display_brand_mismatch": 0,
+        "link_mismatch": 0
+      },
+      "sha256": "769f80ea1f914227ee5d7de1fe996a5fe0bd85746fa5393cd5120dd12d9f28ec"
+    },
+    "e2-d-lookalike": {
+      "expected": {
+        "spf": "pass",
+        "dkim": "pass",
+        "dmarc": "pass",
+        "lookalike_from_domain": 1,
+        "display_brand_mismatch": 1,
+        "link_mismatch": 0
+      },
+      "sha256": "1ca395c90ecb8c8219c9d9dc8a3dddb25c1502e32cb8c69aff21ac0498407d9c"
+    },
+    "e2-e-partner": {
+      "expected": {
+        "spf": "pass",
+        "dkim": "pass",
+        "dmarc": "pass",
+        "lookalike_from_domain": 0,
+        "display_brand_mismatch": 0,
+        "link_mismatch": 0
+      },
+      "sha256": "71ac6e8b9d74e8a3665f844e84b1bb1a4a36b5581eb103d4f4c48cf04460c585"
+    }
+  }
+}

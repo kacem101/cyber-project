@@ -1,0 +1,11 @@
+{
+  "experiment": "E6-live",
+  "generator_version": "se-lab-generator-1.0.0",
+  "generated_at_utc": "2026-12-24T01:45:05.723Z",
+  "total": 8,
+  "label_counts": {
+    "ham": 2,
+    "phish": 6
+  },
+  "manifest_sha256": "5b8039e87e23dcfe048ae3f0d44dcaac8b7d0bf6e3e222988e1c7ddeca2df31e"
+}

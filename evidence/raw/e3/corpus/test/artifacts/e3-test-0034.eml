@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074904; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=h6M8TV8t0LhFwSrPUNGEVR8gABf9grF2bRM7g0I7BqQ=;
+ b=lTEEnslqFO9Vyles/v1fJVmI637NuNJvjsh+k9zLEXnWNMdjS7Gco1ZRfavDk9eeeFowV
+ I/rBx6nOaZtlO42KFpuxVMX2vuiMRdjSe58z6hobJwAXmQul0Ce+WHTGhpdv6a0GFgm3JaZ
+ SubPXnO6uJHBbkA5mK6PzdKVwQ/bvNr5ZZNP27TPDXPuTRhZ2Jpt3Eek4gDJgYyNvMPKMZ7
+ dwUHVyztozKxr6uQwkdlhsgPIpKHuyfwKBzJbpedseAc361PNgi7zjxmzRSy8FNsAZL6JWs
+ mqonIb975KA1NahtHJ6+t2C3aJTUs3WSLg6eG1WvCBn4/oTrZbWtgFsjGK8A==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-666692
+Date: Tue, 22 Dec 2026 09:33:00 +0000
+Message-ID: <e3-test-0034@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+No immediate action is required.
+Here is the summary for invoice PL-666692 covering the IT account and the exp=
+ense guidelines.
+Online copy: http://billing.partner-lab.test/invoices/PL-666692
+
+Thanks,
+Partner Lab Billing

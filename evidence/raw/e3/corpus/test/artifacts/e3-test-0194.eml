@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074907; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=yUeoGs5sD0DD8JzbNa7yxYRXI6oHfr9ChhM4xYUEp7A=;
+ b=dj8ws/2u2f8uk9lkD1GQ/89J8/bTrFFwCj+b5J04OQ9BvSVHkbSE37Zvrgg/HF+dKc6SB
+ rbSyPvMEuVtsxj1XO/HBROiuKIv7yh8+wb6OCJ75DejdZ/B/fB3YkvecD7/VFTPHOpXevyl
+ LW5yXFmj8jryj+k37UvqHLO9a3Z8Ifgzqja3gUkci5toBkFqigWko988S+OEAhm6dPTgzTW
+ VwuiO9g8vKJFJcbZPmWJCo2kuS3YPkL1iABMjHfAv5bKFXK7CInZijc0D/Ws5SVodgg+iFK
+ OD/KVDOfLCtbIVwCBgFAYpPWjTYgQQKhlyQBbR+o+FjuR5ZsRxSlOPT+BDuA==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-734423
+Date: Tue, 22 Dec 2026 12:13:00 +0000
+Message-ID: <e3-test-0194@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Please check at your convenience.
+Here is the summary for invoice PL-734423 covering the IT account and the ven=
+dor onboarding checklist.
+Online copy: http://billing.partner-lab.test/invoices/PL-734423
+
+Thank you,
+Partner Lab Billing

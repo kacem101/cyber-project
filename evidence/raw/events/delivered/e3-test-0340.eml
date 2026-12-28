@@ -1,0 +1,64 @@
+Return-Path: <billing@partner-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:57 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id E150F1DFCF1
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:57 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=partner-lab.test header.s=s1 header.b=dyequ7ek;
+	spf=pass (mail.acme-lab.test: domain of billing@partner-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=billing@partner-lab.test;
+	dmarc=pass (policy=quarantine) header.from=partner-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=ytEijyK8IFsJSPNBqUXtzHKFXhnlerp2IeTa+frLlBU=;
+ b=dyequ7ekyRNJf9zNvHDpQiR47x+BjSR4+3dQEFR5/JtCGMthP9Sb1P45vGyXNHMWNSJAT
+ GT/gglws0dp23q/dgNfegRgBigRC+8g2y4KAg5Z1H/luh9FihEcYYk5H4AwQu8EPXSh5AwD
+ YMJZLndNOzxjw1U5KUOfHjOVIig8uRZZ8ZONxBGR/JFm+cBQkvZmMGP+xsnjV0qi84MDsp5
+ SVjp05zdKB2VjxIheGfIRVDOlrrOjighKY2hBS8ST1MqRCKiNetBhj4sU6r+hiQcJwNdRyA
+ j6+XP4TIHv7rdc+INtOTyRb+cNnHtIkx5j+4EvhMEoXMJe72+eAK9YQEvITg==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-429444
+Date: Tue, 22 Dec 2026 14:39:00 +0000
+Message-ID: <e3-test-0340@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[34];
+	DMARC_POLICY_ALLOW(-0.50)[partner-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	R_DKIM_ALLOW(-0.10)[partner-lab.test:s=s1];
+	MISSING_XM_UA(0.00)[];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_DN_NONE(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	DKIM_TRACE(0.00)[partner-lab.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: E150F1DFCF1
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Dear staff,
+
+Please review before Friday.
+Here is the summary for invoice PL-429444 covering the Facilities account and=
+ the lab safety handbook.
+Online copy: http://billing.partner-lab.test/invoices/PL-429444
+
+Thank you,
+Partner Lab Billing

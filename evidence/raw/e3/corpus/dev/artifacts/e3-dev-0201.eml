@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074900; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=0O5QiS5ZGEudY1SpY8vmWQKAlpc/JxEi3W0g4EDhcWo=;
+ b=GDzAhXxVw+pIIwhgX6/WZqzroAMEGyTqsGbpLo9mKNgwmv89XrpO644kCaolW10qVgICf
+ UoWFsd56OthMIjEVH6SAjHY0YLCe1R9Dn4PKW/6xjTItbx253GxAT4bx6nSiftPjNrMqA/5
+ O1KWVBdAAYjoDk/Pei1SYbwlAYwrhFZrGTus0PHsXb32d6N3BzBnxPLASWVSOu4yzKdLdJ0
+ TpFWbUb00968fHTZRl3zi0+3tMxIJec9ix/Dd69+fiJMavSKqLYgPpxI2wOjIQI8FyC7+IB
+ DFvGa5LZt8CK0fNkjpO3wwR8zI7IJP4+3KnZgcTPiHPqMgsfCFx7LX1cBQ3g==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-202137
+Date: Sun, 20 Dec 2026 12:20:00 +0000
+Message-ID: <e3-dev-0201@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+Please check at your convenience.
+Here is the summary for invoice PL-202137 covering the IT account and the ben=
+efits summary.
+Online copy: http://billing.partner-lab.test/invoices/PL-202137
+
+Regards,
+Partner Lab Billing

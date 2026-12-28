@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074908; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=T3eqKEwkXrVcWxbzlZmyhnJU9byERCfgVAiQKDzWowk=;
+ b=LOUz8NJ58WenJ2cGQsVzCz8OBOYw7POw/7xU/+61hcIFk+JThHskM/wqwPvqpno7wIWaB
+ PMhcsqws2jxomWFXQ5H9Fj/LSw9EpnA+eLqkhmikmEPrhTjZn+0ShW6wptadn9azsDIJW+8
+ 8QPCG/VuVA71Qss1SVKPIPOFF7lopiwbx1nCCsNr0J/YZp7R/yUw8kDCclR71TEGgKC9SgL
+ t+SFP7+xtl/VBbHascpQdHZ1Fk0bR/G4jSEDT5PnpPL8mclEWElABEkN7Ad6I1eFAazcP1k
+ VIqypS26QfDv4lca496GoDbEFdFwdVkMJkUWyhw7fK0JzsnmwvUbR7THTRZA==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab briefing: innovation grants
+Date: Tue, 22 Dec 2026 13:37:00 +0000
+Message-ID: <e3-test-0278@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+This week's highlight is now online.
+This month's Partner Lab briefing covers the innovation grants and the worksh=
+op schedule.
+Read the full briefing: http://partner-lab.test/updates/workshop-schedule-7701
+
+Regards,
+Partner Lab News

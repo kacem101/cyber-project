@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074898; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=mTkurez/Q3phCOQIbgleU11kDaMf/EVZa/kmxHXq8qk=;
+ b=gLM4u70sbK9ZoZQP5PiyseDCqcMtGUTurEESeQKde9iD6ECdRluJ/r9iGsTPtq34rkTVI
+ teqtoNWnFDmnAp9SwkkELDDOIUTEw+rM5ul6cMtWAIseQzj7wgmM0reE2Jk/fM3junip7zf
+ gBhTUSwRAySbH/VKaB/8Qec0c3n/B7+Wz5v6HCpniy12UKvkW+Ff26H7eHmcjKcvzPGvFGT
+ Uthzt0A68mOzNnB5q7+7TUpKXSfP31EmjtGABF6j7qB8o/3tHIn4VaK9jo5Fl+WMB6JnX0/
+ l/WNz2qYLx1J4MxWdqzXgcRqH06N1HTBorPK/xFP5ByruPs5Z/Z5iAUS+FBg==
+From: ACME Lab People Team <people@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Policy reminder: winter closure plan
+Date: Sun, 20 Dec 2026 10:25:00 +0000
+Message-ID: <e3-dev-0086@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+Please review before end of day.
+The People Team has posted the latest winter closure plan for Operations.
+Review the details here: http://portal.acme-lab.test/policies/winter-closure-=
+plan-8547
+
+Best,
+ACME Lab People Team

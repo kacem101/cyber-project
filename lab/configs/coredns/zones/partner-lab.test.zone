@@ -1,0 +1,16 @@
+$ORIGIN partner-lab.test.
+$TTL 60
+@ IN SOA ns1.partner-lab.test. hostmaster.partner-lab.test. ( 2026122401 3600 600 86400 60 )
+@ IN NS ns1.partner-lab.test.
+ns1 IN A 10.77.0.53
+@ IN MX 10 mail.partner-lab.test.
+mail IN A 10.77.0.25
+portal IN A 10.77.0.80
+news IN A 10.77.0.80
+billing IN A 10.77.0.80
+@ IN TXT "v=spf1 ip4:10.77.0.40 -all"
+s1._domainkey IN TXT ( "v=DKIM1; k=rsa; p="
+    "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnuVGWtdYnEaeey58q1FuoxijkZaQLrfVTAZtqhH4QhA70qBW0Z6wcBEIUUBpnYHZcgUQnsFpIENo0LA9bTGssEvf7TZfK3DmZTM32xTyAeruQEMPecKx9RLoRBbxoe4KuB0rw+dN"
+    "LDEuX2bHu1Ra94ncLEbWCpHdDYpikcCoOBwZrUvQ8Ui6GkBp7tQHzg/NJgUIZncCDRkeMttszv5T0L4g5rHLneNpSYn7BpJFBc+Y6wnaIw818BoLcx3lhh1qCuqAzFsMPyNLu0wz8gFfaeEFiPAsH7iJ5qxdxV/VbqYty1Oo8r8plGje67U0"
+    "LquLEmIpJeV0P0O1PappxgyYvwIDAQAB" )
+_dmarc IN TXT "v=DMARC1; p=quarantine; rua=mailto:dmarc-reports@partner-lab.test; adkim=s; aspf=s; pct=100"

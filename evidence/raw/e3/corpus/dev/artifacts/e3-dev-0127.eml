@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=qKskqF1hTARn4sLmGLWqa9fgndvqG1rBegbyH90ghug=;
+ b=j4DW/OQLClv8UpL7D/e7DtEeMkP0SMH+AfF6LxNoagpdh5xe+8s02u8rTq0zbtt4X6vHU
+ KlzBfRC4jgzhH2tReX0MMFx35pQdzeYcXTWJq7ivaEC3qE4GHAh6Q7K4V9hZQAqCBl8D5r5
+ ucEwrw3y2Wl2iyGmNFIznaypfKQNNLbFgMOJtRXC5+LXQuPxbt4fLNFJc9Q69WABnr9l1yz
+ sWP0jcgUDguuF8aAip+rcXaTIpSQrHQt3kd+JFomSh6DAQ1MableQg+SeKe/3Vu2mXO9lMv
+ ZqDThELHAL6uKyMBzILFtOa6RgCi66+HqtWrYq0bLduy8NIugKZ98708hqCA==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-262730
+Date: Sun, 20 Dec 2026 11:06:00 +0000
+Message-ID: <e3-dev-0127@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Please review before Friday.
+Here is the summary for invoice PL-262730 covering the Operations account and=
+ the vendor onboarding checklist.
+Online copy: http://billing.partner-lab.test/invoices/PL-262730
+
+Regards,
+Partner Lab Billing

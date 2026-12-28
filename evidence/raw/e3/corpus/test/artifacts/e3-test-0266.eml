@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074908; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=OWtd8wiFkYfROxES6M9M6R3RVzoh6icSFnYv/r3Jf6M=;
+ b=pYGGA9FQpcIyi5J5kstmuv+uE4iws71HGWF/pfF/il2+szpESyIdifcNKL5xFkJXho8Je
+ dW44h20We4x92+khYBFiEvGr/lfVjUenTpTr+HPuhD/oF2875WR+MS/AbQTQopYPfWUyZJg
+ g2vTpowg6az7cJ62S8r3+yFt0/h6SpGvGt5pYIqHPApZWqUWXTd4WBu1Eg7xpmVrKU8u9Pf
+ lUMufCVd+l9QilygPIbtwnkbXL58JxlPK5ZOZ65mQ3dWJqPV3pvWB7TzbgSufuAn9c7D07c
+ jyqgF+QKC0eGg6fzhlWdkkYsvRLWBmeMXU8ArHxFOjawMMEL5/8P0bPWa5uQ==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Calendar note: Procurement review
+Date: Tue, 22 Dec 2026 13:25:00 +0000
+Message-ID: <e3-test-0266@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+You are invited to the Procurement planning session. No immediate action is r=
+equired.
+Agenda: vendor onboarding checklist.
+Joining notes: http://portal.acme-lab.test/calendar/vendor-onboarding-checkli=
+st-6307
+
+Best,
+ACME Lab Scheduling

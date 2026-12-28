@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=BC1wNZqSPhZ8Dx17g7tLNjyW35M+yDEukGkgPRtZkuw=;
+ b=FV2PV5bFciqdTXAAg9QI3lRD7BEfxGwmq5LVWGyDEPnmBH9szeVhbcfcm77y9+Eu/4wYQ
+ CRCO7+Gk8d2Oyga/xgF3XCKdVTHUGXF7vX9XH6gG4srTxNiGS4uewSB/ZasdJv6fJUS/Ozr
+ TiEScGqals7Copz4Upr2njtKv1w35yKq1FC2gbsFSnooXxkGY66LIArFAjFtqx2eIEToIrU
+ sYFTtHMMI+MBZik8JHJstYhX7/vJP7WF/UsdatE3siRzi0vz8udYTL/zV427oBMIAT49JCX
+ ho18PjwwxLAKc1wrWbpnz+0y0myIEY4h73pKb7hOIi9Q2e4b9wY+aMeKf9iQ==
+From: ACME Lab HR Team <people@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Action requested: Q4 travel policy
+Date: Sun, 20 Dec 2026 11:29:00 +0000
+Message-ID: <e3-dev-0150@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Dear staff,
+
+No immediate action is required.
+Please review the Q4 travel policy from the ACME Lab HR team.
+Open the notice here: http://portal.acme-l4b.test/review/q4-travel-policy-5332
+
+Thank you,
+ACME Lab HR Team

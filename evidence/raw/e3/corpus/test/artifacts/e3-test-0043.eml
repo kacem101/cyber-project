@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074904; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=bShjElCZDCPORIwwOf3ptQJh0EYhNWGcdgHOAI7FNrw=;
+ b=R8oY/2iLBFq+YTJF9Cq8eB637wEFfbgE5G0lqObzZsnaxFhOvlodaKjAQpO2A9zYIsAPm
+ Z80lyjkJvHlljKr4gSnEedJnpY3HWCAvE2GtfeWFeaOmj6UsMJpSrS1r0vkAJ6i94jlhAfN
+ m5D/ktZRyuXPR75MhgBR3NfWJqLcjGGUd39oBlxTK/v22v+BWmBltiqKZ9OpQefhCN/3Yvq
+ o0ZaAYxo5JpyXhm8JFeUzJF23+MIeGmtzduNgz4E8qWce2DTH/vzIFvMI36KNdsHd5bB/OX
+ Qt3M21qA8ti6gNV19jTvvaQz72rnhM7XCN0CkXEC76nYsNhkybGVs35OsLMA==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Calendar note: HR review
+Date: Tue, 22 Dec 2026 09:42:00 +0000
+Message-ID: <e3-test-0043@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Dear staff,
+
+You are invited to the HR planning session. Action requested by Friday.
+Agenda: Q4 travel policy.
+Joining notes: http://portal.acme-lab.test/calendar/q4-travel-policy-2666
+
+Regards,
+ACME Lab Scheduling

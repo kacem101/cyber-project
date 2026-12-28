@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074905; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=ATlmcG6xvxoLqOFr/i5IA4DvUd7Ygqr92UXqQu4rJfQ=;
+ b=WNb+OYgasDSUHoEAZZdbbdv3Yh2ZoMmJ4GVZI/AxQRUv1XxceUSHLoaOG2ss1iQfUy5yK
+ nszlPAS+7VFMHpk59RhLPBIdqSKqlHRfxK4l4mkAP9erXinCMLcVajLzgqZCa/Vv+Os2AkQ
+ O1+34GsOptri8DnP4Vwz9mCMDQLseO1gEeSIqPZXTIGhqB0+gTbxbQEaIIRT1LXOAd5KmxY
+ H5Itz0gMeeemaMUZq+oVSjETFDxuCyA7dVrBmMHCVKa/lCs6Fcqrnd4AIbeefZj2tHxdMdz
+ qDkcnBe7QXJs9EN/z9iInayJ4kXKeI24Sb4KVlXQzJ0i/cQ6ElWiHXFROOfQ==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Billing update PL-616335 - Finance
+Date: Tue, 22 Dec 2026 10:08:00 +0000
+Message-ID: <e3-test-0069@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+No immediate action is required.
+Here is the summary for invoice PL-616335 covering the Finance account and th=
+e vendor onboarding checklist.
+Online copy: http://billing.partner-lab.test/invoices/PL-616335
+
+Thank you,
+Partner Lab Billing

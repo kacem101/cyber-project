@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074901; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=igchJOCk0cYnKHJB8DQvhYQB9otSBpwr1QwCsL2gJ/k=;
+ b=dtN7K9VN6XQ9bctyRVVQEigsFpMpuKPhwg2xL0m3eIno/ELnEy0K5U/CGkd5i/4JlIgEd
+ sAdOs58H3pVQ9GutSuz1nKwJoySNm/J3rBWZSwq58GK54cVN1GL0MJC5FiuB8DItMZSMUlb
+ 8/1T9kxkzI3TqSKkf2WrhxLAtLJjXqCvrP8BnT1rpBbKgMsB+4vb+nmVvjN0EZuNW2EqBT7
+ Hz2yhJwbfaTllLSpRMDuImZ2zpYDraPsOOFYBk9nXQ3uRvrc1Q4uLn6mV/cl5We+SE+Z+6m
+ lbIaq5cvDE6VszhC7AM1y0x5snVOtO8TSw5U/Q4AwQ3vEwCUv6XhkB3mjgHQ==
+From: ACME Lab Operations <operations@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Notice: annual security awareness module
+Date: Sun, 20 Dec 2026 13:10:00 +0000
+Message-ID: <e3-dev-0251@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Please review before end of day.
+The Travel team has published an updated annual security awareness module.
+Please review it here: http://portal.acme-lab.test/notices/annual-security-aw=
+areness-module-2268
+
+Regards,
+ACME Lab Operations

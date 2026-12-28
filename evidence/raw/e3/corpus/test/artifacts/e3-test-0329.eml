@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=xPNTonF9G6iWoNmtkcKxtIG3BCaTJRPtxkuLyGVPLkI=;
+ b=OOXzpUWlH4a3xZoJUutXoWO4fqvHtLdqGLKHQy4NC4Z20D7BiA1gLNrPymybhbDiVqpXb
+ kaRQbDoIh5iGmK6l42SltzPzRky1yj7k9e9TdU3JhS32ceGqg/H9dP9S9fbN998KmjNxNJk
+ 4Q8tRMw8pELNYWQu/zC43u0kv2GQ3oCHJCHm7eGs7zKeNp6jSBf6vAuUx3AfGB/0sBPv4NX
+ YpLhnwdGrWpwVxlAoQ9v8L41s+cIH3r3gsvo5DmsMEuGmGd8+fL0vMM2SXhJkWbJe2b2uX9
+ +oebqWANi6Roipo/7Pf7Gvv5LQ2M0r6Km8bfP3OAtwYuxjwnhdeOWjWStyXw==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Billing update PL-108921 - Operations
+Date: Tue, 22 Dec 2026 14:28:00 +0000
+Message-ID: <e3-test-0329@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+No immediate action is required.
+Here is the summary for invoice PL-108921 covering the Operations account and=
+ the winter closure plan.
+A printed copy will follow.
+
+Thanks,
+Partner Lab Billing

@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074897; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=NUpFxsrymt9S2Zv2ghUHYf1313UyGUQR+7IjPwBgKqs=;
+ b=aQUOR7+H9ZmA85M5SR3Aq64c8DwokbxDRod4LeWmQ1CEjkRFo7wGp0JDaIEgJuz0wNtkI
+ q0cqcN7NAK8rxb48FpwppgztLsiSRbU81z0qabGPGEXonXkwe9yEbGr+tNP/fKXMZL0oCXQ
+ LMu0gQf6nZicHh5brmRjrEO6VTIs4eiAGtRw1Uf9t8BFfTtjHOFQRKLywAJ6v5t5Sl0x/EO
+ KTm33wzW1F96YPCLnLygZm547v3qZo7sDp5Y9uL90GlZh3hiD0uu8MHxljcVmOW3rL3Jdpd
+ gO3kHkMI/wI3P/sj+N4BoqeAV574j5HW+eR8/xjFb004AFch36LOywwqLNYA==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab news - spring collaboration
+Date: Sun, 20 Dec 2026 09:29:00 +0000
+Message-ID: <e3-dev-0030@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+This week's highlight is now online.
+This month's Partner Lab briefing covers the spring collaboration and the Q4 =
+travel policy.
+Read the full briefing: http://partner-lab.test/updates/q4-travel-policy-8035
+
+Regards,
+Partner Lab News

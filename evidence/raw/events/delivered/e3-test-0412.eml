@@ -1,0 +1,65 @@
+Return-Path: <notices@acme-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:56 +0000 (UTC)
+Received: from sim.se-lab.test (unknown [10.77.0.99])
+	by mail.acme-lab.test (Postfix) with ESMTP id A1E711DFCF1
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:56 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=fail ("headers rsa verify failed") header.d=acme-lab.test header.s=s1 header.b=Ewp5Svih;
+	spf=fail (mail.acme-lab.test: domain of notices@acme-lab.test does not designate 10.77.0.99 as permitted sender) smtp.mailfrom=notices@acme-lab.test;
+	dmarc=fail reason="No valid SPF" header.from=acme-lab.test (policy=quarantine)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074910; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=jBX6NYaVGAvmXNn16h8NjvVTbE18TCh1ybir6ZBOVds=;
+ b=Ewp5SvihKhI9OzUn7t+lUNNUFL1ZJPYRvyeOSBOm0yJNQCn6HZnhy/v8AF4apZBo1y/Wf
+ hXprRTlcmizO741WxSC5BGDrRGOPSV9XXc4CDSIBHrRY7mIVnnusT8eWCF1OjoOKL4GxTCt
+ SodVKm0q7YIVDhV/DLdgBuzonMrzyOa9rbjmSUdzzPHvK9Kbmqsrdie9Zdzw5WORIgD4XZY
+ 7SYv7TbJDbuoAO8ky8pLqiewV8yj0/wedpQkNAJj5bp94U0RteNUeOesE+/Ne+5/b6+aZCG
+ 3zQQPlEvL+s9mwPD+HPMTJZ32DNk7dgOH4GeHN9arfTLVpaFYvYP+MgbwoAw==
+From: ACME Lab Notices <notices@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Please review: equipment return form
+Date: Tue, 22 Dec 2026 15:51:00 +0000
+Message-ID: <e3-test-0412@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+X-Spam-Status: No, score=8.00
+X-Spamd-Result: default: False [8.00 / 999.00];
+	VIOLATED_DIRECT_SPF(3.50)[];
+	DMARC_POLICY_QUARANTINE(1.50)[acme-lab.test : No valid SPF,quarantine];
+	DATE_IN_PAST(1.00)[33];
+	R_SPF_FAIL(1.00)[-all:c];
+	R_DKIM_REJECT(1.00)[acme-lab.test:s=s1];
+	ONCE_RECEIVED(0.10)[];
+	MIME_GOOD(-0.10)[text/plain];
+	TO_DN_NONE(0.00)[];
+	MIME_TRACE(0.00)[0:+];
+	ASN_FAIL(0.00)[99.0.77.10.asn.rspamd.com:server fail];
+	RCPT_COUNT_ONE(0.00)[1];
+	FROM_HAS_DN(0.00)[];
+	MISSING_XM_UA(0.00)[];
+	ARC_NA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	FROM_EQ_ENVFROM(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	TO_DOM_EQ_FROM_DOM(0.00)[];
+	DKIM_TRACE(0.00)[acme-lab.test:-]
+X-Rspamd-Action: no action
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: A1E711DFCF1
+X-Spamd-Bar: ++++++++
+X-Spam-Level: ********
+
+Hello,
+
+Please review before end of day.
+A equipment return form has been posted for the IT team.
+Review it here: http://portal.acme-lab.test/policies/equipment-return-form-58=
+04
+
+Best,
+ACME Lab Notices

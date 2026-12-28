@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074905; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=ei/5xtBSut2mLFN8/PzcRQ87kr4D16GOdc+8nxsPGpY=;
+ b=LGQNKamCD5aAcLTJvySqEq/7Zy/PBJw85ECJnuz1kUuOINY4K/cJ6870dkEoxg6ec/96P
+ ugBxH1RQ+NBDISsikQGmqZAXh/TkF5q7QCQgczVFpKNnUwr6fuOopn9fIBQ8w+ZVTyo2Y/E
+ fvi5HbYTXXwlYF5yOxZ7YGLUwJFXUoVtVM45281AU1cIBrdS2Hv8HkiwgHcfpexy5IPTEM9
+ hNlW5FqioTWgiCLsfg3UmrbA5r+gp4mcylvjIrIV+uU9c8RpjBqXDakVZ2hL6UBWZ+J4+OM
+ oztgKVP8F19kt22rdjRg4hW76o1MgI3hM6cCISChHteulYSVN5DSeoFeg74w==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab briefing: spring collaboration
+Date: Tue, 22 Dec 2026 10:19:00 +0000
+Message-ID: <e3-test-0080@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+This week's highlight is now online.
+This month's Partner Lab briefing covers the spring collaboration and the equ=
+ipment return form.
+Read the full briefing: http://news.partner-lab.test/briefing/equipment-retur=
+n-form-3519
+
+Regards,
+Partner Lab News

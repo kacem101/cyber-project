@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074903; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=h4U8zqBq52I7J/48AHfEVMu85YcSi7V4BWAZxLt5Le8=;
+ b=BZgjheNjg4Cp8FHr3ZEwb2j9gmGV2lOxeIq0/dAVXRcs9fTSCRez0IaqxpS6WyJ6lZOIX
+ 9EvAO4VVmbdtC2myEsmgiZHX7j2gl1F2iCz9YrItLAQHqhx3yHvgqhptEoTkW9KYXifUP4W
+ FodE8zweyjSSUEhD4EE8RJoniPVPyzvVG3ir0KfGQ0VOHX6W1wg7kJYrVHgyH67dSfDTw84
+ 7dNsyFQsZnQKfvP9Wdmr1GzPQVNPrXnEgdoq6R4ntc/lAv9aNO8l+N9LB+Ca6rCft3DaTrH
+ eylqoNOMbCtHfRWUc5KC9+6tu/m+7TuWJvp25YZupjmg2TBm4kOGrEbb8aVg==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Facilities planning session
+Date: Sun, 20 Dec 2026 13:47:00 +0000
+Message-ID: <e3-dev-0288@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+You are invited to the Facilities planning session. Please take a moment to r=
+eview this update.
+Agenda: records retention notice.
+Joining notes: http://portal.acme-lab.test/calendar/records-retention-notice-=
+1022
+
+Best,
+ACME Lab Scheduling

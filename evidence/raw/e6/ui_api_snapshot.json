@@ -1,0 +1,629 @@
+{
+  "captured_at_utc": "2026-12-24T13:08:14Z",
+  "alertmanager_alerts": [
+    {
+      "annotations": {
+        "description": "At least one email_event with phase=live and lookalike_from_domain=1 arrived in the last minute.",
+        "summary": "Live lab email event with look-alike from-domain detected"
+      },
+      "endsAt": "2026-12-24T13:11:02.787Z",
+      "fingerprint": "028e5ee8425a2667",
+      "receivers": [
+        {
+          "name": "responder-webhook"
+        }
+      ],
+      "startsAt": "2026-12-24T13:07:02.787Z",
+      "status": {
+        "inhibitedBy": [],
+        "silencedBy": [],
+        "state": "active"
+      },
+      "updatedAt": "2026-12-24T13:07:05.215Z",
+      "generatorURL": "/explore?left={\"queries\":[%7B%22expr%22%3A%22%28sum%28count_over_time%28%7Bjob%3D%5C%22se-lab%5C%22%2C+event_type%3D%5C%22email_event%5C%22%2C+phase%3D%5C%22live%5C%22%7D+%7C+json+%7C+lookalike_from_domain%3D%3D1%5B1m%5D%29%29+%5Cu003e+0%29%22%2C%22queryType%22%3A%22range%22%7D]}",
+      "labels": {
+        "alertname": "LiveLookalikeDomain",
+        "loop": "e6",
+        "severity": "high"
+      }
+    },
+    {
+      "annotations": {
+        "description": "At least one email_event with phase=live and dmarc != pass arrived in the last minute.",
+        "summary": "Live lab email event with DMARC non-pass detected"
+      },
+      "endsAt": "2026-12-24T13:11:02.787Z",
+      "fingerprint": "a107a7b0e6e6c00d",
+      "receivers": [
+        {
+          "name": "responder-webhook"
+        }
+      ],
+      "startsAt": "2026-12-24T13:07:02.787Z",
+      "status": {
+        "inhibitedBy": [],
+        "silencedBy": [],
+        "state": "active"
+      },
+      "updatedAt": "2026-12-24T13:07:04.909Z",
+      "generatorURL": "/explore?left={\"queries\":[%7B%22expr%22%3A%22%28sum%28count_over_time%28%7Bjob%3D%5C%22se-lab%5C%22%2C+event_type%3D%5C%22email_event%5C%22%2C+phase%3D%5C%22live%5C%22%7D+%7C+json+%7C+dmarc%21%3D%5C%22pass%5C%22%5B1m%5D%29%29+%5Cu003e+0%29%22%2C%22queryType%22%3A%22range%22%7D]}",
+      "labels": {
+        "alertname": "LiveDmarcFailure",
+        "loop": "e6",
+        "severity": "high"
+      }
+    }
+  ],
+  "responder_actions": {
+    "actions": [
+      {
+        "event_type": "action_event",
+        "experiment": "E6",
+        "phase": "live",
+        "alert": "LiveDmarcFailure",
+        "alert_instance": null,
+        "indicator_type": "source_ip",
+        "indicator": "10.77.0.99",
+        "artifact_ids": [
+          "e6-live-02",
+          "e6-live-04",
+          "e6-live-07"
+        ],
+        "matched_event_count": 3,
+        "webhook_received_at_utc": "2026-12-24T01:45:48.893Z",
+        "action_started_at_utc": "2026-12-24T01:45:49.812Z",
+        "quarantine_requested_at_utc": "2026-12-24T01:45:54.064Z",
+        "action_verified_at_utc": "2026-12-24T01:45:55.414Z",
+        "timestamp_utc": "2026-12-24T01:45:55.414Z",
+        "first_live_event_utc": "2026-12-24T01:45:24.766Z",
+        "enforcement_post_status": 201,
+        "enforcement_post_response": {
+          "quarantined": true,
+          "created": true,
+          "record": {
+            "indicator_type": "source_ip",
+            "indicator": "10.77.0.99",
+            "alert": "LiveDmarcFailure",
+            "artifacts": [
+              "e6-live-02",
+              "e6-live-04",
+              "e6-live-07"
+            ],
+            "quarantined_at_utc": "2026-12-24T01:45:54.414Z",
+            "last_seen_at_utc": "2026-12-24T01:45:54.414Z",
+            "first_live_event_utc": "2026-12-24T01:45:24.766Z",
+            "requested_at_utc": "2026-12-24T01:45:54.064Z",
+            "times_requested": 1,
+            "quarantined": true,
+            "enforcement_mode": "simulated-in-cluster-blocklist"
+          }
+        },
+        "enforcement_check_status": 200,
+        "enforcement_check_response": {
+          "indicator_type": "source_ip",
+          "indicator": "10.77.0.99",
+          "quarantined": true,
+          "record": {
+            "indicator_type": "source_ip",
+            "indicator": "10.77.0.99",
+            "alert": "LiveDmarcFailure",
+            "artifacts": [
+              "e6-live-02",
+              "e6-live-04",
+              "e6-live-07"
+            ],
+            "quarantined_at_utc": "2026-12-24T01:45:54.414Z",
+            "last_seen_at_utc": "2026-12-24T01:45:54.414Z",
+            "first_live_event_utc": "2026-12-24T01:45:24.766Z",
+            "requested_at_utc": "2026-12-24T01:45:54.064Z",
+            "times_requested": 1,
+            "quarantined": true,
+            "enforcement_mode": "simulated-in-cluster-blocklist"
+          },
+          "checked_at_utc": "2026-12-24T01:45:55.411Z"
+        },
+        "verified": true,
+        "latency_webhook_to_verified_ms": 6521.0,
+        "latency_first_live_event_to_verified_ms": 30648.0,
+        "source": "responder"
+      },
+      {
+        "event_type": "action_event",
+        "experiment": "E6",
+        "phase": "live",
+        "alert": "LiveLookalikeDomain",
+        "alert_instance": null,
+        "indicator_type": "lookalike_domain",
+        "indicator": "acme-l4b.test",
+        "artifact_ids": [
+          "e6-live-03",
+          "e6-live-08"
+        ],
+        "matched_event_count": 2,
+        "webhook_received_at_utc": "2026-12-24T01:45:48.892Z",
+        "action_started_at_utc": "2026-12-24T01:45:49.865Z",
+        "quarantine_requested_at_utc": "2026-12-24T01:45:53.947Z",
+        "action_verified_at_utc": "2026-12-24T01:45:55.497Z",
+        "timestamp_utc": "2026-12-24T01:45:55.497Z",
+        "first_live_event_utc": "2026-12-24T01:45:24.766Z",
+        "enforcement_post_status": 201,
+        "enforcement_post_response": {
+          "quarantined": true,
+          "created": true,
+          "record": {
+            "indicator_type": "lookalike_domain",
+            "indicator": "acme-l4b.test",
+            "alert": "LiveLookalikeDomain",
+            "artifacts": [
+              "e6-live-03",
+              "e6-live-08"
+            ],
+            "quarantined_at_utc": "2026-12-24T01:45:54.416Z",
+            "last_seen_at_utc": "2026-12-24T01:45:54.416Z",
+            "first_live_event_utc": "2026-12-24T01:45:24.766Z",
+            "requested_at_utc": "2026-12-24T01:45:53.947Z",
+            "times_requested": 1,
+            "quarantined": true,
+            "enforcement_mode": "simulated-in-cluster-blocklist"
+          }
+        },
+        "enforcement_check_status": 200,
+        "enforcement_check_response": {
+          "indicator_type": "lookalike_domain",
+          "indicator": "acme-l4b.test",
+          "quarantined": true,
+          "record": {
+            "indicator_type": "lookalike_domain",
+            "indicator": "acme-l4b.test",
+            "alert": "LiveLookalikeDomain",
+            "artifacts": [
+              "e6-live-03",
+              "e6-live-08"
+            ],
+            "quarantined_at_utc": "2026-12-24T01:45:54.416Z",
+            "last_seen_at_utc": "2026-12-24T01:45:54.416Z",
+            "first_live_event_utc": "2026-12-24T01:45:24.766Z",
+            "requested_at_utc": "2026-12-24T01:45:53.947Z",
+            "times_requested": 1,
+            "quarantined": true,
+            "enforcement_mode": "simulated-in-cluster-blocklist"
+          },
+          "checked_at_utc": "2026-12-24T01:45:55.399Z"
+        },
+        "verified": true,
+        "latency_webhook_to_verified_ms": 6605.0,
+        "latency_first_live_event_to_verified_ms": 30731.0,
+        "source": "responder"
+      }
+    ],
+    "webhooks": [
+      {
+        "event_type": "webhook_event",
+        "experiment": "E6",
+        "received_at_utc": "2026-12-24T01:45:48.893Z",
+        "status": "firing",
+        "alerts": [
+          "LiveDmarcFailure"
+        ],
+        "groupLabels": {
+          "alertname": "LiveDmarcFailure"
+        },
+        "commonLabels": {
+          "alertname": "LiveDmarcFailure",
+          "loop": "e6",
+          "severity": "high"
+        }
+      },
+      {
+        "event_type": "webhook_event",
+        "experiment": "E6",
+        "received_at_utc": "2026-12-24T01:45:48.892Z",
+        "status": "firing",
+        "alerts": [
+          "LiveLookalikeDomain"
+        ],
+        "groupLabels": {
+          "alertname": "LiveLookalikeDomain"
+        },
+        "commonLabels": {
+          "alertname": "LiveLookalikeDomain",
+          "loop": "e6",
+          "severity": "high"
+        }
+      },
+      {
+        "event_type": "webhook_event",
+        "experiment": "E6",
+        "received_at_utc": "2026-12-24T12:19:36.404Z",
+        "status": "resolved",
+        "alerts": [
+          "LiveLookalikeDomain"
+        ],
+        "groupLabels": {
+          "alertname": "LiveLookalikeDomain"
+        },
+        "commonLabels": {
+          "alertname": "LiveLookalikeDomain",
+          "loop": "e6",
+          "severity": "high"
+        }
+      },
+      {
+        "event_type": "webhook_event",
+        "experiment": "E6",
+        "received_at_utc": "2026-12-24T12:19:36.202Z",
+        "status": "resolved",
+        "alerts": [
+          "LiveDmarcFailure"
+        ],
+        "groupLabels": {
+          "alertname": "LiveDmarcFailure"
+        },
+        "commonLabels": {
+          "alertname": "LiveDmarcFailure",
+          "loop": "e6",
+          "severity": "high"
+        }
+      },
+      {
+        "event_type": "webhook_event",
+        "experiment": "E6",
+        "received_at_utc": "2026-12-24T12:41:56.104Z",
+        "status": "firing",
+        "alerts": [
+          "LiveDmarcFailure"
+        ],
+        "groupLabels": {
+          "alertname": "LiveDmarcFailure"
+        },
+        "commonLabels": {
+          "alertname": "LiveDmarcFailure",
+          "loop": "e6",
+          "severity": "high"
+        }
+      },
+      {
+        "event_type": "webhook_event",
+        "experiment": "E6",
+        "received_at_utc": "2026-12-24T12:41:56.101Z",
+        "status": "firing",
+        "alerts": [
+          "LiveLookalikeDomain"
+        ],
+        "groupLabels": {
+          "alertname": "LiveLookalikeDomain"
+        },
+        "commonLabels": {
+          "alertname": "LiveLookalikeDomain",
+          "loop": "e6",
+          "severity": "high"
+        }
+      },
+      {
+        "event_type": "webhook_event",
+        "experiment": "E6",
+        "received_at_utc": "2026-12-24T12:43:17.766Z",
+        "status": "resolved",
+        "alerts": [
+          "LiveLookalikeDomain"
+        ],
+        "groupLabels": {
+          "alertname": "LiveLookalikeDomain"
+        },
+        "commonLabels": {
+          "alertname": "LiveLookalikeDomain",
+          "loop": "e6",
+          "severity": "high"
+        }
+      },
+      {
+        "event_type": "webhook_event",
+        "experiment": "E6",
+        "received_at_utc": "2026-12-24T12:43:17.860Z",
+        "status": "resolved",
+        "alerts": [
+          "LiveDmarcFailure"
+        ],
+        "groupLabels": {
+          "alertname": "LiveDmarcFailure"
+        },
+        "commonLabels": {
+          "alertname": "LiveDmarcFailure",
+          "loop": "e6",
+          "severity": "high"
+        }
+      },
+      {
+        "event_type": "webhook_event",
+        "experiment": "E6",
+        "received_at_utc": "2026-12-24T13:07:09.927Z",
+        "status": "firing",
+        "alerts": [
+          "LiveDmarcFailure"
+        ],
+        "groupLabels": {
+          "alertname": "LiveDmarcFailure"
+        },
+        "commonLabels": {
+          "alertname": "LiveDmarcFailure",
+          "loop": "e6",
+          "severity": "high"
+        }
+      },
+      {
+        "event_type": "webhook_event",
+        "experiment": "E6",
+        "received_at_utc": "2026-12-24T13:07:09.826Z",
+        "status": "firing",
+        "alerts": [
+          "LiveLookalikeDomain"
+        ],
+        "groupLabels": {
+          "alertname": "LiveLookalikeDomain"
+        },
+        "commonLabels": {
+          "alertname": "LiveLookalikeDomain",
+          "loop": "e6",
+          "severity": "high"
+        }
+      }
+    ]
+  },
+  "enforcement_quarantined": {
+    "quarantined": [
+      {
+        "indicator_type": "lookalike_domain",
+        "indicator": "acme-l4b.test",
+        "alert": "LiveLookalikeDomain",
+        "artifacts": [
+          "e6-live-03",
+          "e6-live-08"
+        ],
+        "quarantined_at_utc": "2026-12-24T01:45:54.416Z",
+        "last_seen_at_utc": "2026-12-24T01:45:54.416Z",
+        "first_live_event_utc": "2026-12-24T01:45:24.766Z",
+        "requested_at_utc": "2026-12-24T01:45:53.947Z",
+        "times_requested": 1,
+        "quarantined": true,
+        "enforcement_mode": "simulated-in-cluster-blocklist"
+      },
+      {
+        "indicator_type": "source_ip",
+        "indicator": "10.77.0.99",
+        "alert": "LiveDmarcFailure",
+        "artifacts": [
+          "e6-live-02",
+          "e6-live-04",
+          "e6-live-07"
+        ],
+        "quarantined_at_utc": "2026-12-24T01:45:54.414Z",
+        "last_seen_at_utc": "2026-12-24T01:45:54.414Z",
+        "first_live_event_utc": "2026-12-24T01:45:24.766Z",
+        "requested_at_utc": "2026-12-24T01:45:54.064Z",
+        "times_requested": 1,
+        "quarantined": true,
+        "enforcement_mode": "simulated-in-cluster-blocklist"
+      }
+    ]
+  },
+  "enforcement_check_ip": {
+    "indicator_type": "source_ip",
+    "indicator": "10.77.0.99",
+    "quarantined": true,
+    "record": {
+      "indicator_type": "source_ip",
+      "indicator": "10.77.0.99",
+      "alert": "LiveDmarcFailure",
+      "artifacts": [
+        "e6-live-02",
+        "e6-live-04",
+        "e6-live-07"
+      ],
+      "quarantined_at_utc": "2026-12-24T01:45:54.414Z",
+      "last_seen_at_utc": "2026-12-24T01:45:54.414Z",
+      "first_live_event_utc": "2026-12-24T01:45:24.766Z",
+      "requested_at_utc": "2026-12-24T01:45:54.064Z",
+      "times_requested": 1,
+      "quarantined": true,
+      "enforcement_mode": "simulated-in-cluster-blocklist"
+    },
+    "checked_at_utc": "2026-12-24T13:08:00.109Z"
+  },
+  "enforcement_check_domain": {
+    "indicator_type": "lookalike_domain",
+    "indicator": "acme-l4b.test",
+    "quarantined": true,
+    "record": {
+      "indicator_type": "lookalike_domain",
+      "indicator": "acme-l4b.test",
+      "alert": "LiveLookalikeDomain",
+      "artifacts": [
+        "e6-live-03",
+        "e6-live-08"
+      ],
+      "quarantined_at_utc": "2026-12-24T01:45:54.416Z",
+      "last_seen_at_utc": "2026-12-24T01:45:54.416Z",
+      "first_live_event_utc": "2026-12-24T01:45:24.766Z",
+      "requested_at_utc": "2026-12-24T01:45:53.947Z",
+      "times_requested": 1,
+      "quarantined": true,
+      "enforcement_mode": "simulated-in-cluster-blocklist"
+    },
+    "checked_at_utc": "2026-12-24T13:08:00.269Z"
+  },
+  "loki_live_query": {
+    "queried_at_utc": "2026-12-24T13:08:13Z",
+    "phase_label_values_last_1h": [
+      "e2",
+      "e3",
+      "live"
+    ],
+    "live_count_15m": 8,
+    "live_dmarc_nonpass_15m": 3,
+    "live_lookalike_15m": 2,
+    "all_phase_count_15m": 813,
+    "live_entries": [
+      {
+        "loki_ts_ns": "1798116107626612956",
+        "artifact_id": "e6-live-05",
+        "timestamp_utc": "2026-12-24T01:45:18.831Z",
+        "dmarc": "pass",
+        "lookalike_from_domain": 0,
+        "from_domain": "partner-lab.test",
+        "source_ip": "10.77.0.40",
+        "d3_risk": 4.1
+      },
+      {
+        "loki_ts_ns": "1798116107629347558",
+        "artifact_id": "e6-live-01",
+        "timestamp_utc": "2026-12-24T01:45:18.914Z",
+        "dmarc": "pass",
+        "lookalike_from_domain": 0,
+        "from_domain": "acme-lab.test",
+        "source_ip": "10.77.0.40",
+        "d3_risk": -0.9
+      },
+      {
+        "loki_ts_ns": "1798116107629395804",
+        "artifact_id": "e6-live-06",
+        "timestamp_utc": "2026-12-24T01:45:19.540Z",
+        "dmarc": "pass",
+        "lookalike_from_domain": 0,
+        "from_domain": "acme-lab.test",
+        "source_ip": "10.77.0.40",
+        "d3_risk": -0.9
+      },
+      {
+        "loki_ts_ns": "1798116107630145929",
+        "artifact_id": "e6-live-08",
+        "timestamp_utc": "2026-12-24T01:45:21.270Z",
+        "dmarc": "pass",
+        "lookalike_from_domain": 1,
+        "from_domain": "acme-l4b.test",
+        "source_ip": "10.77.0.99",
+        "d3_risk": 6.1
+      },
+      {
+        "loki_ts_ns": "1798116107630164872",
+        "artifact_id": "e6-live-07",
+        "timestamp_utc": "2026-12-24T01:45:21.303Z",
+        "dmarc": "fail",
+        "lookalike_from_domain": 0,
+        "from_domain": "acme-lab.test",
+        "source_ip": "10.77.0.99",
+        "d3_risk": 14.0
+      },
+      {
+        "loki_ts_ns": "1798116107631231336",
+        "artifact_id": "e6-live-04",
+        "timestamp_utc": "2026-12-24T01:45:21.339Z",
+        "dmarc": "fail",
+        "lookalike_from_domain": 0,
+        "from_domain": "acme-lab.test",
+        "source_ip": "10.77.0.99",
+        "d3_risk": 15.0
+      },
+      {
+        "loki_ts_ns": "1798116107699731064",
+        "artifact_id": "e6-live-03",
+        "timestamp_utc": "2026-12-24T01:45:21.378Z",
+        "dmarc": "pass",
+        "lookalike_from_domain": 1,
+        "from_domain": "acme-l4b.test",
+        "source_ip": "10.77.0.99",
+        "d3_risk": 6.1
+      },
+      {
+        "loki_ts_ns": "1798116107703419738",
+        "artifact_id": "e6-live-02",
+        "timestamp_utc": "2026-12-24T01:45:21.411Z",
+        "dmarc": "fail",
+        "lookalike_from_domain": 0,
+        "from_domain": "acme-lab.test",
+        "source_ip": "10.77.0.99",
+        "d3_risk": 14.0
+      },
+      {
+        "loki_ts_ns": "1798117621415715632",
+        "artifact_id": "e6-live-05",
+        "timestamp_utc": "2026-12-24T01:45:18.831Z",
+        "dmarc": "pass",
+        "lookalike_from_domain": 0,
+        "from_domain": "partner-lab.test",
+        "source_ip": "10.77.0.40",
+        "d3_risk": 4.1
+      },
+      {
+        "loki_ts_ns": "1798117621416250878",
+        "artifact_id": "e6-live-01",
+        "timestamp_utc": "2026-12-24T01:45:18.914Z",
+        "dmarc": "pass",
+        "lookalike_from_domain": 0,
+        "from_domain": "acme-lab.test",
+        "source_ip": "10.77.0.40",
+        "d3_risk": -0.9
+      },
+      {
+        "loki_ts_ns": "1798117621416278336",
+        "artifact_id": "e6-live-06",
+        "timestamp_utc": "2026-12-24T01:45:19.540Z",
+        "dmarc": "pass",
+        "lookalike_from_domain": 0,
+        "from_domain": "acme-lab.test",
+        "source_ip": "10.77.0.40",
+        "d3_risk": -0.9
+      },
+      {
+        "loki_ts_ns": "1798117621416790562",
+        "artifact_id": "e6-live-08",
+        "timestamp_utc": "2026-12-24T01:45:21.270Z",
+        "dmarc": "pass",
+        "lookalike_from_domain": 1,
+        "from_domain": "acme-l4b.test",
+        "source_ip": "10.77.0.99",
+        "d3_risk": 6.1
+      },
+      {
+        "loki_ts_ns": "1798117621416843633",
+        "artifact_id": "e6-live-07",
+        "timestamp_utc": "2026-12-24T01:45:21.303Z",
+        "dmarc": "fail",
+        "lookalike_from_domain": 0,
+        "from_domain": "acme-lab.test",
+        "source_ip": "10.77.0.99",
+        "d3_risk": 14.0
+      },
+      {
+        "loki_ts_ns": "1798117621417481860",
+        "artifact_id": "e6-live-04",
+        "timestamp_utc": "2026-12-24T01:45:21.339Z",
+        "dmarc": "fail",
+        "lookalike_from_domain": 0,
+        "from_domain": "acme-lab.test",
+        "source_ip": "10.77.0.99",
+        "d3_risk": 15.0
+      },
+      {
+        "loki_ts_ns": "1798117621417487996",
+        "artifact_id": "e6-live-03",
+        "timestamp_utc": "2026-12-24T01:45:21.378Z",
+        "dmarc": "pass",
+        "lookalike_from_domain": 1,
+        "from_domain": "acme-l4b.test",
+        "source_ip": "10.77.0.99",
+        "d3_risk": 6.1
+      },
+      {
+        "loki_ts_ns": "1798117621418758223",
+        "artifact_id": "e6-live-02",
+        "timestamp_utc": "2026-12-24T01:45:21.411Z",
+        "dmarc": "fail",
+        "lookalike_from_domain": 0,
+        "from_domain": "acme-lab.test",
+        "source_ip": "10.77.0.99",
+        "d3_risk": 14.0
+      }
+    ],
+    "live_entries_count": 16
+  }
+}

@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074901; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=vApJ/Gmxi/p0xIiv1PvtpyKLqFIZbAUdeAv4QIPWado=;
+ b=lO3acu3Io49KEVrpezRn4w51uxwu/Q0uiRaWAe6vQXm0Dwaw2vob6OWLIqll/rfzXNP4n
+ sbEP8t3jhbCSnnsD3vR42b+5C2jYPzPltBY4Lm/yOloSWZgESvbqQZCPkU+/73Vqf9iEIZ6
+ GmQuo7ksUbs+tW1QWNwRgqmoU8hppyCOleQYf0Snw9jFFsk+10ji1csEfCL6TgQpnSfdv85
+ MuBiPz+bY9OoxMnH7HqSG2xh52pio9vMN3/RGkdJvFrUrNu2GqImfWNTy6wuzBvtrobqNqR
+ Y8xWwyx5gXgP+90UtckbJSJWKP/kgI4RtFMj60uxad3CtqQAecQ8iU9iQeoQ==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Invitation: Operations planning session
+Date: Sun, 20 Dec 2026 12:53:00 +0000
+Message-ID: <e3-dev-0234@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+You are invited to the Operations planning session. For your attention this w=
+eek.
+Agenda: records retention notice.
+Joining notes: http://portal.acme-lab.test/calendar/records-retention-notice-=
+6475
+
+Thank you,
+ACME Lab Scheduling

@@ -1,0 +1,64 @@
+Return-Path: <billing@partner-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:56 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id 965C71DFCF1
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:56 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=partner-lab.test header.s=s1 header.b=fNaAvL89;
+	spf=pass (mail.acme-lab.test: domain of billing@partner-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=billing@partner-lab.test;
+	dmarc=pass (policy=quarantine) header.from=partner-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=CTKp0/wCOPg8Fc7UKCE5rD6WP+EqmMW9GvepzvudyJU=;
+ b=fNaAvL89O1+ustix33Y5aehaVVpxz2rILMExXRrzrYm5ZmLYodn5dCMfCXvdSPNvxGATk
+ OgHQFt97Ol2c1lb63r4YXusxVpMBR/p3CjAvJlwJrTxH3o06iBy7YoWLpTX8rzuMJpFd92u
+ h76ZDQjF1Mx/qrPYFXHX+5C1KqjF3yiQ0BeCoiZ6OPoPi8wBWfVpSDQp+mRubsPHT+sZFxb
+ kuIyqgtu4IkVtyJkZHyjTT5g1pXwVWa1Svl+BwR7Llb2xBvVKEQJGRYjzErLS+4ej1ZsgFz
+ uGXLMNW/CkpqxNjWrquoR48/5+cojokmnYSaCi0btm2U/xLyLqCcHCCBEYdA==
+From: ACME Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: IT notice: vendor onboarding checklist
+Date: Tue, 22 Dec 2026 14:18:00 +0000
+Message-ID: <e3-test-0319@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[35];
+	DMARC_POLICY_ALLOW(-0.50)[partner-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	R_DKIM_ALLOW(-0.10)[partner-lab.test:s=s1];
+	MISSING_XM_UA(0.00)[];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_DN_NONE(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	DKIM_TRACE(0.00)[partner-lab.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: 965C71DFCF1
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Hi colleagues,
+
+Please review before end of day.
+Please review the vendor onboarding checklist from the ACME Lab Billing team.
+Open the notice here: http://portal.acme-l4b.test/review/vendor-onboarding-ch=
+ecklist-3308
+
+Thank you,
+ACME Lab Billing

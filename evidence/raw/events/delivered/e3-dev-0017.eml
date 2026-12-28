@@ -1,0 +1,64 @@
+Return-Path: <payroll@partner-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:20 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id 7A57B1E816A
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:20 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=partner-lab.test header.s=s1 header.b=Rh65QhPC;
+	spf=pass (mail.acme-lab.test: domain of payroll@partner-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=payroll@partner-lab.test;
+	dmarc=pass (policy=quarantine) header.from=partner-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074897; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=EEdKdeCkG+bqN5fP8zRZuDl2TSQcSlt3qEGQf8xUFoc=;
+ b=Rh65QhPCBg6Y/HRXq8emTO/XG5XoPiFUeRQ4esDRIaIZ8hSRocUlKiQ0Ede93UVmzSyeg
+ psB/gbTad0mT1NK0yw/D/Hy4YeCQzmlICE6mysTx+86ssWrlme0Su57RX0R/omet0O2LqfO
+ u3f+9M9FwNhNjEqCst1aEvMhFuveaEEYPWVkzCetjnScASWO1vMMG2H2m2iArIkEcX40M7L
+ Q75TpwuNT3aGzW2eogO2yCQV/pUzxOtnGKJHI7pVn3KNEQBFjSAhA7PjMmOvDDnm9ORs/j/
+ ThpCaFo7L7RxunjdDbplNdkf0T2PaiYhTtOuPLMSeh2Qutz2NxtFzYuUlevA==
+From: ACME Lab Payroll <payroll@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Payroll update: equipment return form
+Date: Sun, 20 Dec 2026 09:16:00 +0000
+Message-ID: <e3-dev-0017@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[87];
+	DMARC_POLICY_ALLOW(-0.50)[partner-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	ONCE_RECEIVED(0.10)[];
+	MIME_GOOD(-0.10)[text/plain];
+	R_DKIM_ALLOW(-0.10)[partner-lab.test:s=s1];
+	MISSING_XM_UA(0.00)[];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	ARC_NA(0.00)[];
+	RCPT_COUNT_ONE(0.00)[1];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_DN_NONE(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	DKIM_TRACE(0.00)[partner-lab.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: 7A57B1E816A
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Good morning,
+
+Time-sensitive: please check today.
+Please review the equipment return form from the ACME Lab Payroll team.
+Open the notice here: http://portal.acme-l4b.test/review/equipment-return-for=
+m-6484
+
+Regards,
+ACME Lab Payroll

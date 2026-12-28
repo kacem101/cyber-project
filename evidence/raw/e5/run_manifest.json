@@ -1,0 +1,100 @@
+{
+  "experiment": "E5",
+  "dataset": "simulation",
+  "model_version": "e5-synthetic-softmax-1.0",
+  "synthetic_agents_not_humans": true,
+  "portal": "http://10.77.0.80:8080",
+  "started_utc": "2026-12-24T01:20:34.736Z",
+  "finished_utc": "2026-12-24T01:28:34.334Z",
+  "duration_seconds": 448.0,
+  "arms": [
+    "control",
+    "training"
+  ],
+  "agents_per_arm_per_replication": 60,
+  "cycles": 6,
+  "replications_requested": 30,
+  "replications_expected": 30,
+  "seed_policy": "seed = 20261224 + replication (numpy.random.default_rng)",
+  "model": {
+    "U_ignore": 0.0,
+    "U_click": "-1.10 + u_i + (-0.18) * I(arm=training) * (cycle - 1)",
+    "U_report": "-0.80 + v_i + (+0.15) * I(arm=training) * (cycle - 1)",
+    "u_i_v_i": "Normal(0, 0.5^2) independent, drawn once per replication per agent",
+    "decision": "softmax categorical; one action per agent per cycle",
+    "rng_order": "latent traits (120) then per-cycle uniform (120) in agent order control C-001..C-060, training T-001..T-060"
+  },
+  "planned_agent_cycle_decisions": 21600,
+  "generator_active_actions": {
+    "click": 3459,
+    "report": 6508,
+    "ignore": 11633
+  },
+  "http": {
+    "active_posts": 9967,
+    "accepted_new": 9967,
+    "accepted_duplicate": 0
+  },
+  "generator_per_arm_cycle_counts_not_used_for_metrics": {
+    "control|c1": {
+      "click": 363,
+      "report": 449,
+      "ignore": 988
+    },
+    "training|c1": {
+      "click": 365,
+      "report": 469,
+      "ignore": 966
+    },
+    "control|c2": {
+      "click": 341,
+      "report": 475,
+      "ignore": 984
+    },
+    "training|c2": {
+      "click": 278,
+      "report": 504,
+      "ignore": 1018
+    },
+    "control|c3": {
+      "click": 343,
+      "report": 444,
+      "ignore": 1013
+    },
+    "training|c3": {
+      "click": 258,
+      "report": 574,
+      "ignore": 968
+    },
+    "control|c4": {
+      "click": 338,
+      "report": 428,
+      "ignore": 1034
+    },
+    "training|c4": {
+      "click": 211,
+      "report": 653,
+      "ignore": 936
+    },
+    "control|c5": {
+      "click": 350,
+      "report": 452,
+      "ignore": 998
+    },
+    "training|c5": {
+      "click": 143,
+      "report": 767,
+      "ignore": 890
+    },
+    "control|c6": {
+      "click": 328,
+      "report": 460,
+      "ignore": 1012
+    },
+    "training|c6": {
+      "click": 141,
+      "report": 833,
+      "ignore": 826
+    }
+  }
+}

@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074911; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=utWHFJacQ0BfhRts4HOE7z4sYfSqAD9m1IdNeklcxGM=;
+ b=U4Afg7+yxOQFZ2nOLzZV5a9MRWTTA8RR4KtUw7Ia1W5A5EjSFRBL9nQkwcvKDnKO+SNf7
+ fOWrljOO97uXzd2F8uE1p8qL0/z0bTXmV1W8aKZb52PR+zt3fYEKjZWKRvE9wk8Rtio76Gz
+ 6zCljVI2n3iB0zO2TcJWSzJrgn3q9xQ2U53YzV/hHEP4tdKlRSQVywGgWpYfVF0ofGTBsJT
+ htqnrRYv8riCkGblNv8iL198Pxc4MUqmK741ocgj/rgeTm1N3n5F0K5X0IvyHGFWNnDC68/
+ iA8TvA93ATDYY7hdY0c3vdgoVuvNGE4pQh9kNKV71oXCd7PVGAL87WkEbMJg==
+From: ACME Lab IT Support <support@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: Shared document: benefits summary
+Date: Tue, 22 Dec 2026 16:44:00 +0000
+Message-ID: <e3-test-0465@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello,
+
+Please take a moment to review this update.
+A benefits summary has been shared with you for the Procurement team.
+Open it here: http://portal.acme-l4b.test/docs/benefits-summary-5936
+
+Regards,
+ACME Lab IT Support

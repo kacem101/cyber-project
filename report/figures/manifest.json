@@ -1,0 +1,118 @@
+{
+  "generated_at_utc": "2026-12-25T17:26:46Z",
+  "generator": "analysis/report_figures.py",
+  "figures": [
+    {
+      "file": "figures/fig_se_lifecycle.png",
+      "sha256": "42f502d58890283da2ad0d06e19806e2782026609c6039188cf4897b6f269415",
+      "bytes": 55218,
+      "description": "Four-phase social engineering attack lifecycle with campaign feedback loop (conceptual diagram redrawn from the source report, Figure 2.1).",
+      "sources": [
+        "Social_Engineering_Report.pdf Figure 2.1 (conceptual, redrawn)"
+      ]
+    },
+    {
+      "file": "figures/fig_lab_conceptual.png",
+      "sha256": "1cf65acbd139bf74825e8c326bccfd55e4398212c8f4aa9155be8d5e0ed21499",
+      "bytes": 76238,
+      "description": "Conceptual isolated VM laboratory: attacker and target VMs on a host-only virtual switch with no bridged or WAN path (conceptual diagram redrawn from the source report, Figure 5.1).",
+      "sources": [
+        "Social_Engineering_Report.pdf Figure 5.1 (conceptual, redrawn)"
+      ]
+    },
+    {
+      "file": "figures/fig_lab_architecture.png",
+      "sha256": "6c3bd586baa1ca1600c90db0a51f42a0719a95807994b48b22158c51524d9262",
+      "bytes": 202851,
+      "description": "Implemented laboratory topology: Docker Compose project se-lab on an internal-only bridge and the k3d-managed se-soc cluster with default-deny namespaces, showing the email-event pipeline from senders through the gateway and policy engine to Alloy, Loki, Alertmanager, responder, and enforcement (architecture diagram, not a measured result).",
+      "sources": [
+        "lab/compose.yaml",
+        "k3s/manifests/ (implemented topology)"
+      ]
+    },
+    {
+      "file": "figures/fig_layered_defense.png",
+      "sha256": "7d9cb3cee0220b2146a6d9ad30bb8ece92c9b1ebe6dd16cec9bfaa5f301cf8d5",
+      "bytes": 81129,
+      "description": "Layered detection and prevention architecture: email-gateway authentication, content and URL filtering, SIEM correlation with analyst review, automated response, and the user-reporting feedback loop (conceptual diagram redrawn from the source report, Figure 7.1).",
+      "sources": [
+        "Social_Engineering_Report.pdf Figure 7.1 (conceptual, redrawn)"
+      ]
+    },
+    {
+      "file": "figures/fig_e2_auth_matrix.png",
+      "sha256": "9e53b0602bc3ad80bfd2cb519d43e7bfa45babbb1cbb9627aa0251c12640c823",
+      "bytes": 87973,
+      "description": "E2 canonical cases: SPF/DKIM/DMARC outcomes and D1/D2/D3 decisions.",
+      "sources": [
+        "evidence/analysis/e2_results.json"
+      ]
+    },
+    {
+      "file": "figures/fig_e3_roc.png",
+      "sha256": "0f4faae2288f6241d716643ea48caf6d7eef18edb19744941f06a370c352b219",
+      "bytes": 91168,
+      "description": "E3 ROC curves for detectors D1-D3 on the held-out synthetic test split.",
+      "sources": [
+        "evidence/analysis/e3_roc_curves.csv",
+        "evidence/analysis/e3_results.json"
+      ]
+    },
+    {
+      "file": "figures/fig_e3_cost.png",
+      "sha256": "eb70e53aac7f97462f149c038fa7529c3af757dcc9064091f8e526473a99da40",
+      "bytes": 95861,
+      "description": "E3 cost per 1,000 messages at primary and dev cost-optimal thresholds on test.",
+      "sources": [
+        "evidence/analysis/e3_results.json"
+      ]
+    },
+    {
+      "file": "figures/fig_e3_family.png",
+      "sha256": "968d336fbc3b4a17a3d632485c93f0bc564aac591da2010c858ee59d70b4a8c3",
+      "bytes": 68587,
+      "description": "E3 per-family TPR for P1-P4 phishing families by detector.",
+      "sources": [
+        "evidence/analysis/e3_family_errors.csv"
+      ]
+    },
+    {
+      "file": "figures/fig_e4_grid.png",
+      "sha256": "598ca79c8304a4d20df89bdd9400c95fff78a8cf42a58e9446c47c4a6dd5a557",
+      "bytes": 178281,
+      "description": "E4 analytic vs Monte Carlo P(at least one compromise) with the 99.8% claim annotation.",
+      "sources": [
+        "evidence/analysis/e4_grid.csv",
+        "evidence/analysis/e4_results.json"
+      ]
+    },
+    {
+      "file": "figures/fig_e4_loss.png",
+      "sha256": "5931190db9a75f30c64ed0b0f7be3dcc106361e5c782af3475b276e01ddf68d1",
+      "bytes": 107116,
+      "description": "E4 illustrative expected-loss control scenarios and tornado sensitivity.",
+      "sources": [
+        "evidence/analysis/e4_results.json"
+      ]
+    },
+    {
+      "file": "figures/fig_e5_rates.png",
+      "sha256": "b3967ac548482e14210c47653435ce574c4c5304a84e1f1f5bf7deb948fcc222",
+      "bytes": 103906,
+      "description": "E5 synthetic-agent CTR and reporting rate by cycle and arm with 95% CIs.",
+      "sources": [
+        "evidence/analysis/e5_arm_cycle_rates.csv",
+        "evidence/analysis/e5_results.json"
+      ]
+    },
+    {
+      "file": "figures/fig_e6_timeline.png",
+      "sha256": "148f58a8f05e7889989da892d6fcc7cc24c220f7349c52f85d9004d1711e01c0",
+      "bytes": 96655,
+      "description": "E6 latency decomposition for the two verified quarantine actions.",
+      "sources": [
+        "evidence/raw/e6/action_events.jsonl"
+      ]
+    }
+  ]
+}

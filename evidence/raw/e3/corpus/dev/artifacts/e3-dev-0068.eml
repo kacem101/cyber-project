@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074898; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=pOvGkU/cHIkW7fL97HcJLuDpGRMXJw+jUDIwEkBFvMc=;
+ b=Gkx9RDclyGgCSMGzQP//uOP+7pMAPEPyeTI6VmyZKpAwZf7jpKqiHRutGTWbMj9hMN4Ea
+ hWjzU5Xwh293cjDLGv+ZfknLTE88M9rZZsXUbcL8JMLsu1dOk8s92xbZJvqdI/K9Ti+6Rw3
+ 48b/ogtJi4CLM0l5VWbQIwCwXPOs16Amb5CZ0rA+RjGg8gKW6KGl9Pu9ec2hlUTrMuKRn91
+ c64Pjoz/CIPyxlkj3pn5FEMbB6jHpJ/9pACghL1KCkpW3vqKChj6EZYU/94RddA54/RD9Ch
+ 65AIZcgk2Nhy0rLhskkqGGKWv/3GaClbNA55YzFzPP8io6NZvfF5yIkvklEw==
+From: ACME Lab People Team <people@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Updated benefits summary
+Date: Sun, 20 Dec 2026 10:07:00 +0000
+Message-ID: <e3-dev-0068@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+No immediate action is required.
+The People Team has posted the latest benefits summary for Travel.
+Review the details here: http://portal.acme-lab.test/policies/benefits-summar=
+y-8449
+
+Regards,
+ACME Lab People Team

@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=9UJCS4mj+V07tOMaJ3onfYfAYsl4uVJ5WcdN3N/uH14=;
+ b=VeoCtfkLKEl+Gqw+KvmtY+szTZoiu7ObFPxcQHOYi0FdwVsOS6Ak9BW1RWiLdDXhULkDs
+ ENsYrM6iOFpP9TVsMbzs7+Bkc6jxzkuUU5+eUWmEOU7awnT/y22Q+Fxz/kSHMd0cawxMMe3
+ Oy/a4od5bRYz86LMHISC2baLA4GnISNIxghEv6wJujIwudzjR4gx8eYns95CLJCLTkABPZ7
+ zBSrE0tNSe0JyfJd01ih2icKDAJ8IjnR4qURxEi3A+Q1T/6pVwKs0Bvw8aQVTXERDdMuV/a
+ N8NTxA4d+zdknvfCVUBFgQNEu239x6BT5cQC6tJSlTf/7Kn613seSqAHJK/Q==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab news - spring collaboration
+Date: Sun, 20 Dec 2026 11:42:00 +0000
+Message-ID: <e3-dev-0163@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+This week's highlight is now online.
+This month's Partner Lab briefing covers the spring collaboration and the rec=
+ords retention notice.
+Read the full briefing: http://partner-lab.test/updates/records-retention-not=
+ice-7013
+
+Best,
+Partner Lab News

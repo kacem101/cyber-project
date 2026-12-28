@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074898; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=zMV59s5+57pArUDVqdlgn4fnzrk1jEbEKvo81O8Jgy8=;
+ b=UVetiqu5YP2iV/j+l0Dy/9xO0dPp0MrCSG4rSn2xXNReCFy3vCeXt9xt9XrJ0gQE2CJvb
+ yPkmbP1rnvM9rkAYQRmvpQtAw7WLJRMkWibR7q2ZX9jZ+5RdZjiqcqNiZn032SYqWW206Mv
+ GriyA+hgKKV+i0SaoHWMa6XR1Sad7lvyEGjm1+KhAsNt5SecdYPJ2GYJsprBHvFP6ivJZA4
+ vWQTfbJkOx0wYQYcdTqYIRUPbOdAijCTwYpZq7SFm1+iqagtK6DbOrY3XpeTFTP3BEJuumS
+ XISiRXr2x4QGThSx+iAJD+Tjwigb8ThbIo+jNV3MmxgSmeCd3C1XexEG16Bw==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: This week at Partner Lab: autumn seminar series
+Date: Sun, 20 Dec 2026 10:36:00 +0000
+Message-ID: <e3-dev-0097@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+Limited seats are still available.
+This month's Partner Lab briefing covers the autumn seminar series and the Q4=
+ travel policy.
+Read the full briefing: http://partner-lab.test/updates/q4-travel-policy-3961
+
+Thanks,
+Partner Lab News

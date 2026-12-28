@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074898; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=liWyrpTuvbhHoezdQaWgu65tqQI8mReDPdYT6AkTdr8=;
+ b=M9Q3jdOfSXNX/6YcwAX6Z37n1qVjBqefqc8Xt9gNwJ5FMhtnFsFOWHMdANhLHZmmbo2sf
+ 5zkuq9V0tOfeopr6HvbtLmhnc0i8FnOYKb6etS8wXBIf39RS2/YtibI1X9Ejh2bcsAU2S7/
+ 4Xk5i4F/1mgKonVDhficLJWux81VlB1EOwtWPsk8CZT6NW2ldrF+Y18UK2YZs3BIDL1Y5sN
+ JjxFjcs4kNxRDb9hMepJGNWcRbJZNIA5he+sOx/Ls/gFQTgB2oyDlQv1arh0wgpHmsmbK82
+ U/4wiu2R6xSOzf5D9KurAyG/wz4FS7KD5vOxU/s+lHxQ01k6CqQ0gxYfdnYA==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-951003
+Date: Sun, 20 Dec 2026 10:54:00 +0000
+Message-ID: <e3-dev-0115@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+Please check at your convenience.
+Here is the summary for invoice PL-951003 covering the Travel account and the=
+ vendor onboarding checklist.
+Online copy: http://billing.partner-lab.test/invoices/PL-951003
+
+Thanks,
+Partner Lab Billing

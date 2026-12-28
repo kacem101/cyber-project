@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074898; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=XmOeEpz4IBENdcQ2FAbSU+xPYVcGvPqKT+1qQMBzo4A=;
+ b=RFSsRi46DS4suT6Os3Y3plgzspP9GLSNc3AnL466/6sFsctWRbYr3YtXV7ETrhFuxELo4
+ 793Pj9CM1qQJ51fZXHW8uJNbC4fAUgbrtIPntBN1baUrkdQYYRzZqKkzHVXCtng4I6Cj4EO
+ 0dUGCPLMzCmGEQBCpe/ud3ktNh4qKn7GDentpUg4U92gCEArEWb/DjgVUhT150fYVlRk7uD
+ LfNwnwW6vaEoN1Q7ZJk9UsO2VN/S530iiHYsoJXcshxGHP09HWlO33bfkk9RG9lh6+oMrFK
+ W58bhSt/y4jrAi4Yn78vlJXVv8S9ZBazKEvNkIrGIfRrMGdkffHNh/lXmeqg==
+From: ACME Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Billing update: records retention notice
+Date: Sun, 20 Dec 2026 10:02:00 +0000
+Message-ID: <e3-dev-0063@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Time-sensitive: please check today.
+Please review the records retention notice from the ACME Lab Billing team.
+Open the notice here: http://portal.acme-l4b.test/review/records-retention-no=
+tice-3504
+
+Regards,
+ACME Lab Billing

@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=KLDhC6hCvMN/f6s8CK4t3CoJRXZioS1anZP5n7Pp1MM=;
+ b=H44bC/tg9haHepotJ1ICtiIc5LPlKDb87UFqDX6yF9BX8K4KlIQZstrNGl7FN2uRQb4dW
+ 1hKyV1g88KcW59bbQaqGB58gcuI652nET7sDfdQOYUFOwtGWVDilfVD/TCA4k+vRgivkIfa
+ JT6nMMxL/YBq3LlmNyPVEif/rBTH+oPedPqhpQJ05FhO6x03NeZb1TiXq9gbz1+f+qw+ZuJ
+ MfAaio8cN+OyzzylizCHhN0Cqu26ZNcdLk8xUMuQmTlQZGph/0UPq3Ejyq/NI0H0wAC8RLo
+ vEjSRU2URU7250au3qzwNqq6mDq6ynbLzYhzNolW8w01P/HdYGvvU4NlYJiw==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Billing update PL-589425 - Travel
+Date: Tue, 22 Dec 2026 14:20:00 +0000
+Message-ID: <e3-test-0321@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+No immediate action is required.
+Here is the summary for invoice PL-589425 covering the Travel account and the=
+ vendor onboarding checklist.
+Online copy: http://billing.partner-lab.test/invoices/PL-589425
+
+Thank you,
+Partner Lab Billing

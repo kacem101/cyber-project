@@ -1,0 +1,28 @@
+{
+  "captured_at_utc": "2026-12-24T01:29:05Z",
+  "tool": "playwright-python",
+  "records": [
+    {
+      "file": "screenshots/e2_case_b_direct_spoof_mailpit.png",
+      "sha256": "81e1d20f07cf5a4565e0536a619b180d4b4099a9fc1917032f246dc761355007",
+      "bytes": 212748,
+      "captured_at_utc": "2026-12-24T01:29:02Z",
+      "url": "http://10.77.0.26:8025/view/Ve4NjDfaU2v7uPMmEhWVHH",
+      "title": "Mailpit - 10.77.0.26",
+      "note": "Mailpit UI view of E2 case message (mailpit id Ve4NjDfaU2v7uPMmEhWVHH, subject 'Urgent: updated travel policy').",
+      "mailpit_id": "Ve4NjDfaU2v7uPMmEhWVHH",
+      "contains_authentication_results": true
+    },
+    {
+      "file": "screenshots/e2_case_d_lookalike_mailpit.png",
+      "sha256": "11db70a0ace2ed70c1f0f5627f4ba8b1e861a6f48809c0b8983928cc63dd6f74",
+      "bytes": 264001,
+      "captured_at_utc": "2026-12-24T01:29:05Z",
+      "url": "http://10.77.0.26:8025/view/CPBjXU9dWX4Ljm85FWmPw9",
+      "title": "Mailpit - 10.77.0.26",
+      "note": "Mailpit UI view of E2 case message (mailpit id CPBjXU9dWX4Ljm85FWmPw9, subject 'Shared document: training update').",
+      "mailpit_id": "CPBjXU9dWX4Ljm85FWmPw9",
+      "contains_authentication_results": true
+    }
+  ]
+}

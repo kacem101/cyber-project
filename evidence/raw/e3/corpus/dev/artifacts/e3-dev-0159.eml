@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=u+VJf0qiRERmmoxGoAtvBR9FamD9pnxK6rhAlHt2Bkw=;
+ b=TUc75KU1Wayu3KXIF+Bz1op6hN1cwuhC489T/I2j3967SGg7bS/kKVqxjf8HTVOPEwTdQ
+ P/1yoXwiI7b1rdfF2q5uM08AhDVae0DuRWb2ttviG4MyCa2HtxrsSZqGzyFLmt7Dh7ustIn
+ 4KfDK3FebzjwEBj2r6zzTyKuEzsUp7i8HWxzgqNlgxkh72wKxAGLJ6n/Rn1jl74oUeQqvRD
+ 6xypVQWy0aLv/SwUrDnaR/Dv7oUM3jvxP7PmYITxkgFrUS6EXQM5XS4E16LlU52ObLb4+jl
+ tnfj0OHR4XbdU3UowYT2Vn+DT7LH7zP6c/3ntLZyprCyKWqSp8aeZnHHe/GA==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Travel planning session
+Date: Sun, 20 Dec 2026 11:38:00 +0000
+Message-ID: <e3-dev-0159@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+You are invited to the Travel planning session. Reminder: please review at yo=
+ur convenience.
+Agenda: workshop schedule.
+Joining notes: http://portal.acme-lab.test/calendar/workshop-schedule-5354
+
+Thanks,
+ACME Lab Scheduling

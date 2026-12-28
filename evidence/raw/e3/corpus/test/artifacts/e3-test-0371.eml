@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074910; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=BHxkR3OJHolu5PB/FFhhbBDr26nJ/QK0CRXGVHSQCV8=;
+ b=S6NXwRTcgN+AZd+t6bEgY7//1LxnKVW890rw75Cu3EekydA//m/6y4C/sLdgyVNq5WWZQ
+ KwEX4bcC0ZIURQlgbh2hDA0Tu9mjXDfoPBeQzvm9ZOPGvPhley6sibZQSBDD6OxhUSrn7BM
+ AQQCTLgsJH6n0hdxJ37dFcHyt+ZB4Wk0Ye8HSopaN0Mp6gsO13QVVhbmU7m6M2bq5MlH5AK
+ cY0I1/3n47aAtKosY2r/gLc3pjTiRE30sDGzMewaq69WxnDUQBXcsxmuoDm6vlWh+TbBGaV
+ vplF96XQN0TWYDumXgf3IiLxxvCvCkmgnil32H+VT77vBE6hT8p2zTgcHXCQ==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-305637
+Date: Tue, 22 Dec 2026 15:10:00 +0000
+Message-ID: <e3-test-0371@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Please review before Friday.
+Here is the summary for invoice PL-305637 covering the Travel account and the=
+ Q4 travel policy.
+Online copy: http://billing.partner-lab.test/invoices/PL-305637
+
+Thanks,
+Partner Lab Billing

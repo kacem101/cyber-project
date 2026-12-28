@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=dykNvFBcWWDp7s6pAbEr3VyCbJcAB1NYKJduQ/osH2M=;
+ b=caYoC5l69mgEm/yyzYnPRsexOCGFzuHCDOxoobFkTBXvEC9dOmOKFPprEfUra5rDwzOXn
+ +Pn0Cn/kgvvOlvpF+7yWae7RAi6amXeP6qn8aaT9kxIaue0JR1lVv2I0Z+XngBERuvjaxA2
+ 9Tdgh9bza3Q5nBGkwrWRTQrozn9Ui47T/8WJx0OgdTqNXgj5hSRNmKMigi4JWqSyxhr/DFF
+ TqaCmWg6FMAlApZQi6wO3qW/+rH0Szd88xNK9jkcuq5swFw1iNhftkVPfazgIpWxF3C4T02
+ Bk+j5OWfCzCFPVTEXNjfhwL5SX2k39MMlLeXs2eUDmmDLXCiLvFtEvkhpXgg==
+From: ACME Lab People Team <people@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Finance briefing: records retention notice
+Date: Tue, 22 Dec 2026 14:48:00 +0000
+Message-ID: <e3-test-0349@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+Please review before end of day.
+The People Team has posted the latest records retention notice for Finance.
+Review the details here: http://portal.acme-lab.test/policies/records-retenti=
+on-notice-2409
+
+Thank you,
+ACME Lab People Team

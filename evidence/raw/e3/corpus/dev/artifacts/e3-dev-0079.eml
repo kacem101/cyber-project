@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074898; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=Bp01D2S69Ae+pT06DGDnvoksJ5o+54i/19R9wN8kuCQ=;
+ b=o2AdI61Es2KvXJUL5vtXseXqxEoQJWNIISmXXaqo3KxSKKoVclBSZMgCNIfwQHbad3s34
+ oZX89L6aKJEFrv+07heEscYqR33smmJSxpOibiHmy6qOs2YrqCWhyZgqJiViHT/wIdm7Sb6
+ GjSzqqaHNmh3ThId1jAvfb6dLNH0uEeBUh8QxIKijFCSXyzO0O4YwOFXqF5Z87c5Q0OruzJ
+ cekI5lkFmd7JYsKVRXfgO2RLSPcw/sZGwr1tD8HlctN8S+9Wg31UaUE4JWUFLjDrBfXKKty
+ S993W9QSRYs05bljORZuW2qYhHfcuJbXjDy+YPe6ZwvT481L7H1njsv4bk/A==
+From: ACME Lab IT Support <support@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: Shared document: lab safety handbook
+Date: Sun, 20 Dec 2026 10:18:00 +0000
+Message-ID: <e3-dev-0079@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Dear staff,
+
+Please review before end of day.
+A lab safety handbook has been shared with you for the Procurement team.
+Open it here: http://portal.acme-l4b.test/docs/lab-safety-handbook-8195
+
+Regards,
+ACME Lab IT Support

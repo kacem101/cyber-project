@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074906; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=IX/Ax6UMC7ANKGOtH6aGMSC0VC3pZGB061I9FeLgZx8=;
+ b=ZOj77BlKp3i5IUiO10qM2206VH4gq+FTRBYikrMyGE3oMxR3gRWZFLQoWcqKhQN6Le45H
+ cQRSeaHZzf2tUB2IwR2KB/aG/ZTfwPoWegFxrIzBNxdG4XlphiZa2lWfs9uYh8/5zVThKwJ
+ 1Q9fz5dIWYYHU0d0C7YFgNm9wlBVFJTSYgEEVsu7FdLI8m695RC5HpOLtVzVdVYir3LoP5D
+ D+avMIEMjuhFKNzs8gWM8s3AohvzoF0eHZZ9syK6e4ZEjProOYOcXtJ2AKsZV3qMW0gSH8N
+ W4cDYPJlY9vPpD/F52iMHCeOuvfA6eVp3jZdekybHj1r/eVfN1L3VtDS8XQQ==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab news - autumn seminar series
+Date: Tue, 22 Dec 2026 11:39:00 +0000
+Message-ID: <e3-test-0160@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+No action is needed if you have already registered.
+This month's Partner Lab briefing covers the autumn seminar series and the be=
+nefits summary.
+Read the full briefing: http://partner-lab.test/updates/benefits-summary-9797
+
+Regards,
+Partner Lab News

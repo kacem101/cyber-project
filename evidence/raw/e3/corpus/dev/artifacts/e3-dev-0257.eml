@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074901; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=ustMgWxAOnGgL6nm8NTnvcsCUUsNLQo/94m9bfxy4Y4=;
+ b=flT6wh41ZoZOA6s2ItEYU40CcHjQfH1N1gVK+AkOAHtyCu6WlTOWXolkRoaPK+Ke34Ir5
+ kcbcJNQhfZRzIZgJEnSW/U+ENlhdF1/yQh28DhYNTdwqmxsZ5qARU0w7e1a8iIBwWBXUx8N
+ fL2Hx/c8AFXtVB/qz2XCz7Nm0A3dpaJBmacVofNZgkYoVgnVSHHhMo0xus0JLzg8VbZpKl5
+ VbhsOU0WxRUUdWAu43HY6IUp5tewthqaI7u5D9k2sMJFl18K9DNWXxs3q9B1IOxtce96Vbr
+ X4Vej1hA2ZsaCFWRwpwg9s2BN0QD0IACRr1PlW+aaAyN77GKSuvFEAVNHdwg==
+From: ACME Lab People Ops <people-ops@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Notice: workshop schedule
+Date: Sun, 20 Dec 2026 13:16:00 +0000
+Message-ID: <e3-dev-0257@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi colleagues,
+
+Please take a moment to review this update.
+A workshop schedule has been posted for the Procurement team.
+Review it here: http://portal.acme-lab.test/policies/workshop-schedule-8819
+
+Regards,
+ACME Lab People Ops

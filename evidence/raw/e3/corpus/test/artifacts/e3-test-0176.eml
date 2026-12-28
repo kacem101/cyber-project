@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074907; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=mmLVHbTw8dOaNLr1hqyibe565+UumhqJV45C8OndfG8=;
+ b=SN4m7VWNsQXpytvesin2Dj3tIPFtME0g5lDm/K/R8uZ9RfpJMBJne3ChAr2qCNLbcMYQg
+ Dd/XkuU0m81gX6kpSecEzD5wHXnxG9aSUwxi8fk6Jvz6VIOxbcwSsvaOJGJT0mrdKX9PP9H
+ HKMbS45UBp7jGzq6dIdc3w12We+n2+78m4uoydTZQSz7hV0Gk/xOkuM4cgYElGoKscXPeKj
+ SgjJnQI2/nnQawzpboh8F77RPKWb5aLOrs+EmoNnujZcColYyOgTm7F4rH2z14pFlz17BDE
+ rQU/pq6BjCDmlukw3CKZy3otnNsybcXM9bq46+c+9kfpo/2SmS7VpwNigyHg==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Billing update PL-382931 - Facilities
+Date: Tue, 22 Dec 2026 11:55:00 +0000
+Message-ID: <e3-test-0176@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+No immediate action is required.
+Here is the summary for invoice PL-382931 covering the Facilities account and=
+ the Q4 travel policy.
+Online copy: http://billing.partner-lab.test/invoices/PL-382931
+
+Regards,
+Partner Lab Billing

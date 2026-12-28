@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074911; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=IRwpeQnBCT/fjEOs+CQ4NAsm1TmzuQ2CHGxzU61DSPA=;
+ b=KOhQxGNoGxYlkIb9otw/pFQxU8JNUK2I3qWpUluHqwJe+n/59kypmbb+bPKcLq29g1uWE
+ gF2MeYL4QTkoZZhMs9RsM8308itmV3OVxP5oYz8sNQeOyItjrHzSSTiitsfT0lWLe6E8QM5
+ CAbqQqAq8lWlL5vYrChQn1acxyHOYfkqHB4uo1uQF4sNE8V40Ro/KStzwBEvYVV+L5azjwQ
+ fF8qJt5JMbCq27LN1YESiYVvsdnymQTZY59hzve7/pEsF3E6mmQ/rt4fCl0lPNSUAyhsAJj
+ RjZaer2Cbd/xggp5t9H5B0xAg9SUGKhpf81/xAO0iQQ3gNJ7VYsgStzB2SUQ==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Billing update PL-203742 - HR
+Date: Tue, 22 Dec 2026 16:23:00 +0000
+Message-ID: <e3-test-0444@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Please review before Friday.
+Here is the summary for invoice PL-203742 covering the HR account and the ben=
+efits summary.
+Online copy: http://billing.partner-lab.test/invoices/PL-203742
+
+Thank you,
+Partner Lab Billing

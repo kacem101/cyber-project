@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074897; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=NuCARDk5A2udMh+TieXVQK9drckfxjL/QuaedwePq1I=;
+ b=BmI8tunzl/l9HFVeXBULw/Hq7bkb3LNxZJK4E1MZeK3uQduJj6kap+EqriXmRhvgWIn78
+ soOnqfMkLdAclWVKa7OKdtyEzM6xqJExujwm69eH8I+FbFZHRlkzPAWS1P4eq/M/NRJxgRV
+ BsNIBO9L+V48thWjyHiMfuzP9So1WbKRCvrXm8wasUgZNZa2BG39SzfCnTU6ymanlBuJ/ln
+ +hEpSuU4ndSYALIy/ozr4/XbW3Yn6WAGfQEw9TTeCAocNBCF8NkGRJKHH2B9zmR1n9uyws0
+ rjmBg5acaecuDKPD5fAVQA4tEfVHsgXqmCVv6u9YFE0U5SV8iaOegCYkbwRA==
+From: ACME Lab HR Team <hr@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: Travel notice: workshop schedule
+Date: Sun, 20 Dec 2026 09:15:00 +0000
+Message-ID: <e3-dev-0016@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Dear staff,
+
+Time-sensitive: please check today.
+A workshop schedule has been shared with you for the Travel team.
+Open it here: http://portal.acme-l4b.test/docs/workshop-schedule-8948
+
+Best,
+ACME Lab HR Team

@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074908; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=V+4nPopBaLIcQT0NuIkYkaneEon8msqsJ+9iBmV1+ak=;
+ b=gsVAOOyN17xtueKGdGUzTb1pmLslEweGikEbhtt8HQ3i0r5T8xyAsBG+oos6f0kwYMyAG
+ fLE0KXnZmPI6XgvNH74A2/pgqhVe/49a+Ipv0vzjNr1gg9ENt/Tr4k0lnSatIQngouWLql+
+ H8kzTjXKZVYc+ZLbZuHehCHaqJNqEZLiKWYbZV4jBH+PhgG02AAFrztEJKm4yD36N6H4c/j
+ OxYF0JXabto3nigS0WvINjkn8p5Yc8P22JKDQ7gK1rzA3GsQ++/zB+VlQdTRCzJs1NST1PY
+ 1UKuHipC0+kVFN+UfdX3lYZUShrzaH8IUz2mJI4hBbU+J8iii3xTbBzej9Ug==
+From: ACME Lab IT Desk <it-desk@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Travel update: lab safety handbook
+Date: Tue, 22 Dec 2026 12:58:00 +0000
+Message-ID: <e3-test-0239@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Good morning,
+
+No immediate action is required.
+The Travel team has published an updated lab safety handbook.
+It is available on the staff portal.
+
+Regards,
+ACME Lab IT Desk

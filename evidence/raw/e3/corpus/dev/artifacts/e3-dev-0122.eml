@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=ZfWuADQEYzZnKZ2i7cT5d08/rj52k6iwT3I7yBzkg8U=;
+ b=lpPc9Xa444XUMIu/+aWx4kwg8dAENP7+quxEMSyH0mtwgSAUlqLhHXbbNivCMV4ruGdcH
+ 6IiN7V09dNdXwe0f9PP3N6ZoL85oAqt9PYITQBtLhUjA4ln91/LBF+lZL5yauQEnVb3/Lbt
+ KM1I3ViU+SumYVfEYdTEYSvaYkGgYK5uH7jJ+fww5o1dETLewCOonDDFRtaSumVXnZ6zOQi
+ Csoy2lUhdrE8133nPDJ5U84a1NbFYmAks/735LvNnIJtJCJd355gNGuMgXBuDBEpbvUqXhZ
+ CVEHGo3EkByRGanTYD5DRLyIA+UiL2gRWlIsN29mDzFl466Y00epONUMbhDg==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Research planning session
+Date: Sun, 20 Dec 2026 11:01:00 +0000
+Message-ID: <e3-dev-0122@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+You are invited to the Research planning session. Please take a moment to rev=
+iew this update.
+Agenda: Q4 travel policy.
+Joining notes: http://portal.acme-lab.test/calendar/q4-travel-policy-9840
+
+Thank you,
+ACME Lab Scheduling

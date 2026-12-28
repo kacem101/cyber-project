@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798076705; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=zXv/hKF1LylNTsRb7jEgujyt/RuXTZTR56QDpkkbHY4=;
+ b=iOL7raFInAL3W1aCc7XacyNFWFLZkPIyrbQHK3blElSIOQsurYKlUTXRqSWts6DvMo6cJ
+ B8eaxcC4RGm75YAfnrljFcH33rb+bTUMxyGd8URKyxY0RQCW1Ne1iK46u9EqRD/jw1hvVsR
+ yPAOaDfPC6uIVW+4MmRniH/9b/kSz1q2ZmpJS+18JyMWDrGpoKaRtRX1lkiJhxImO9U61r+
+ wFYfD69FWYLuwAnxJBEnfGhTeQQbh/Y3eGFjLpCat+h/RB2yMN39QT54DD7RR7d3wx8ojTy
+ EclTzUvpuCa1a59SrJ0muswodAiuonpwt5mM23GA0nwBRJ1aSuyU7R8ZXRsA==
+From: ACME Lab IT Desk <it-desk@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Finance update: winter closure plan
+Date: Thu, 24 Dec 2026 01:45:06 +0000
+Message-ID: <e6-live-01@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Time-sensitive: please check today.
+The Finance team has published an updated winter closure plan.
+Please review it here: http://portal.acme-lab.test/notices/winter-closure-pla=
+n-6889
+
+Regards,
+ACME Lab IT Desk

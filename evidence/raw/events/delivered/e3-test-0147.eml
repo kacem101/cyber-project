@@ -1,0 +1,62 @@
+Return-Path: <support@acme-l4b.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:47 +0000 (UTC)
+Received: from sim.se-lab.test (unknown [10.77.0.99])
+	by mail.acme-lab.test (Postfix) with ESMTP id A71EB1DFCF1
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:47 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=acme-l4b.test header.s=s1 header.b=qjVJXIFq;
+	spf=pass (mail.acme-lab.test: domain of support@acme-l4b.test designates 10.77.0.99 as permitted sender) smtp.mailfrom=support@acme-l4b.test;
+	dmarc=pass (policy=quarantine) header.from=acme-l4b.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074906; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=k6JKLAu/7la6uCpNAObO4FB3BBqEoWJmvsnY94i0hXo=;
+ b=qjVJXIFqDiC+gm0+lUEISwF0g+1xEq5MewvN2CXr7XTJxBSPF7H5Snb6uL+Ey2Y9bUkxG
+ Vi28RuWlB6mKLGBN7aSRCRPWHmV+PZRiBGN+0aEM5zDpr1nwCtcKSYGvncQge2I8EV2PKmt
+ IezzHgGvh6R+92SGWZh1jTI+Y5wA9qKvdp0NwD4M1fCQIqesRatxKUB2hby8F2MxvR7z3sj
+ 518s7KE12/Y26r2grGzKq3ceA+Qd0vZZ7cW3WATmiKk4hRJkmqNOWRTf4fyaPbF6PTKAzI/
+ 4yHNhwcr/oMmrEmkIkUiFUAK7z9GdiXXFTHJv1ttHM1fjUVtEmzLAbEhsEcQ==
+From: ACME Lab IT Support <support@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: Shared document: equipment return form
+Date: Tue, 22 Dec 2026 11:26:00 +0000
+Message-ID: <e3-test-0147@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[37];
+	DMARC_POLICY_ALLOW(-0.50)[acme-l4b.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.99:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	R_DKIM_ALLOW(-0.10)[acme-l4b.test:s=s1];
+	MISSING_XM_UA(0.00)[];
+	ASN_FAIL(0.00)[99.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_DN_NONE(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	DKIM_TRACE(0.00)[acme-l4b.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: A71EB1DFCF1
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Hello team,
+
+Please take a moment to review this update.
+A equipment return form has been shared with you for the Research team.
+Open it here: http://portal.acme-l4b.test/docs/equipment-return-form-7476
+
+Best,
+ACME Lab IT Support

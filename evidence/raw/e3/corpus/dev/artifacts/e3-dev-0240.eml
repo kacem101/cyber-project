@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074901; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=JUAvHnQ3XPA/DOVG7ZYe6Rlam39kSx5wtZRZPzk3Wdg=;
+ b=Plhs1sloe5c19KQh2qh+M/eBikwAiubogYVjCGBgAUEDrTbhaoDXaRNKx1apH/uixfcUN
+ pCufz1GV9uslaPAYcNIJKTgc4ZcKs0b6KVnr+DADoEAgGaXFBVebPVQoOl++auZWuq4aiFZ
+ lKzm0n9HWW8WjzHE2V+YzGRL5NjFW6BXQbGhB65ZkIirWzoyEhyViNfgqZtS+WnVhZYRRWx
+ 8xmCxszLRpi2a/kFiEoRZdf8NQcerT01AeGyGbrsdSRGpXaJ3KupXe/qccdleIxYdlW++Ne
+ eybmYP+LKuvXy4QKXFieofW6HJPxBNzFNjrKyxx9nkv/t4tEy9w3AyzfSZoQ==
+From: ACME Lab People Team <people@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Finance briefing: expense guidelines
+Date: Sun, 20 Dec 2026 12:59:00 +0000
+Message-ID: <e3-dev-0240@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Action requested by Friday.
+The People Team has posted the latest expense guidelines for Finance.
+Review the details here: http://portal.acme-lab.test/policies/expense-guideli=
+nes-1179
+
+Best,
+ACME Lab People Team

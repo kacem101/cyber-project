@@ -1,0 +1,46 @@
+{
+  "captured_at_utc": "2026-12-24T01:28:45Z",
+  "tool": "playwright-python",
+  "records": [
+    {
+      "file": "screenshots/e5_portal_notice.png",
+      "sha256": "93fec1005978102a043f005f2c4584707f0f26f3c9a9845167075be81d59a0f6",
+      "bytes": 89247,
+      "captured_at_utc": "2026-12-24T01:28:42Z",
+      "url": "http://10.77.0.80:8080/notice?agent_id=DEMO-001&arm=control&cycle=0&replication=0&dataset=demo",
+      "title": "ACME Lab \u2014 Staff Training Notice (Synthetic)",
+      "note": "Portal notice page (dataset=demo). No credential fields.",
+      "dom_check": {
+        "inputs": 0,
+        "forms": 0,
+        "passwordFields": 0,
+        "clickLink": true,
+        "reportLink": true,
+        "simulationBanner": true,
+        "noCredentialFields": true
+      }
+    },
+    {
+      "file": "screenshots/e5_portal_training.png",
+      "sha256": "d63ae076be09b8b74d7aad43a76ae31ab9af3324aa87bac8fcbf431c5977fcef",
+      "bytes": 80664,
+      "captured_at_utc": "2026-12-24T01:28:43Z",
+      "url": "http://10.77.0.80:8080/training?agent_id=DEMO-001&arm=control&cycle=0&replication=0&dataset=demo",
+      "title": "ACME Lab \u2014 Training Module (Synthetic)",
+      "note": "Training module page after clicking Open training module (dataset=demo)."
+    },
+    {
+      "file": "screenshots/e5_portal_report_confirmation.png",
+      "sha256": "6b5e44ebe8535e9d1a1bab8513f89f7b802eabe4efb05316f5dc2d9624256058",
+      "bytes": 65466,
+      "captured_at_utc": "2026-12-24T01:28:45Z",
+      "url": "http://10.77.0.80:8080/report?agent_id=DEMO-001&arm=control&cycle=0&replication=0&dataset=demo",
+      "title": "ACME Lab \u2014 Report Received (Synthetic)",
+      "note": "Report confirmation page after clicking Report to security (dataset=demo).",
+      "dom_check": {
+        "inputs": 0,
+        "forms": 0
+      }
+    }
+  ]
+}

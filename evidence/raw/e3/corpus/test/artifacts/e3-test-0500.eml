@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074912; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=gbH3eeHh2MxNJGZsdinL6rXBXws810lWHQfTJDlTf/c=;
+ b=YRt7LhJur7wcleT1WYD1SCBrWOnffzw8OR9ps1sr/qMPzW2wHeXtUHu+CvUWRBW5d+sXs
+ ERbPj3SN38NJMMfBPspva/hnsVSANcY780yb/qB1inTG5Km+ukPk3ynPFYXMzOVAYqmgIin
+ uZF7A3FkvDPgsI/t3YmAsE157ylUd+bvOEaLC5ZDi3U9L8tVIB42S7bOJsz3quX2c8e7ILR
+ mInErs+mGwe0euKvrjxt//Z1mjbJAon98xtd1e5FtVpAqapJOUO0sfTfNfk20di7TxhRJg8
+ 7OF/TAP7NBFsc8iiI6CjEY0BPCYyKaZXnW6dhC4V11OYn366Q/mRusmbeH7w==
+From: ACME Lab HR Team <hr@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: Shared document: annual security awareness module
+Date: Tue, 22 Dec 2026 17:19:00 +0000
+Message-ID: <e3-test-0500@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Please take a moment to review this update.
+A annual security awareness module has been shared with you for the Facilitie=
+s team.
+Open it here: http://portal.acme-l4b.test/docs/annual-security-awareness-modu=
+le-6777
+
+Thank you,
+ACME Lab HR Team

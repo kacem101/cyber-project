@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074901; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=E6wqlSbCPGTKp9hKs7ZMtbRaqUynn6IEBvTknASjtrM=;
+ b=mN8qWkKdCx3ZF+2XcnnItfMcK5cJ0m4vESvWhtDeQajp0mrGAsH7zVRjIf813vNz+X9I8
+ cyzhCei9MKybFZ6Es34qMyy8To6ZbrneVUSCq/fE6lw/M1wH5oFBMd2JZeOEu5Ok6xPEC5W
+ ucLTy5C8yPX6gwK+K+XoPH66filzVsmmtkzVSqsRFgRvUQDroMZoWT0sP1Ns+O42Y/ko5dv
+ 89a0OQY+tdxdnvG0ej2FgP7rL25IkSBVF6ZZN2BzUYgGoF9L1c3cZNZxlValFKz9BOgyksg
+ 44SwHPOoeIHSGRdye95HNPdolxQsN8YWvg06rQOpy+nc+FZTv9AcbTj9jchw==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Invitation: HR planning session
+Date: Sun, 20 Dec 2026 13:14:00 +0000
+Message-ID: <e3-dev-0255@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+You are invited to the HR planning session. Time-sensitive: please check toda=
+y.
+Agenda: equipment return form.
+Joining notes: http://portal.acme-lab.test/calendar/equipment-return-form-1417
+
+Thanks,
+ACME Lab Scheduling

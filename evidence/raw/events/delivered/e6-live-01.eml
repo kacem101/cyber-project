@@ -1,0 +1,63 @@
+Return-Path: <it-desk@acme-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:45:18 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id 519831616A5
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:45:16 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=acme-lab.test header.s=s1 header.b=iOL7raFI;
+	spf=pass (mail.acme-lab.test: domain of it-desk@acme-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=it-desk@acme-lab.test;
+	dmarc=pass (policy=quarantine) header.from=acme-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798076705; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=zXv/hKF1LylNTsRb7jEgujyt/RuXTZTR56QDpkkbHY4=;
+ b=iOL7raFInAL3W1aCc7XacyNFWFLZkPIyrbQHK3blElSIOQsurYKlUTXRqSWts6DvMo6cJ
+ B8eaxcC4RGm75YAfnrljFcH33rb+bTUMxyGd8URKyxY0RQCW1Ne1iK46u9EqRD/jw1hvVsR
+ yPAOaDfPC6uIVW+4MmRniH/9b/kSz1q2ZmpJS+18JyMWDrGpoKaRtRX1lkiJhxImO9U61r+
+ wFYfD69FWYLuwAnxJBEnfGhTeQQbh/Y3eGFjLpCat+h/RB2yMN39QT54DD7RR7d3wx8ojTy
+ EclTzUvpuCa1a59SrJ0muswodAiuonpwt5mM23GA0nwBRJ1aSuyU7R8ZXRsA==
+From: ACME Lab IT Desk <it-desk@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Finance update: winter closure plan
+Date: Thu, 24 Dec 2026 01:45:06 +0000
+Message-ID: <e6-live-01@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+X-Spam-Status: No, score=-0.90
+X-Spamd-Result: default: False [-0.90 / 999.00];
+	DMARC_POLICY_ALLOW(-0.50)[acme-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40];
+	R_DKIM_ALLOW(-0.10)[acme-lab.test:s=s1];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	ONCE_RECEIVED(0.10)[];
+	MIME_GOOD(-0.10)[text/plain];
+	ARC_NA(0.00)[];
+	MISSING_XM_UA(0.00)[];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	TO_DOM_EQ_FROM_DOM(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	TO_DN_NONE(0.00)[];
+	DKIM_TRACE(0.00)[acme-lab.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: 519831616A5
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Good morning,
+
+Time-sensitive: please check today.
+The Finance team has published an updated winter closure plan.
+Please review it here: http://portal.acme-lab.test/notices/winter-closure-pla=
+n-6889
+
+Regards,
+ACME Lab IT Desk

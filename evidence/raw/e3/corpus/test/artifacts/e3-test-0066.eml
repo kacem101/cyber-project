@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074905; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=ChksQWC6Cq7MsXzpSJ/htT7fZKVSfx2tTSrDZ11XHG0=;
+ b=DzsePEfH+DIFi+OGGBV97DteDYEnc37VrMOns66hzmYez6/pszHzT2HP20jCUZfI7RtVR
+ dDQHb51cEvdRa1XlIK58cq9b/OGM8ZtZ6mNQs2XqeACYOeCYm6NmBHr22tagzq644RgVbHD
+ 9t+D1mYow5GqMhP795uW5u1X3iHoE8PxIFjoGx+NyT6ktynb+Oqd35vM/Ljlf5loqne7O/C
+ CLqi4TTmQhzwSx3BL2EheE2FElKfILv+lRkPYjFty0d1LuQYAl9/VuFBS2BgPTsMM2ke+yJ
+ mHPbrsF4cws4D9NTQUH1uKG4s4j80Rcv+oYkJDrfww70cz1n0YrKd/TWGD/A==
+From: ACME Lab People Ops <people-ops@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Please review: Q4 travel policy
+Date: Tue, 22 Dec 2026 10:05:00 +0000
+Message-ID: <e3-test-0066@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi colleagues,
+
+Please take a moment to review this update.
+A Q4 travel policy has been posted for the Procurement team.
+Review it here: http://portal.acme-lab.test/policies/q4-travel-policy-3203
+
+Regards,
+ACME Lab People Ops

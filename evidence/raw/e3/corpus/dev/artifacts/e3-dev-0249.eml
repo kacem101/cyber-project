@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074901; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=mnrXvvGUGtcQzcmaxU8OxLhWGwnCPnL+A8JWpmH0eWQ=;
+ b=c9kIR1dPCLATTCFwLUKK1IaVyVWmxrO7yDgAAdBK25Z6226fSUSXEUatIfLthU87WtuXq
+ +qGViTGSlOYa6KamK1eiEYUv/S9bc3A9Pd+UQkKA7NvsYROZo90RLg6/DGCBhMD5fjGOS9z
+ DLELSrvfSjJKkZJ0/IqVlFonEGS5IrbfjlwxvMewoPHw++RlENPd5aH7NNR+S2rdT5gHHey
+ tQK1x2g/5DWpeLyUBw94RC/SbOi4rQFQBZBYC077vxf3rCY8tR283Vbwyl6NDRj09ZK+8gU
+ 496DEwBz3rBiPR9xDc8AjqHD//Qodae5d9+156P4LeIYNeAeal7exSgF+85Q==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab news - autumn seminar series
+Date: Sun, 20 Dec 2026 13:08:00 +0000
+Message-ID: <e3-dev-0249@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+No action is needed if you have already registered.
+This month's Partner Lab briefing covers the autumn seminar series and the ve=
+ndor onboarding checklist.
+Read the full briefing: http://partner-lab.test/updates/vendor-onboarding-che=
+cklist-6614
+
+Thanks,
+Partner Lab News

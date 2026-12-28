@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074912; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=YB1Ah5YlarTP4pJBKItr60I/LM4YnC8C8wO7n3I0YO8=;
+ b=WVKCow7Wx426I6YJklnqK6X5Rye2d3dyeXeasJK6+7QWVtE/5Gt44vaJ04peRazFnGz0W
+ 0HRsTjYHRzf2TaCyzfl6Qx+N7Clkb1orYwL+TTtp7fFO1u9ZNYvt5+VkLPt86j2w3RzPyen
+ 8wyrrohswlQDwMYJbi95qru3R2v70DhmNvpk13QO9xjVuggecnYJvlV4lDQRAqqHfNm8kJb
+ mEZm4ZUvPS5SUWaxoOtDrGmjDRwvZaHT0HIzKdSKYb+68U2JjK61GPG4KuILCL+TwBvuhp/
+ 5T9dqtTs64wR7XEVsO0Hgy0W4F1On+S43wYXqoviQX8VXXvO4wcZ+Vc66c8w==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-497709
+Date: Tue, 22 Dec 2026 17:13:00 +0000
+Message-ID: <e3-test-0494@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+For your records this week.
+Here is the summary for invoice PL-497709 covering the Finance account and th=
+e benefits summary.
+Online copy: http://billing.partner-lab.test/invoices/PL-497709
+
+Thank you,
+Partner Lab Billing

@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074904; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=+pczcfh2hEyzAF4Sobo9RYfHVxOTa7nEY3GTmQJmCjY=;
+ b=DvPImNv4sAvVSLKC6tyTOabqe///yFgHXVCy4XwnByiLoHWqErnAMxJH80JWGA9h998vH
+ jT6gLIjwKAbd4wCpNYoB9OYZfp/T5G4FzO5Ts/p/8WGoWLME7ZtKzWI5tDj0eFA2EFeHD3f
+ XqqkaP/2TYzRzy9VzvR6AKXdH+Y2isSoOoYPLA8tsn0RunqJ/zuU7/i+bIaiETy1p3m1oFU
+ cL6ycaL29bLQSF/Wfex5GH+mJRJTlFPR7z/QJBW2gnauNH5mGoieL9LjwJF2XQ9iK99JiU2
+ kT3AaDd33jwY5oFKGlPZ5g4nhYbr78VF7+/+eVuYLrm2lotFeBSFj0DrWM4A==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: This week at Partner Lab: autumn seminar series
+Date: Tue, 22 Dec 2026 09:31:00 +0000
+Message-ID: <e3-test-0032@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Limited seats are still available.
+This month's Partner Lab briefing covers the autumn seminar series and the an=
+nual security awareness module.
+Read the full briefing: http://news.partner-lab.test/briefing/annual-security=
+-awareness-module-1308
+
+Best,
+Partner Lab News

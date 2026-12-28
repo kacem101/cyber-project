@@ -1,0 +1,63 @@
+Return-Path: <hr@acme-l4b.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:49 +0000 (UTC)
+Received: from sim.se-lab.test (unknown [10.77.0.99])
+	by mail.acme-lab.test (Postfix) with ESMTP id 6DC471DFCF1
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:49 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=acme-l4b.test header.s=s1 header.b=fzgSK3yN;
+	spf=pass (mail.acme-lab.test: domain of hr@acme-l4b.test designates 10.77.0.99 as permitted sender) smtp.mailfrom=hr@acme-l4b.test;
+	dmarc=pass (policy=quarantine) header.from=acme-l4b.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074907; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=CGDE55Jt4V5giH0ZKVjYVT8PIwr2FHBhD9n1m39Y35s=;
+ b=fzgSK3yNctvD1oTBNLaJY7yM20zM5sM8mw9u7LBqZ4woQ/Wex3Yf4ORVGadTjPg+8TQ1m
+ FxV1pGGYC6/HuWftzGdjNRploSNFsWi3ReINt74CEW/g75tau+UYcEzqOovYnZP7JTq6jgt
+ fyQxFJu4fIiS3QRKV0Pud6vYe575tIuU955FnEvfOmtNcwsIaW2XOdBBvwQWOYGO0OCNLbT
+ MO1g5TKkZvWoFlY2jtrWcAEz26h6qarQA/bGXz8kU5aFKBHfR6pKGPpsgWu9ZkZXjDotHa4
+ i/eLowu05resL8awm8u/1knQ0phMnULdA0exLLh+waM/N/02MldITSnllyyg==
+From: ACME Lab HR Team <hr@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: Shared document: vendor onboarding checklist
+Date: Tue, 22 Dec 2026 12:31:00 +0000
+Message-ID: <e3-test-0212@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[36];
+	DMARC_POLICY_ALLOW(-0.50)[acme-l4b.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.99:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	R_DKIM_ALLOW(-0.10)[acme-l4b.test:s=s1];
+	MISSING_XM_UA(0.00)[];
+	ASN_FAIL(0.00)[99.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_DN_NONE(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	DKIM_TRACE(0.00)[acme-l4b.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: 6DC471DFCF1
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Good morning,
+
+Reminder: please review at your convenience.
+A vendor onboarding checklist has been shared with you for the IT team.
+Open it here: http://portal.acme-l4b.test/docs/vendor-onboarding-checklist-29=
+07
+
+Thanks,
+ACME Lab HR Team

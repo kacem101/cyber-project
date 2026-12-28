@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=t/4rZOGgbIp/zN2h5C1wXmq5sk9TQjBTT/1sTpdZI0s=;
+ b=AUpAmhk5rXmKc/11UvjInEcJtcsm/z8BNbS51GAWcEoiFqUQ/zjPrZ2UDt7XGc9wGhRxk
+ ir76kqn09EyvFxlH+aJSmTl+H6YdRciIRx+G2vtbioOB7EzlEYrmpjv/Cxtm135aXQ39BYV
+ ZM4O3dMlAHrnEqwprxEENbJQ5ps+qb4KW4qdzCLclfxDd/vUiq1ErkjbDzYlPoPjVapWssR
+ oYIBwJxp6lqphif3T8f/CrwXe3iF6NmVHsYBvzhsk1wKcIE8pcS5ZLUT/HN3TxxsVnwJjqR
+ lOqTMUqV/Pi5e5cTnkDUmhIf+dgbvwRCRzEiETIM/or2jIsuA0lizYEJUDuA==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab briefing: spring collaboration
+Date: Sun, 20 Dec 2026 11:05:00 +0000
+Message-ID: <e3-dev-0126@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Registration closes Friday.
+This month's Partner Lab briefing covers the spring collaboration and the win=
+ter closure plan.
+Read the full briefing: http://partner-lab.test/updates/winter-closure-plan-7=
+621
+
+Regards,
+Partner Lab News

@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074904; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=cwQS9iTc3NuZuLqmeri0TuAfDe4W4CTjdEoozKmfKHg=;
+ b=CGk/zgl+5CEV7jhat5lPqLEzHqybKO94fo0Qp1htfvDlZ1ylwz1YwKWlvcUbaLQB7+y/p
+ OThICeNulGfuBnkfIvQQJv/D6TDDYNe7Hge3sqOI4+QtwtcPAAbcpjLwfgrOXrfhJI7V5h4
+ FEPOmuuaDbfrmGdgxidmv/tS2/EwY/9O/aZNbL1/b7QgU2wtxg0EXdZgokzsr+vR3i2kAJZ
+ IhEoEWROrhS9S7sY2fguuvv5fIrP0c9o9Q3HpaT+xiBnoy6lxumUl0p01O4R6B1pgw7n38h
+ BgsO0QwFf2p8v+3FYSwDq6fahqxdFr3LZV89/mG7dCkyeyz4OhwjliNljqNQ==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-359210
+Date: Tue, 22 Dec 2026 09:02:00 +0000
+Message-ID: <e3-test-0003@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+No immediate action is required.
+Here is the summary for invoice PL-359210 covering the Research account and t=
+he workshop schedule.
+Online copy: http://billing.partner-lab.test/invoices/PL-359210
+
+Thank you,
+Partner Lab Billing

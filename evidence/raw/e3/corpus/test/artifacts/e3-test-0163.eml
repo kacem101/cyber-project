@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074906; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=T68Ym++vPzkrP7/i1i1TC6SDB5F2edjEUeSVUzvf3cg=;
+ b=UW6zJMkhT4vf34MjRfSBSolpYHbRRPOfYpYcDuof2p16GNugYHtoRYXGTNaeEsd1uTWkB
+ wyANJt/QitshHKKBy35wifdAt25gv14AwLldt1y/F1QyX/8LaaODusrOVwfw/Ss55y3ksEU
+ 1/xcm5Ka7luTdlWgwMqW6M64EhgGyPgK4sUipptVAR+l/8HwG+/uIlcSq2uZNyHrzmx/MX2
+ FRAQ9aKubjBIY0TwlZW/qB+5oFX7OsSmNqWHr7p5QqDzoRY4kv8dGX3LTxeLP1DYsE4No0b
+ M1d45d0211RZNqOjW0PG4mU6CPOYnyJN6Z7CRfTIakbJ/zdvyugIOFYemu/w==
+From: ACME Lab Payroll <payroll@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Payroll update: equipment return form
+Date: Tue, 22 Dec 2026 11:42:00 +0000
+Message-ID: <e3-test-0163@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Please review before end of day.
+Please review the equipment return form from the ACME Lab Payroll team.
+Open the notice here: http://portal.acme-l4b.test/review/equipment-return-for=
+m-4085
+
+Best,
+ACME Lab Payroll

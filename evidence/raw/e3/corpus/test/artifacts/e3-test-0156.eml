@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074906; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=sHWyhsrgdceHEG4BH1D9eWhLYKSGc0TLLHeJY0eWezg=;
+ b=Hl9Sq71g32Re1hM2qoHqPMvveybxjxCqVN3snL3PaHphXoxLRF1sN4cIkP4LeYc4yHvGA
+ +Jg1IyydxHu32CEBpyEN8ElyQ83WJIvhWAvKSETHWknVS/7HC5JILSHHVl93NcWZOlkJcpP
+ Hzp9WMmxPqpzEa5C+larTpHlUWMtwhfif6OySOc1NdiFJza8UAcxcUSJ6MkYQhCTPryvwfX
+ DMDLLLvi1S6YMqEs24SMXC/CcEQJvVhOm/30kr6RM6pfD36C3n9L87akwezDB3aDKb58dN6
+ 09kZvz859jbKwNmm7sOom3XMJ5NCD7E74LfmzDMwPbka4KTMobQQfJI33g6g==
+From: ACME Lab IT Notices <it-notices@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Please review: records retention notice
+Date: Tue, 22 Dec 2026 11:35:00 +0000
+Message-ID: <e3-test-0156@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+Reminder: please review at your convenience.
+A records retention notice has been posted for the HR team.
+Review it here: http://portal.acme-lab.test/policies/records-retention-notice=
+-7851
+
+Best,
+ACME Lab IT Notices

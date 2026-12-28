@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=AqIKl9640tnCKHjE0OmkJAwsjYj4dewFeNxE6dVO9m8=;
+ b=lUaHTB1rF+IVuaPgCTLozxKV2n1Lcusw934Qr9rkVNI/U3+onG0gwt6ZLnsTV+nwG74Qx
+ 3h51i6JNbiCdpBCgsMkmaZErzxXsZZPm8ZSpzDVq4XI5+876W5qzknw6yj8JAUUkK3+q4ds
+ R0YpePPj8a1k05VxqSpbS3Tc3OS9kPP6MIP/Iey4mKgevI7Qu0MCH5TTcUuWimXJl9HHGju
+ hcPW/rCtxTbN97wmlLp1HqwPDmy5N02cTRfIWncSwDtv5jikt+oxG/tywTeGWzs2ALbX/hg
+ RRIrYpTaw58/nmrKAkl9MYWBNLh+O86zgQ/WAgfuBxh8qqccw71ScyyoC0Sg==
+From: ACME Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Research notice: workshop schedule
+Date: Tue, 22 Dec 2026 14:37:00 +0000
+Message-ID: <e3-test-0338@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+For your attention this week.
+Please review the workshop schedule from the ACME Lab Billing team.
+Open the notice here: http://portal.acme-l4b.test/review/workshop-schedule-11=
+31
+
+Best,
+ACME Lab Billing

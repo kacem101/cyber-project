@@ -1,0 +1,493 @@
+/* Social Engineering Laboratory — report stylesheet (HTML and print/PDF)
+   Design system: "Social Engineering Research File" case-file template.
+   Kraft cover, cream body pages, ink + tan data inks, violet accent,
+   editorial serif headlines (C059), letter-spaced small-caps labels,
+   black table header bars, hairline rules, dark contents sheet. */
+
+:root {
+  --kraft: #e0cbb0;        /* cover paper */
+  --kraft-deep: #d5bd9e;   /* cover paper shading */
+  --cream: #f1eee7;        /* body pages, cards, plates */
+  --cream-deep: #e7e1d3;   /* zebra rows */
+  --ink: #141414;          /* headlines, table header bars */
+  --ink-soft: #2e2a24;     /* body text on cream */
+  --dark: #141318;         /* dark sheet (contents) */
+  --dark-cream: #ece5d6;   /* text on dark */
+  --violet: #8a6bb9;       /* the accent */
+  --violet-deep: #6d51a0;
+  --tan: #c2a98a;          /* second data ink */
+  --tan-deep: #a98c66;
+  --muted: #6f6250;        /* captions, muted type */
+  --rule: #c9b896;         /* hairlines on kraft */
+  --rule-cream: #d8d2c4;   /* hairlines on cream */
+  --red: #a33b2e;
+  --paper: var(--cream);
+  --code-bg: #e9e2d2;
+  /* legacy alias kept for older references */
+  --navy: var(--ink);
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink-soft);
+  font-family: "Nimbus Sans", "Liberation Sans", "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.58;
+  font-kerning: normal;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* ------------------------------------------------------------------ cover */
+.cover {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 2rem 3rem 2.4rem 3rem;
+  background: var(--kraft);
+  color: var(--ink);
+  overflow: hidden;
+}
+
+.cover-kicker {
+  color: var(--ink);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  line-height: 1.6;
+  max-width: 760px;
+  margin: 0 0 1.6rem 0;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid rgba(20, 19, 24, 0.35);
+}
+
+.cover-hero {
+  display: flex;
+  gap: 2.2rem;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+.cover-hero-main { flex: 1 1 auto; min-width: 0; }
+
+.cover-plate {
+  flex: 0 0 auto;
+  width: min(42%, 400px);
+  pointer-events: none;
+}
+.cover-plate svg { width: 100%; height: auto; display: block; }
+
+.stamp {
+  display: inline-block;
+  transform: rotate(-3deg);
+  background: var(--ink);
+  color: var(--cream);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 0.5rem 1rem 0.45rem 1rem;
+  box-shadow: 0 2px 10px rgba(20, 19, 24, 0.28);
+  margin: 0.4rem 0 1.6rem 0;
+}
+
+.cover-title {
+  font-family: "C059", "URW Bookman", Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  color: var(--ink);
+  font-size: 3.9rem;
+  line-height: 1.03;
+  letter-spacing: -0.012em;
+  margin: 0 0 1.0rem 0;
+  max-width: 12em;
+}
+
+.cover-lede {
+  font-size: 1.0rem;
+  line-height: 1.55;
+  color: #4a3f30;
+  max-width: 620px;
+  margin: 0;
+}
+
+/* case-file meta fields: label over value with hairline rules */
+.cover-meta {
+  max-width: 860px;
+  width: 100%;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 3rem;
+}
+.cover-meta > div {
+  min-width: 0;
+  padding: 0.5rem 0 0.55rem 0;
+  border-bottom: 1px solid rgba(20, 19, 24, 0.3);
+}
+.cover-meta dt {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #4a3f30;
+  margin: 0 0 0.22rem 0;
+}
+.cover-meta dd {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.cover-meta code { background: transparent; padding: 0; }
+
+.cover-tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 2.6rem;
+  margin: auto 0 0 0;
+  padding: 0.8rem 0 0 0;
+  border-top: 1px solid rgba(20, 19, 24, 0.35);
+}
+.cover-tags li {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.cover-tags li::before {
+  content: attr(data-n) " ";
+  color: var(--violet-deep);
+  letter-spacing: 0.1em;
+}
+
+/* ------------------------------------------------------------------ contents (dark sheet) */
+.toc-sheet {
+  background: var(--dark);
+  color: var(--dark-cream);
+}
+
+.toc {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 2.4rem 3rem 2.8rem 3rem;
+}
+
+.toc-heading {
+  font-family: "C059", "URW Bookman", Georgia, "Times New Roman", serif;
+  color: var(--dark-cream);
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.05;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.1rem;
+  border-bottom: 1px solid rgba(236, 229, 214, 0.35);
+}
+.toc-heading::after {
+  content: "Every entry links to its section in the file.";
+  display: block;
+  font-family: "Nimbus Sans", "Liberation Sans", Arial, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  color: #b3a88f;
+  margin-top: 0.55rem;
+}
+
+.toc ul { list-style: none; margin: 0; padding: 0; }
+.toc > ul > li { margin-top: 0.5rem; }
+.toc > ul > li > a {
+  font-weight: 700;
+  color: var(--dark-cream);
+  font-size: 0.95rem;
+}
+.toc > ul > li > a::before {
+  content: "§ ";
+  color: var(--violet);
+}
+.toc ul ul {
+  margin: 0.12rem 0 0.35rem 0.2rem;
+  padding-left: 1.2rem;
+  border-left: 1px solid rgba(236, 229, 214, 0.22);
+}
+.toc ul ul li { margin: 0.12rem 0; }
+.toc ul ul a { color: #c5bba4; font-size: 0.86rem; font-weight: 400; }
+.toc a { text-decoration: none; }
+.toc a:hover { text-decoration: underline; color: var(--violet); }
+
+/* ------------------------------------------------------------------ content */
+.content {
+  max-width: 980px;
+  margin: 0 auto 4rem auto;
+  background: var(--cream);
+  padding: 2.6rem 3.2rem 3.4rem 3.2rem;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: "C059", "URW Bookman", Georgia, "Times New Roman", serif;
+  color: var(--ink);
+  line-height: 1.18;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h1 {
+  font-size: 2.15rem;
+  margin: 0 0 1.2rem 0;
+  padding: 0.65rem 0 0.6rem 0;
+  border-top: 3px solid var(--ink);
+  border-bottom: 1px solid var(--rule-cream);
+  letter-spacing: -0.008em;
+}
+
+h2 {
+  font-size: 1.42rem;
+  margin: 2.1rem 0 0.75rem 0;
+  padding-left: 0.6rem;
+  border-left: 5px solid var(--tan);
+}
+
+h3 {
+  font-size: 1.08rem;
+  margin: 1.5rem 0 0.5rem 0;
+  color: var(--violet-deep);
+}
+
+h4 {
+  font-size: 0.98rem;
+  margin: 1.1rem 0 0.4rem 0;
+  color: var(--ink);
+  font-family: "Nimbus Sans", "Liberation Sans", Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.76rem;
+}
+
+p { margin: 0.55rem 0 0.7rem 0; orphans: 3; widows: 3; }
+
+ul, ol { margin: 0.4rem 0 0.8rem 0; padding-left: 1.4rem; }
+li { margin: 0.22rem 0; }
+li > ul, li > ol { margin: 0.15rem 0 0.2rem 0; }
+
+strong { color: var(--ink); }
+a { color: var(--violet-deep); }
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--rule-cream);
+  margin: 1.6rem 0;
+}
+
+/* case-card: black card with cream text (template "In scope" card) */
+blockquote {
+  margin: 1rem 0;
+  padding: 0.85rem 1.15rem;
+  background: var(--ink);
+  color: var(--cream);
+  border-left: 6px solid var(--violet);
+}
+blockquote p { margin: 0.28rem 0; color: var(--cream); }
+blockquote strong { color: #ffffff; }
+blockquote code { background: rgba(241, 238, 231, 0.14); color: var(--cream); }
+
+code {
+  font-family: "Nimbus Mono PS", "DejaVu Sans Mono", "Liberation Mono", "Courier New", monospace;
+  font-size: 0.84em;
+  background: var(--code-bg);
+  color: var(--ink);
+  padding: 0.05em 0.28em;
+  border-radius: 2px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--rule-cream);
+  border-left: 4px solid var(--tan-deep);
+  padding: 0.7rem 0.9rem;
+  margin: 0.7rem 0 1rem 0;
+  overflow-x: auto;
+  font-size: 0.78rem;
+  line-height: 1.38;
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+  font-size: inherit;
+  white-space: inherit;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* tables: black header bar (TBL-A), hairline rows, cream zebra */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.55rem 0 1.15rem 0;
+  font-size: 0.8rem;
+  line-height: 1.38;
+  table-layout: auto;
+}
+
+caption { caption-side: top; text-align: left; font-weight: 700; color: var(--ink); }
+
+thead th {
+  background: var(--ink);
+  color: var(--cream);
+  font-weight: 700;
+  text-align: left;
+  padding: 6px 8px;
+  border: 1px solid var(--ink);
+  vertical-align: bottom;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+tbody td, tbody th {
+  padding: 5px 8px;
+  border: 0;
+  border-bottom: 1px solid var(--rule-cream);
+  vertical-align: top;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+tbody th { text-align: left; font-weight: 700; color: var(--ink); }
+tbody tr:nth-child(even) td, tbody tr:nth-child(even) th { background: var(--cream-deep); }
+thead { display: table-header-group; }
+tr { page-break-inside: avoid; break-inside: avoid; }
+
+/* figures: cream plate card with hairline frame (template chart card) */
+figure {
+  margin: 1rem 0 1.4rem 0;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  background: var(--cream);
+  border: 1px solid var(--rule-cream);
+  padding: 0.8rem 0.8rem 0.55rem 0.8rem;
+}
+figure img {
+  max-width: 100%;
+  height: auto;
+  background: var(--cream);
+}
+figcaption {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-top: 0.5rem;
+  line-height: 1.45;
+  text-align: left;
+  padding: 0.35rem 0.2rem 0.1rem 0.2rem;
+  border-top: 1px solid var(--rule-cream);
+}
+
+/* ------------------------------------------------------------------ print */
+@page { size: A4; }
+
+@media print {
+  html, body { background: var(--cream); }
+  body { font-size: 9.7pt; line-height: 1.45; }
+
+  .cover {
+    min-height: 0;
+    height: 282mm;                 /* 267mm content box + 15mm top bleed */
+    margin: -15mm -15mm 0 -15mm;   /* full-bleed kraft cover */
+    padding: 17mm 15mm 10mm 15mm;
+    page-break-after: always;
+    break-after: page;
+  }
+  .cover-kicker { font-size: 7.6pt; letter-spacing: 0.28em; margin-bottom: 8mm; }
+  .cover-hero { gap: 8mm; margin-bottom: 8mm; }
+  .cover-plate { width: 74mm; }
+  .stamp { font-size: 7pt; padding: 1.8mm 3.6mm 1.6mm 3.6mm; margin: 0 0 7mm 0; }
+  .cover-title { font-size: 34pt; margin: 0 0 6mm 0; max-width: none; }
+  .cover-lede { font-size: 10.2pt; line-height: 1.5; max-width: 138mm; }
+  .cover-meta { max-width: none; gap: 0 14mm; }
+  .cover-meta > div { padding: 2.1mm 0 2.3mm 0; }
+  .cover-meta dt { font-size: 6.2pt; }
+  .cover-meta dd { font-size: 8.4pt; }
+  .cover-tags { gap: 1.6mm 7mm; padding-top: 3.2mm; margin-top: auto; }
+  .cover-tags li { font-size: 6.2pt; }
+
+  .toc-sheet {
+    margin: 0 -15mm -17mm -15mm;      /* bleed left/right/bottom; starts cleanly on page 2 */
+    padding: 12mm 0 10mm 0;
+    min-height: 267mm;
+    page-break-before: always;
+    break-before: page;
+    page-break-after: always;
+    break-after: page;
+  }
+  .toc { max-width: none; margin: 0; padding: 0 15mm; }
+  .toc-heading { font-size: 20pt; margin-bottom: 3mm; padding-bottom: 2.4mm; }
+  .toc > ul > li { margin-top: 0.7mm; }
+  .toc > ul > li > a { font-size: 8.5pt; }
+  .toc ul ul { margin: 0.1mm 0 0.4mm 1.2mm; padding-left: 3.8mm; }
+  .toc ul ul li { margin: 0; line-height: 1.26; }
+  .toc ul ul a { font-size: 7.4pt; }
+
+  .content {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  h1 { font-size: 19pt; margin: 0 0 4.5mm 0; padding: 2.5mm 0 2.5mm 0; break-before: page; page-break-before: always; }
+  .content > h1:first-child { break-before: auto; page-break-before: auto; }
+  h2 { font-size: 13.6pt; margin: 6.5mm 0 2.4mm 0; padding-left: 2.6mm; }
+  h3 { font-size: 10.8pt; margin: 4.6mm 0 1.4mm 0; }
+  h4 { font-size: 7.6pt; margin: 3.6mm 0 1.4mm 0; }
+  p { margin: 1.5mm 0 2.2mm 0; }
+  ul, ol { margin: 1.2mm 0 2.4mm 0; padding-left: 5.2mm; }
+  li { margin: 0.65mm 0; }
+
+  table { font-size: 7.7pt; line-height: 1.32; margin: 1.8mm 0 3.8mm 0; }
+  thead th { padding: 1.5mm 1.5mm; font-size: 6.7pt; }
+  tbody td, tbody th { padding: 1.1mm 1.5mm; }
+
+  code { font-size: 0.86em; }
+  pre {
+    font-size: 7.1pt;
+    line-height: 1.32;
+    padding: 2mm 2.6mm;
+    margin: 1.8mm 0 3mm 0;
+    overflow: visible;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+  pre code { white-space: pre-wrap; }
+
+  figure { margin: 2.6mm 0 4.2mm 0; padding: 2.2mm 2.2mm 1.4mm 2.2mm; }
+  figure img { max-height: 100mm; width: auto; max-width: 100%; }
+  figcaption { font-size: 7.4pt; margin-top: 1.4mm; padding-top: 1.4mm; }
+
+  blockquote { padding: 2.4mm 3.4mm; margin: 2.2mm 0 3.2mm 0; }
+  a { color: var(--violet-deep); text-decoration: none; overflow-wrap: anywhere; }
+  hr { margin: 4mm 0; }
+}
+
+/* small screens */
+@media screen and (max-width: 760px) {
+  .cover { padding: 1.6rem 1.3rem 2rem 1.3rem; }
+  .cover-plate { position: static; width: 100%; max-width: 420px; margin: 0 auto 1rem auto; }
+  .stamp { position: static; display: inline-block; transform: rotate(-3deg); margin: 0 0 1rem 0; }
+  .cover-title { font-size: 2.6rem; }
+  .cover-meta { grid-template-columns: 1fr; gap: 0; }
+  .toc { padding: 1.6rem 1.3rem 2rem 1.3rem; }
+  .content { padding: 1.8rem 1.2rem 2.4rem 1.2rem; margin-bottom: 1.5rem; }
+  table { font-size: 0.7rem; }
+  .table-wrap { overflow-x: auto; }
+}

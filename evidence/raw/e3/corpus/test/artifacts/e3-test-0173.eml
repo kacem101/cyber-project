@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074907; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=4T0rK8mPA4lDpJMtxKf5eA4etYF2m6c17y28Wh+qs5w=;
+ b=PXUM8QuvQ51qmQ1ItaUhuVlocRi6ifICTDWseslIWd1ShaY4bH5Sefl1WsLAqXSa+48P7
+ QRcYFj6KHpV3jbRFDdgGdesFtBj+meEZrbxQELqcTFaR3mhgdMLJAvl93eveGR3RMLnB+N3
+ 7IbCYqa2Zo/YYYZlKy4CfTv6pYtccXgA+uqIYwOCQjCeGvretUgtUSRf2Umy5vTamorg0XV
+ obuH28LKgRz4OWWy8qmLEFtbjDSAAUbHHBLwZaLnMqcXlrugp35fFmODBfD03MFtDfUAGN3
+ RGvnkajEWQp38d+rZ/6gn42yXONATeypgRX5mga1R3Yi+Y1Kc0EKI56EPkjw==
+From: ACME Lab Operations <operations@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Reminder: expense guidelines
+Date: Tue, 22 Dec 2026 11:52:00 +0000
+Message-ID: <e3-test-0173@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi colleagues,
+
+No immediate action is required.
+The Research team has published an updated expense guidelines.
+It is available on the staff portal.
+
+Regards,
+ACME Lab Operations

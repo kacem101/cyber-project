@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=EPzdGh4RL47hRBZV+V4xMRdo0d0c+aySjXrumTbkY3o=;
+ b=HAm3AmT0pfUhicwkGZUBxXH3uG91AGbMRdPvq+fuL8dAeaEKT2qZNUh43N4JLu1qhNmDI
+ S2CHj6N967G+qt5cXW6po30dQrveOR1gNpquCzSlExVaorOegsjrMWXpouTppQeTA2imL8R
+ Sti5pTVDF2ToyetrraxSpXvwpjNh6wt3BHnLJfHhkds3ktfQxyxLPTLxIDCNAyiIzdL/AIA
+ EsEAV2LEaf40wnB/vzwxF6kpkDZR8qdld6UVkCPiOtUVBk/DzHckMgXBfdcUAxXei1nsEAo
+ zlGquQdLx/EvPs24uSGAmNkf85sIw5g/6eBFQ85SeInNh43O2jE4srr2TauQ==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-998214
+Date: Tue, 22 Dec 2026 14:25:00 +0000
+Message-ID: <e3-test-0326@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+No immediate action is required.
+Here is the summary for invoice PL-998214 covering the Finance account and th=
+e Q4 travel policy.
+Online copy: http://billing.partner-lab.test/invoices/PL-998214
+
+Thanks,
+Partner Lab Billing

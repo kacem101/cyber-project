@@ -1,0 +1,63 @@
+Return-Path: <people@partner-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:25 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id 4F56B1DFD7B
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:25 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=partner-lab.test header.s=s1 header.b=MgGdo4H7;
+	spf=pass (mail.acme-lab.test: domain of people@partner-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=people@partner-lab.test;
+	dmarc=pass (policy=quarantine) header.from=partner-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074901; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=xZkFeCTEgo1xVB44D/WrAG3Drv0pR34XoTxtn/ONHGo=;
+ b=MgGdo4H7mXXspABaMuPj7fZD2EOji+EPT1RPIkx0LsoYw2rbG3sgkJNQFBt+bICdCcEnG
+ N8QP10vH3yc7HDm9Y50nPfZx8Ig2a9ODlP+eZeyo64LLZ2X6t/ssYhz5NT2/fxn+dBAOs26
+ bKqY6L2LFwnc7J0d+LkbxYiLUjZxg9NectEkwgHZf1BKiidziW91rP85AvjW4+G1MgeWbIA
+ s13pSrTzluXCZYeKrmZQi3pRa416RK6AF8f9MOW6swhHA17xmB6R6Ksq4PDC2V2ECkNBJLZ
+ q0V4/gaCjjLzB8SjbY/crn06NGLct3HSQrUvkxGU3gpFxTJiH+C4ASqnzjrQ==
+From: ACME Lab HR Team <people@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: HR update: benefits summary
+Date: Sun, 20 Dec 2026 13:00:00 +0000
+Message-ID: <e3-dev-0241@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[84];
+	DMARC_POLICY_ALLOW(-0.50)[partner-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	R_DKIM_ALLOW(-0.10)[partner-lab.test:s=s1];
+	MISSING_XM_UA(0.00)[];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_DN_NONE(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	DKIM_TRACE(0.00)[partner-lab.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: 4F56B1DFD7B
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Hello team,
+
+Please take a moment to review this update.
+Please review the benefits summary from the ACME Lab HR team.
+Open the notice here: http://portal.acme-l4b.test/review/benefits-summary-2742
+
+Thank you,
+ACME Lab HR Team

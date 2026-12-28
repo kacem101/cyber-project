@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074904; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=wxuUOVbCsMkQiZMxCuf2Y7oX5eccvFM3zheio5L35wE=;
+ b=NdmNpva3fXxnev/rlwBJFsoa9R4fvBYdqYMXiTr+loyaJNVkp7rSztREVSVZ5nhuXMGK4
+ kHPnEI0pd9wtTQEoDqw6HUceGEQTKfs5eBi5SwiztMGLDZIRCH0vNqZAqfSNTOPzCJsqrhA
+ Cbf1UqHwPwhUjChDYirazAxngeZLIeO6hRLRNuY48Uo5LYKlfpXgr4/DRcu0w4JYSz6fzZz
+ qCRDTwcPCZVN/30eyiXp0ZrqjylIR5hZd3o7SCatLeMHSdDUNSKu+C1q5LINOe+NAF3WeG8
+ +nI5cRsAyUblz9KQgTAjFd0xmsfHK7jWKV3svtYRf/61TAUlzu/vG8Z3em7g==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Calendar note: Procurement review
+Date: Tue, 22 Dec 2026 09:43:00 +0000
+Message-ID: <e3-test-0044@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+You are invited to the Procurement planning session. Reminder: please review =
+at your convenience.
+Agenda: lab safety handbook.
+Joining notes: http://portal.acme-lab.test/calendar/lab-safety-handbook-8604
+
+Thanks,
+ACME Lab Scheduling

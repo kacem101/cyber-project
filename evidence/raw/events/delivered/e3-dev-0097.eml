@@ -1,0 +1,64 @@
+Return-Path: <news@partner-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:22 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id 2827E1DFD7B
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:22 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=partner-lab.test header.s=s1 header.b=UVetiqu5;
+	spf=pass (mail.acme-lab.test: domain of news@partner-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=news@partner-lab.test;
+	dmarc=pass (policy=quarantine) header.from=partner-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074898; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=zMV59s5+57pArUDVqdlgn4fnzrk1jEbEKvo81O8Jgy8=;
+ b=UVetiqu5YP2iV/j+l0Dy/9xO0dPp0MrCSG4rSn2xXNReCFy3vCeXt9xt9XrJ0gQE2CJvb
+ yPkmbP1rnvM9rkAYQRmvpQtAw7WLJRMkWibR7q2ZX9jZ+5RdZjiqcqNiZn032SYqWW206Mv
+ GriyA+hgKKV+i0SaoHWMa6XR1Sad7lvyEGjm1+KhAsNt5SecdYPJ2GYJsprBHvFP6ivJZA4
+ vWQTfbJkOx0wYQYcdTqYIRUPbOdAijCTwYpZq7SFm1+iqagtK6DbOrY3XpeTFTP3BEJuumS
+ XISiRXr2x4QGThSx+iAJD+Tjwigb8ThbIo+jNV3MmxgSmeCd3C1XexEG16Bw==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: This week at Partner Lab: autumn seminar series
+Date: Sun, 20 Dec 2026 10:36:00 +0000
+Message-ID: <e3-dev-0097@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[86];
+	DMARC_POLICY_ALLOW(-0.50)[partner-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	R_DKIM_ALLOW(-0.10)[partner-lab.test:s=s1];
+	MISSING_XM_UA(0.00)[];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_DN_NONE(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	DKIM_TRACE(0.00)[partner-lab.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: 2827E1DFD7B
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Dear staff,
+
+Limited seats are still available.
+This month's Partner Lab briefing covers the autumn seminar series and the Q4=
+ travel policy.
+Read the full briefing: http://partner-lab.test/updates/q4-travel-policy-3961
+
+Thanks,
+Partner Lab News

@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074906; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=5SCHT2/LqhNqlZ8obPELa37SAV6h0P25G7ubgnNGiHI=;
+ b=IlMM9kQFUo1WRYMfFFe+w/c98P8ZFVpexvNmWHPWU7WXk6kqMkxmrqddTJhfq+OHDGY4R
+ 1y9tHyeVBZVsnrO/sRjeS7BxZDBB96LWpnW/iocgVsDCyTaKcIeCvpYsL1oIraUDsgrf7LL
+ uAki+C/mOtotH/hR+AiQYu4LQOjugE4iTxmssStwlh8kmSDvdEc/bSAlyh7WGDHt+7bQpKt
+ eI42pVzd5LkDAus3B7W6AR4bNWdgAwLdQ6HgLurhFjart2Glyd01yo/z+UOqw2jz/XBN+EC
+ P9w2Nna0yKhJezob/3AUoCc4Rh+KxFA4rdSpDYpBGvqajt9lJ20DHyWFGhVA==
+From: ACME Lab IT Desk <it-desk@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Reminder: benefits summary
+Date: Tue, 22 Dec 2026 11:41:00 +0000
+Message-ID: <e3-test-0162@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+Please take a moment to review this update.
+The HR team has published an updated benefits summary.
+Please review it here: http://portal.acme-lab.test/notices/benefits-summary-6=
+883
+
+Thanks,
+ACME Lab IT Desk

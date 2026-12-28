@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074906; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=zn2TdgaSZpx4SF1NqZIqQWc0ufo3OVLnRBqiGMDDPjs=;
+ b=mAizRNOR37fhJeO4QNG/UV6cG6/0lxZjF1fEUy3nBSAaI2ls7mUX6PDtFYKsYyy40VXhW
+ PyYVhGak42nwJ+M+7Gs2ZBqTpeBohmcfmW3/YXDGSXZNdXX21/SFQsyKG9Jpv0cq8tS9htW
+ dQmfYXA93Wp6hKWbuDUmazJoE23T+C7Bf8LHVr4zZOjWee9BB/iL5vK5ZS3HpzVnWhPC4oz
+ YTpLnm9XuuwKBfvazVovqnXCl6r8l4VgIWvau+EpgrhHvlCUdyOvmFB7mdhpysdgTU1JJ8w
+ 7XMGGqls0Imm5fMag7hLbqyPfV4WyM/LA8qzBW/ey3iAMBgTiRd3yVqqm92g==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab news - autumn seminar series
+Date: Tue, 22 Dec 2026 11:07:00 +0000
+Message-ID: <e3-test-0128@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+Limited seats are still available.
+This month's Partner Lab briefing covers the autumn seminar series and the la=
+b safety handbook.
+Read the full briefing: http://news.partner-lab.test/briefing/lab-safety-hand=
+book-2611
+
+Regards,
+Partner Lab News

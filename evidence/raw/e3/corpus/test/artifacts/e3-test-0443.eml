@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074911; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=hW7vrb4aM1EP0fkeeWHkCzEDTiJAiv4M9wfkBySPy3A=;
+ b=Eg1YTfMaS8ADjSOEJrIVzSLV0qaiJedcAHIccgNL5ciAlWpCNHSQoOWJ+TreI0zF7Nabs
+ 5yVgT0ftAMZQ6zSLM3ampBbPztDzl1U0nRB3tQVxbj1e4fionPR8jZCFzUy1RczeheIwwRT
+ 8+qtlaGH8DxplrK5kimAmgh0ihxf0TX1U3jcPROT+lq96QD8W9AfHaw2kZ9TgehrRY/MB6b
+ B6W77vzSJhJVAi0Yz4RFECF9/imElL7e9EvEEacqpAhYb5VKlvmgpSAPgxw1TsCMJfCUk3p
+ lxKwL5tzOFhro13KsMWceMLY+uAeidp01A92k9f5Qb2HZ5nho9/gfHmpkd9A==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-382055
+Date: Tue, 22 Dec 2026 16:22:00 +0000
+Message-ID: <e3-test-0443@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Please check at your convenience.
+Here is the summary for invoice PL-382055 covering the Operations account and=
+ the equipment return form.
+Online copy: http://billing.partner-lab.test/invoices/PL-382055
+
+Thank you,
+Partner Lab Billing

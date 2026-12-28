@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074907; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=j6+//VMB7RUkkK2I6PV3zC2VFg7SbaIkkXn054ksWfM=;
+ b=WtkjykJN1F6VaPlgnaGx+tG7w73Od9gU4XJmT6uecKHz1+W1EXTLXRHI4kY2zjAoT4Qc6
+ +ERT+2DNEP1ADQR/5sC5o1ubsilQlvaJLGBQ6bJH8e5wg+lrpUnkQXIPO4eZeVMTw4/J3Oa
+ Ug7S1oINJgb3LiDp/dGhrWBvHffJGUUJu5EfJpjJ0taEICRQzWK3gJD+Mn92sCKF8q/qnuK
+ 91UGTvgXfp9L7GATrRcrafRNXRPopjHOaxmdOXhj45mAhv/6iBcvT8g3dZ9MBvPudnWy1LB
+ yO+5ZsmxAyIQsI65qiwfbI+jyrc7/8w0E5QwxNuBqcrAWs1VVYQI6nxybCOA==
+From: ACME Lab People Team <people@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Policy reminder: expense guidelines
+Date: Tue, 22 Dec 2026 11:57:00 +0000
+Message-ID: <e3-test-0178@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+Please review before end of day.
+The People Team has posted the latest expense guidelines for HR.
+Review the details here: http://portal.acme-lab.test/policies/expense-guideli=
+nes-9392
+
+Best,
+ACME Lab People Team

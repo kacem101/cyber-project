@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074912; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=N8qE3Rk3juiC+5khA5D2obffk3LA4PvYwe4SGvDvn2Q=;
+ b=hG08DnGt6F+UKRLZKEpZ/Rx0JHJpsFqNDP5B/DXfoXyQyYPAfkYmRYJMubMTH2u66K46E
+ GwcjbqB0VWOtjtD+4y+MN+AI8ehPaJMqyAZITume9s5YOIr25KoJgrOBnD1eS9kJia9BsFe
+ V57LAa0TCpA15l3rbYpzETRn0avHDIgg2P2JCaU3dfC+JV/LcoMEvUA4WJn22tqf7TplgxQ
+ WPr8zBlzuNEqBQEZcigohBsITu9Zgbll/yQ4OlTau/Bu4aCp8ORy7+hBXX/zuLW2Zo/3oPm
+ GVoU0lPkfgJBLAJ33gx9qUKduO5Sw+tGDAnzxIroXYWlcdOEqgCDbIhXzW4g==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Invitation: Facilities planning session
+Date: Tue, 22 Dec 2026 17:10:00 +0000
+Message-ID: <e3-test-0491@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+You are invited to the Facilities planning session. Please take a moment to r=
+eview this update.
+Agenda: expense guidelines.
+Joining notes: http://portal.acme-lab.test/calendar/expense-guidelines-7453
+
+Regards,
+ACME Lab Scheduling

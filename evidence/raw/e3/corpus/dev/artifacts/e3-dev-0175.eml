@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074900; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=uNckisPoc5ncOHzYnla9dXEHFC/HlS5TXG3ZNdYESV0=;
+ b=RyqO0IhJ3oGngkFZwDuiosKE4w5uINZ4gZ/WleolBc7/Bs/Adrq9Gj8nsAhlL1sR8nzaj
+ ftl0rB0TkI3EjHlXdm+XgNY7m5tkFmxkL3stmS8O2R8c5GoMKBKr3EI2LfVQxpSzWM+4tI+
+ bFoSUmCcXiid4bsblzSGJp3/bSr43W3hAydjbk0KwWdxVLGiQOYGDZh/0/l5wtm22yqcjNr
+ CvTpJJqy0PjfXoTm4C1HKQ3JPO8W2D2p2x/WJEkoHc4J2PxsFkRWEkwPhqWgbCbZhglurRr
+ dAdaXLsAt3UHMVW/RP5YBt3zatjd5VRVx0OFgCVnWxYCc5w9sh7rxzBY0f9A==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-567502
+Date: Sun, 20 Dec 2026 11:54:00 +0000
+Message-ID: <e3-dev-0175@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+Please review before Friday.
+Here is the summary for invoice PL-567502 covering the Research account and t=
+he workshop schedule.
+Online copy: http://billing.partner-lab.test/invoices/PL-567502
+
+Best,
+Partner Lab Billing

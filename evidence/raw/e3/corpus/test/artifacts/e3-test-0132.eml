@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074906; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=wasSMsdp+bprzDuvamHJRhODuqlf3D/S7P5gp0b8ZVw=;
+ b=KC9+WwAlq9tFn20pf9E5U91KEvTyRobO9EpD5e8W4Br6+doM3tOhrIINNt+GicAoPJMRJ
+ xkbyAa5zlwRI8EIYYWKZwNFJNtgyEuyoVcOoflCGlMW1Xy1GAMf26AA0Zi9qKe/tSudL5Ba
+ n/ysp+d2DY1Dzyia4OJmdehAfXbovWaXJEZRejf8TxCNacSeg3qmsh9LcUkppyLmSIf69E0
+ iUclYsOlWtHbvH/pXN6LEN1tL4PstvutTTvzs45qDJPu8BlCt0rAc0w+w0zzdnDgsmEQ8aS
+ 0ZmSbc6dagAc1sOF5nzxypbZMqXN28Do9huyaTNowHpn6GJAuw5lWz2cJnSQ==
+From: ACME Lab People Ops <people-ops@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Finance briefing: lab safety handbook
+Date: Tue, 22 Dec 2026 11:11:00 +0000
+Message-ID: <e3-test-0132@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Good morning,
+
+Please review before end of day.
+A lab safety handbook has been posted for the Finance team.
+Review it here: http://portal.acme-lab.test/policies/lab-safety-handbook-4281
+
+Best,
+ACME Lab People Ops

@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=ytEijyK8IFsJSPNBqUXtzHKFXhnlerp2IeTa+frLlBU=;
+ b=dyequ7ekyRNJf9zNvHDpQiR47x+BjSR4+3dQEFR5/JtCGMthP9Sb1P45vGyXNHMWNSJAT
+ GT/gglws0dp23q/dgNfegRgBigRC+8g2y4KAg5Z1H/luh9FihEcYYk5H4AwQu8EPXSh5AwD
+ YMJZLndNOzxjw1U5KUOfHjOVIig8uRZZ8ZONxBGR/JFm+cBQkvZmMGP+xsnjV0qi84MDsp5
+ SVjp05zdKB2VjxIheGfIRVDOlrrOjighKY2hBS8ST1MqRCKiNetBhj4sU6r+hiQcJwNdRyA
+ j6+XP4TIHv7rdc+INtOTyRb+cNnHtIkx5j+4EvhMEoXMJe72+eAK9YQEvITg==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-429444
+Date: Tue, 22 Dec 2026 14:39:00 +0000
+Message-ID: <e3-test-0340@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+Please review before Friday.
+Here is the summary for invoice PL-429444 covering the Facilities account and=
+ the lab safety handbook.
+Online copy: http://billing.partner-lab.test/invoices/PL-429444
+
+Thank you,
+Partner Lab Billing

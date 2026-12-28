@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074900; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=ZL5yJ7IG+8oiWiB8YOv6zZcq0OcSwSXFDZYjTFuAIhQ=;
+ b=PgDcXZ4PJS0NlHnYisl4Ci6xZQmmuw5VrjVZO9Ivw0f8yrAbkJsmwzOBVl4ERP2Y9Q6v4
+ TX5JYTERlfIdojLTKrpKOOLf2DsYTNFdLm1weqH9kScC3Kh7gxXQmm4/UQmHUDc2lkRMxY1
+ x88SFdDI05n2OdnNH+PBdwX+Dr8Bz6TdmQgVppIgIO2J6kvpC6NKCsRET2sOrJLisoj2tih
+ R71ZMFqO5nZ8NsuT8Pj7D7GhNFXZ46+Ku9BiOQv7eI7+OJ1InoDvdNC05IYWAL+PmB0DuwZ
+ zLo9VQ5dYTTZAItm12d9t58N2i4034UGha50rSvEMO0aDFwZdVjlTL9QbbSQ==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab news - autumn seminar series
+Date: Sun, 20 Dec 2026 12:38:00 +0000
+Message-ID: <e3-dev-0219@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+This week's highlight is now online.
+This month's Partner Lab briefing covers the autumn seminar series and the wi=
+nter closure plan.
+Read the full briefing: http://news.partner-lab.test/briefing/winter-closure-=
+plan-5573
+
+Thank you,
+Partner Lab News

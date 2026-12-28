@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074898; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=0qhRYZpc8bjt9pv/UBqitH08FsDtLW6BWE1xp7zh/aQ=;
+ b=S3gWdyJCch47taVxdpbfWf0s1rEnGqofjsdc8rXDxPvhgJEwQORXRCNGG2l1Lv5jtjnmk
+ 6GsSM4TkYnzCzIOSWHJiNRe/YUiGNU4dx7SQIm5Kro+pfa6QICHMcaz7lHEypQBpr9nxWQp
+ P1Tyw1P3YxioanCSHlY+DFvahCZlciBz8GHMp3k0R1MqxDVcpXB2kszc4TNj6VojFL40O5e
+ kvw0hh7hbzSHLv+vt2bUIMS3ghmF7VQ9vSaPiJNicv3aSq4HQIIPwnO/Ooc7bPxy0I0tKA9
+ 4tkc/hCfpU40KeFe7l8/YKlmO82t3Y4Q66VpGCS/DS6c0Bg263ZVYJTXcUTw==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Calendar note: Finance review
+Date: Sun, 20 Dec 2026 10:19:00 +0000
+Message-ID: <e3-dev-0080@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+You are invited to the Finance planning session. Reminder: please review at y=
+our convenience.
+Agenda: vendor onboarding checklist.
+Joining notes: http://portal.acme-lab.test/calendar/vendor-onboarding-checkli=
+st-2745
+
+Thank you,
+ACME Lab Scheduling

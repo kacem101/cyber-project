@@ -1,0 +1,11 @@
+record_type,name,p,n,I,c,P_at_least_one,expected_loss,note
+control_scenario,Baseline,0.03,200,100000.0,0.0,0.9977387589900042,99773.87589900041,"No additional control (reference p, n=200, I=100000)"
+control_scenario,Training illustrative,0.02,200,100000.0,0.0,0.9824120533942785,98241.20533942785,One-third reduction in individual susceptibility (illustrative)
+control_scenario,MFA-like control illustrative,0.03,200,100000.0,0.9,0.9977387589900042,9977.38758990004,90% reduction in loss given compromise (illustrative)
+control_scenario,Combined,0.02,200,100000.0,0.9,0.9824120533942785,9824.120533942783,Both illustrative effects combined
+c_grid_reference,c_grid,0.03,200,100000.0,0.0,0.9977387589900042,99773.87589900041,
+c_grid_reference,c_grid,0.03,200,100000.0,0.25,0.9977387589900042,74830.4069242503,
+c_grid_reference,c_grid,0.03,200,100000.0,0.5,0.9977387589900042,49886.93794950021,
+c_grid_reference,c_grid,0.03,200,100000.0,0.75,0.9977387589900042,24943.468974750103,
+c_grid_reference,c_grid,0.03,200,100000.0,0.9,0.9977387589900042,9977.38758990004,
+c_grid_reference,c_grid,0.03,200,100000.0,0.95,0.9977387589900042,4988.693794950025,

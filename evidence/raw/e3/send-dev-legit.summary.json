@@ -1,0 +1,11 @@
+{
+  "manifest": "/evidence/raw/e3/corpus/dev/manifest.jsonl",
+  "role": "legit",
+  "selected": 187,
+  "sent": 187,
+  "failed": 0,
+  "batch_started_utc": "2026-12-24T01:15:19.175Z",
+  "first_started_utc": "2026-12-24T01:15:19.175Z",
+  "last_finished_utc": "2026-12-24T01:15:26.510Z",
+  "log": "/evidence/raw/e3/send-dev-legit.jsonl"
+}

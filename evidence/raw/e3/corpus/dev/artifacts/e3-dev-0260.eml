@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074901; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=9tRQ3HiNmS8Kl/cSoeFN1aQ9g1a+yzyiiabgL35xRjw=;
+ b=WYtl4q4sUVmHJlBtoIB1F956O06G0/ueu5SwTo+ez0TOw3QYsijm1nLL9y/SLJ32H6ErR
+ fbVfc+TWwMU7GL8Z1ugOwezPNPa1zCiBpLLvcirNpvoQW+FvtZwd6a/8sP156hO0MiDEHn1
+ b4SJMHyAghlpLxKoOz65MEJUQx4bD2/rouUBX0us8S9UUfLcGwjnXPhBWeBnh+7SG5mNjF9
+ q/NqDvkJQuavJ5PovFZ0pxn9CufCJB5uJQbWJ5P50fRriDMMO38ZBMtYQ9Hk6LYOyszztOO
+ Z1cStNGxrEnyWfv0yz51hyPrvWHmaoLZQI5mbJGk50e9hW3NaGn0u4IldYOg==
+From: ACME Lab IT Support <support@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: Shared document: expense guidelines
+Date: Sun, 20 Dec 2026 13:19:00 +0000
+Message-ID: <e3-dev-0260@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Dear staff,
+
+No immediate action is required.
+A expense guidelines has been shared with you for the HR team.
+Open it here: http://portal.acme-l4b.test/docs/expense-guidelines-5215
+
+Thank you,
+ACME Lab IT Support

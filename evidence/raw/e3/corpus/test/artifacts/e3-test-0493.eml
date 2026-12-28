@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074912; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=3ENSdyfWhCaGgll4GBkXJwIkCZHfwU6bOpTBLJeGSls=;
+ b=a5AoXC7yKlh4bMV/4xiEMxsvzk62m2wR02p+BHUoqiyEcagVwerHSeachLR//xmR3RYRm
+ aAMv3LhDY59cHs+ANuXlM/cfwJyhZ+n1J4vbSx5+kRHrnvj5zb8A620Ujjo5BbG22ZkiuAl
+ fHSN/Y5O3hZEsvnPktqQBdBHX8xxojP1yMSOFDdweCgnEZIzRTxNPKDFh6XOBiHuG+1IldX
+ 4vhXhryX9v7CVAm5lR8iICvc3tEGDrDS02S8JGMXlNpKlKeGUl0sYoWo7Ca9vgsIONvnQP0
+ PDg4T93FZTRInZz4gSRzDt00k78BI0rQhOh+v3Me5aTr1aosIdLc3UgJOvvA==
+From: ACME Lab HR Team <people@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Finance notice: winter closure plan
+Date: Tue, 22 Dec 2026 17:12:00 +0000
+Message-ID: <e3-test-0493@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+For your attention this week.
+Please review the winter closure plan from the ACME Lab HR team.
+Open the notice here: http://portal.acme-l4b.test/review/winter-closure-plan-=
+3166
+
+Thanks,
+ACME Lab HR Team

@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=nTp8MP3wOykdrNlpwp2W2l17iYBJt7j5WPDXa/FL6HI=;
+ b=Sy2s9X7/MsP8lXwGMjO7kScKkEFOEF0DFMPftxHh0sK+EQG5mhxONl4V5gv4VKeD7VwLp
+ YPXf8cEWWXhPhtFM4mpeHz2p62GyyDtWw/iLQ4vW7PCghJBH3QV84Mbhq4GWApd5OIh+5sQ
+ Rm0mfu7xwDYRpVriuIQLIpIK0OVsyj2CdH6n+1Agr+vZzJpehOJjdnItXlbMW9KXOuvvUBA
+ dO5r3uNNykKM77nDhiOKGfTUWwn0k3f66XizrOuD39lw+XOmpOQ2riiWJIJXBWjbRCDsZyW
+ ooOWCYaRxoYBG0M2r7V7mvjeGNAO+oYUye2o6iDr+rJvo4PMU6qqLbxLkA5A==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Billing update PL-998875 - Research
+Date: Tue, 22 Dec 2026 14:51:00 +0000
+Message-ID: <e3-test-0352@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+No immediate action is required.
+Here is the summary for invoice PL-998875 covering the Research account and t=
+he records retention notice.
+Online copy: http://billing.partner-lab.test/invoices/PL-998875
+
+Thank you,
+Partner Lab Billing

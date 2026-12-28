@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074906; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=ZDkKKmxar2pvef4U1fYblaNnIOcfhTSFFrdpjNPshFE=;
+ b=d8wmxSrGsNReZ3IxafWiyq7llnfMf4pBITxOCiOA8I+gbaSUWn5kLosfhF4sXod/YevPQ
+ yPGIyXz9TlgqQ3ZJE4C5x7ovczhzw/xe1gXpsqx9mLXhlM4xaQcTqdKSIPEcLQGLXUvrlXm
+ ENPAwvLtPgMAG13pnEW0exUAgq+D6kGJ4aqtZ174DBctgb1Kja5XSKa31+iwWaqBsDuhhsY
+ VSD4boBgP9FhHQ306AVEt0vRJFRvgWiDHy+mIp6vjjgw0wbrS+1vMqG8+hItlreMg5ifNlB
+ labzhlJ/lA+d9PF49EseA1wyp5VJaF9l1PyKdyt/nNMXFAJidMfGalfOloAA==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab briefing: research workshop
+Date: Tue, 22 Dec 2026 11:12:00 +0000
+Message-ID: <e3-test-0133@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+This week's highlight is now online.
+This month's Partner Lab briefing covers the research workshop and the lab sa=
+fety handbook.
+Read the full briefing: http://partner-lab.test/updates/lab-safety-handbook-4=
+064
+
+Regards,
+Partner Lab News

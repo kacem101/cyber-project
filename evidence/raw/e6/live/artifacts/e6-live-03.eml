@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798076705; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=1dCRpbUUvi6pN6qkmezGFSwr/YrEzaZF4yY/AMtEHm8=;
+ b=MlkHjJPVrc5X6cadctpON4rQNeipzi1CwJWTGM6fJiNfcmkRzKCl7ppfXZoIw58J7l3WO
+ mEQh2OCoaNuzFahlzqaJqb3FaPZWhLFVQ26G5Ko4+IJRa4yIqjq1pOoXAfCcpbf4V2VwY8c
+ cGUO9sZCdq13DLZUua4jiFZQ1CXd7gIewaE/5Ue+S1BP/Bf7XYXGKSEn6I8Qu9T6ulR7qMR
+ 31W/6pWmP7DcLyjXgrC7TeX87rjPzwpkfHfDNt7re/dfPiCltCRsgg4TGxp62Xb4yLu5QzP
+ GD+8N1oWIw0NDOt4NgggoXOqpkHeQxPro2B31b32EojRDs6YWWS3DDyLOCUw==
+From: ACME Lab Payroll <payroll@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: Shared document: workshop schedule
+Date: Thu, 24 Dec 2026 01:45:08 +0000
+Message-ID: <e6-live-03@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi colleagues,
+
+Please review before end of day.
+A workshop schedule has been shared with you for the Procurement team.
+Open it here: http://portal.acme-l4b.test/docs/workshop-schedule-1815
+
+Best,
+ACME Lab Payroll

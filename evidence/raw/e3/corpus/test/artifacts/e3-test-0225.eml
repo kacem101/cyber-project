@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074907; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=C3ie+AhzbLhGMTuyn4fLSKPrc1w9r0NLyBsPMtFJZk0=;
+ b=XN9fue9xHRGiCky3bYExxpADg0LPbehDqDvsfSZCwl2jzKaRQeVzLyqLOBTAYG12dmhOp
+ hbXy5OZukJ57m4zTLbaPWLhG2+KYtjk12kTN5PTPByWG619j0A9K94UEjsrr9XJ9+XKQuW4
+ qqW3XjNs9N2Ekwl/pcAACV9YRaMw9CT1u6HNx8fQaJtLV4s2ofIjaLOvpJXJuzDjcq5XcbL
+ Xw4ACwqFsUxuffe5VvcLDdecn22uM64JSvyuJKDfk9HAjOVyiNwkp0Ql0Asi6EcyRtBG7jW
+ yshuKH82yL92WYtNKTJTc6kBMo28GSIwzYCjaMIuqGPQOD/dvukmjrhSg3NQ==
+From: ACME Lab Payroll <payroll@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: IT notice: benefits summary
+Date: Tue, 22 Dec 2026 12:44:00 +0000
+Message-ID: <e3-test-0225@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi colleagues,
+
+Reminder: please review at your convenience.
+A benefits summary has been shared with you for the IT team.
+Open it here: http://portal.acme-l4b.test/docs/benefits-summary-7473
+
+Thanks,
+ACME Lab Payroll

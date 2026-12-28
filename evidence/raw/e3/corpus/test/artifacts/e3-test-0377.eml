@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074910; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=2Gn8IGuFSbhCN375GJygCXcLMFGQX+drcLTzoxix3Xc=;
+ b=e/uNU6VU/cnPzVQ3nHAv0fiwn4ObI/Y3bq9ucWXQ57jjVD55vJxBa6M1EwK3oYMFhgYA8
+ Oz3Sw1Z5SDHhY8fWnjGaCb4mbbk1JxEAfP8y0IE4lMMVUQVZ/Ekfm7n/++ZLFw6D7DoXdoQ
+ T7JxyTqdnmYTby8MZoBdY+e+3Xj3eIvDVn8Lu+Md/bx+nMGzMw+cHIXRF15vMaqed5B6JgU
+ OF1VVIkdJxMsxoZW/Pq8bX/U/iIR3f9I7sohQYM1hg2/B7E3fpjeNKuWjH0VgC9bXhh6GEK
+ 4Wc8MboPnKHeX3rYSXjCJDT341fAJJeCIDNv8/QPleKgyJc302pEjSM56tfA==
+From: ACME Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Billing update: expense guidelines
+Date: Tue, 22 Dec 2026 15:16:00 +0000
+Message-ID: <e3-test-0377@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Action requested by Friday.
+Please review the expense guidelines from the ACME Lab Billing team.
+Open the notice here: http://portal.acme-l4b.test/review/expense-guidelines-8=
+988
+
+Thank you,
+ACME Lab Billing

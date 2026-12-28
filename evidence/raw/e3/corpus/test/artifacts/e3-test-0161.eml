@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074906; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=ETluQA1qrdJxvVS3lPUHdY9kD6xgod0UrgpQCcv9mmA=;
+ b=ZdFCa5hx30uTDi0nwZaMH6NUSh7emmML5tmE9IDxBrJIm+RdG721n9r1Y47wZ1lVagqYc
+ 0Xt4nS6lWapgSgsOpIappnLP/z7XKr8D3UL7TfRZ75xeMHDkYENdReK58kkEBOqyrNpzkc7
+ i1a/ent6eVreQtI0MP3JB/Z9XgkZqOJSd1qSKo3EuJGtq6r53RSY73h2tHd7CYlVMgnFlwU
+ 6iwE1JbPruROHxyn+sHtaRD+0lvBV+T5e2A2gBBwQ5bm2fJjv96ucq2xmha1j9Y5rHMdfbO
+ mXbI9/yHMtR/+PmmF8zMfVvNPlSc7YU+Pvd8Z8he7bn7KSN4pieTDw2Fkeug==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: HR planning session
+Date: Tue, 22 Dec 2026 11:40:00 +0000
+Message-ID: <e3-test-0161@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+You are invited to the HR planning session. Time-sensitive: please check toda=
+y.
+Agenda: expense guidelines.
+Joining notes: http://portal.acme-lab.test/calendar/expense-guidelines-2438
+
+Best,
+ACME Lab Scheduling

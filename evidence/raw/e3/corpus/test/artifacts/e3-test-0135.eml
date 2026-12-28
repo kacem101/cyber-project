@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074906; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=sMc9uqFzCNBmf1wjXETiCBXTfgiUjbxzswryHW9V5Qc=;
+ b=li7eiY2Y90tfb/g8WbNmVD12q619PfVRgZIq25+QlbiuVYfnZHnXAn4HjEzuooyL58oXd
+ iNfzKSv5vjm+2PeuQEefjtKZw69ciorfJAGVlCp8+uTdMluAABuhYiZD7smawXHrqKElg9d
+ kISceipm19MSYMDfxSWxPBhjrPb3G450p8GsAOqNZGChDlBS8ZM8wQBSwG5sL4ZKqzbC0HZ
+ ekGK0fRakTTDCo7qvzX+bH+9i7ZxSeayWICyVNOIJLj2I+ArNXFvOkkAXYZcpI8meXA1huR
+ LuKFfM+PiGxai2mZbXjGBZs4Vy6/MUMzCFX0g6OW5zVgF08F29uALm2/5T3Q==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Invitation: IT planning session
+Date: Tue, 22 Dec 2026 11:14:00 +0000
+Message-ID: <e3-test-0135@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Good morning,
+
+You are invited to the IT planning session. No immediate action is required.
+Agenda: equipment return form.
+Joining notes: http://portal.acme-lab.test/calendar/equipment-return-form-2016
+
+Thank you,
+ACME Lab Scheduling

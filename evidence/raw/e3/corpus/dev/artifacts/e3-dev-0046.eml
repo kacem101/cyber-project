@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074897; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=yLrcVirtN1f/7d7nNEivb0+Mj+9ri0SeYvM3D+WdNpQ=;
+ b=R+f5SUbhDJgCAjj9GVfY1sO15mZVX1kZk28uYLhSVenyT5kSOPyUPFN5cSAtGZKORu/2w
+ BKz7abH8lBUPrpvDRiaFFTQHVkaLU+b82IG4O+RIGDGiDUEPebCaBJ5XiBzPSkyD2rIvLLm
+ yOh1SRbuy1dGIEU2i+wuSnEMOVWwIZ63xjU3Zw9wHwbMIQ3RhG6Y3CDK6hVXUhcryZuC2ND
+ +GCPvD7/Op3ByB4xvA/iF1MzqxtniU3SNpUzG7Ko0reZLb5q4XkiupVr1/RJ/PzRH0FLYKc
+ 32WSAeWUc2Bp3vUGoZOZ1vItmJDLc2ZMB6tui9JcsU0ytt/IBPPPKvnB5dHA==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-581482
+Date: Sun, 20 Dec 2026 09:45:00 +0000
+Message-ID: <e3-dev-0046@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+Please review before Friday.
+Here is the summary for invoice PL-581482 covering the Procurement account an=
+d the vendor onboarding checklist.
+A printed copy will follow.
+
+Thanks,
+Partner Lab Billing

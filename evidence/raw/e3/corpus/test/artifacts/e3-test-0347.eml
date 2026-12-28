@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=pRUYSynlYY/WpHa/YQWkJiPFXWPyO6VGRtcb+LpGQt8=;
+ b=HzS1VYWFfds5gEZ0oz025PRkoQSnte7DUxaGe0nHguIQQKNZl2+voew/nss3bs15N6FY5
+ drYXun0Goro1KPU8wllnftBGTzI2nnvsTl0QpfYlkEPFCohd+xl7Sj1YM108He7PeQC8X41
+ FHnH9Ze8JeE7RZykglmtSJ+xvVzbJejvxb5iYU8ROEmlFgSj87p3h6FY7LS4xxJRPC+z1sr
+ TaYAsZHbxiIcyxYu22FV2zCZ+E6A2R+BdYfeWUHhSyZUuculBdr/MXaSN23YolTsVu0nD10
+ mJUIgMqUJhIZKe3HjL4Dk/BAzm84ebtLg8SuuCLckvu75qYRmJ/32bXQ75yQ==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-845865
+Date: Tue, 22 Dec 2026 14:46:00 +0000
+Message-ID: <e3-test-0347@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+No immediate action is required.
+Here is the summary for invoice PL-845865 covering the Operations account and=
+ the vendor onboarding checklist.
+Online copy: http://billing.partner-lab.test/invoices/PL-845865
+
+Thanks,
+Partner Lab Billing

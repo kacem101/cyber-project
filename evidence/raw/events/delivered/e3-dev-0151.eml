@@ -1,0 +1,64 @@
+Return-Path: <billing@partner-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:23 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id 7373B1E320D
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:23 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=partner-lab.test header.s=s1 header.b=B7VqQg27;
+	spf=pass (mail.acme-lab.test: domain of billing@partner-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=billing@partner-lab.test;
+	dmarc=pass (policy=quarantine) header.from=partner-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=DAi/LNd31Zyh9VrnXnpcZiR9jFqWA85M0iBZaSiFLi0=;
+ b=B7VqQg27Gmjoe7Z0iA4RsiHO5TLELQaDs+uT8b4yVGyBwH35rnXW6medHmGGe/SjfjMO0
+ +XLb/Vtwv63tKEdGVLkwALDWDaaQjcm0I8sa3QcmFKS3aAot30hBCuxNm1LWV4YKm3xEvcS
+ oqrFwrBt7gwmTAQRvs2u3xGcg16iyGjabr0VWvYmSZa8v16bFDvlg53YD8I9itS7sf9/tyV
+ GP5A+8R2MZstzBTqu2X9Ucor+WclhsBuSkgmwfNQZJt5mlOMV950tXOjo6NCvHDa7QJwYKI
+ Ayvy/ymLbX2d60BgOYybO2jfVpMjpmc00mu/x2vCSZrva2yUl6WeDE2essBw==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-227552
+Date: Sun, 20 Dec 2026 11:30:00 +0000
+Message-ID: <e3-dev-0151@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[85];
+	DMARC_POLICY_ALLOW(-0.50)[partner-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	R_DKIM_ALLOW(-0.10)[partner-lab.test:s=s1];
+	MISSING_XM_UA(0.00)[];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_DN_NONE(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	DKIM_TRACE(0.00)[partner-lab.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: 7373B1E320D
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Hi colleagues,
+
+For your records this week.
+Here is the summary for invoice PL-227552 covering the Finance account and th=
+e records retention notice.
+Online copy: http://billing.partner-lab.test/invoices/PL-227552
+
+Best,
+Partner Lab Billing

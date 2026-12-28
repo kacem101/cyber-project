@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074911; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=S/R68tSj+lgBUAI/eE6P0iGpnclScucemJPJPT5E2GI=;
+ b=JfIoLfHIma6kUdW54wzjBm1a+FpiZKQ5D7ANdF45teg0zpziTmSiu7CJNEN/rKvWUlYUg
+ f9utv9whcSe46wOiQwm+SATSvcFxsbfylYDEzCZaSkNoUeJ0WYugmQSvOxelEVqUboEFU2R
+ wDsl4lONdGhCZwgireDzNZhTKy2ymVBK23V4i/cfhUFmK3MYCg9CAPL3Ik0YuQHCK7fKx6w
+ xqex5B/YRJ7/RBGA31sqbOLCfLpVZQWMcGVicgXDd4EoX7ha+q+bK0Ap2i/fJ6HU/quw/h7
+ wtKg5d5M4lnj3eY3A6t70eK3CzMw2LIBcHRFQjXMMV8fjAErkl4jkHucnP0A==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-529106
+Date: Tue, 22 Dec 2026 16:28:00 +0000
+Message-ID: <e3-test-0449@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+Please review before Friday.
+Here is the summary for invoice PL-529106 covering the Finance account and th=
+e lab safety handbook.
+Online copy: http://billing.partner-lab.test/invoices/PL-529106
+
+Thanks,
+Partner Lab Billing

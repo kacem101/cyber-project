@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074897; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=+5TM1rTjf2aUHWPN2KHhyrMc+OV+vPTU8k5RSLEplZ4=;
+ b=biLO8dYkWHsC+6hEoZ2MIH2Kx/rMcJtgUSiMK2w/yWEwoj2bZUvY1rewomeEeko8mM65a
+ BhbSxG+3ErmBol7l+kufs1kQu3akCJJtkA09cp1xA2fh249Ljl8Suhgo4DvcKBE85EY8Fsj
+ h3yv8d+HqfibRajL5+P14O/f9Y/wabU2vrqvl7z5iNfMD1XckPH/fSG/qz0OI5rfbvLAvcU
+ fBDMHVkJBGu/vplaFuLgAjOcH1GRyodeiLcG0wmkADYfQKxkc3cvjoA3pq2tXLDakBxCj+M
+ sL/ul7v2FV38XaxZlyXd33op9g8dPzTjC3QKPVLR+nPEqJLpoMk0XRXrxmQA==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab news - autumn seminar series
+Date: Sun, 20 Dec 2026 09:33:00 +0000
+Message-ID: <e3-dev-0034@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+This week's highlight is now online.
+This month's Partner Lab briefing covers the autumn seminar series and the ex=
+pense guidelines.
+Read the full briefing: http://partner-lab.test/updates/expense-guidelines-31=
+06
+
+Best,
+Partner Lab News

@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074912; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=Qfy+dZQEA2Wo6XJBiiMR75ks1K1eIO4GjDCPNw8cQoo=;
+ b=hzPjpnHSJGZ5dLTz5GADnDkkyJO+EydtffaPSgQRPoITUmteo7xjzikiVOgJSQ0lp2+G2
+ UIwgUPkKiFoOJHR88PdrFNUNqCoEEmxh3svKGmwgk3XA3m8Pok/6yqYyCB57F3bl/Vgg4Al
+ QynHi6HPRz6iL0oI7sYkkNYTQ5hZ7NM2oH7nfxHgl0u3K+s/SCKVkY8NKAr/osKfuHGhWHg
+ m+MurUPCRkI1b0t3jJtHmJ9klep5th6I8x6FKbkkY+bd71kq5iA69oDMrOvbg1Ap2UFCqRr
+ n67j0qrJNqEzeKa4fdSeNMkG6xiy1dTXK2K/x1UpoqRizcgR/3V7uV1RR/TA==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab briefing: innovation grants
+Date: Tue, 22 Dec 2026 17:09:00 +0000
+Message-ID: <e3-test-0490@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+No action is needed if you have already registered.
+This month's Partner Lab briefing covers the innovation grants and the annual=
+ security awareness module.
+Read the full briefing: http://news.partner-lab.test/briefing/annual-security=
+-awareness-module-3890
+
+Thanks,
+Partner Lab News

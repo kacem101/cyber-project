@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074906; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=ozbbdudYoiVazUHoc7/hepeumTbmCSvtfNfFMJc5pTQ=;
+ b=WwfPcImIJmpEnknnIgjg0q0D/7tfOvuzdojKJrvcFaCUlCekbf2wPyJPXWwm515j8ZKvX
+ iorPTOHMTOVWjLTS6i3V8oQlMqG0h+KSkxv+ikTdBdE5Y+m+/mQMAp9to9GfAJLN48BEckR
+ JvtTC00V6ErOT04wX8wHoBjKn+MsdLYCN3PD4HBl8daHdGxRFZD195kvW0FF2MInF+vHlGz
+ Rdz2ysVH+UfFJ5W89A1qyBro32Nd9e+NdBfaUaUvimzzCuPfcj3teCFgueEe/5XJTq/GfxO
+ gCOhUOQQyV0Ly/ndjGMtgxyKw51OS26dJMFV9w1PiN4Vvq1d07PD4UTziWRQ==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab briefing: research workshop
+Date: Tue, 22 Dec 2026 11:15:00 +0000
+Message-ID: <e3-test-0136@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+Registration closes Friday.
+This month's Partner Lab briefing covers the research workshop and the worksh=
+op schedule.
+Read the full briefing: http://partner-lab.test/updates/workshop-schedule-3671
+
+Thank you,
+Partner Lab News

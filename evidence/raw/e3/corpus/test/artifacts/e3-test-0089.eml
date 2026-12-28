@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074905; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=pAJq4exmAHYqq8cStykIiBGQ4EUJSeMyrnmpqgVml/w=;
+ b=ZDrI74Cdu+T7SjO5xaWpoxoBGj4X+S2CxNGTSBq0PKUUbocdjOdik2ytsv55Zb8piEbq9
+ wGVLfZZJs8T92EMeZXD1exwASa7HKrs9P/vvQX31wlrKARk3bXiFUfJja4wwA5PYAPGklI/
+ TiLXsgM6eLXPjsdIZ97eO3Nv9GkkU/n9sbIONQ/lmtGGVfSLSeDDTZMbEp/CNNkcAJDv2iX
+ eGJQ7evIHKW/yQ0DsQ119RtyLmzaoMcF4yuHUGTblKeYHQD6uwlzF4QAgo9K2mZbs4WAkO2
+ 8U+tVjfGZMbCoVyM2hiTcWOF0jzjljTAM/M+P5PLp1B2AUP8bPnGQbMUfeGw==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Billing update PL-336792 - Research
+Date: Tue, 22 Dec 2026 10:28:00 +0000
+Message-ID: <e3-test-0089@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+Please review before Friday.
+Here is the summary for invoice PL-336792 covering the Research account and t=
+he Q4 travel policy.
+Online copy: http://billing.partner-lab.test/invoices/PL-336792
+
+Thanks,
+Partner Lab Billing

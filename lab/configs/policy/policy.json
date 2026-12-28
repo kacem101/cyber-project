@@ -1,0 +1,15 @@
+{
+  "version": "policy-1",
+  "note": "Provisional default thresholds used until the E3 dev split is locked. Final D2/D3 thresholds are frozen in evidence/raw/e3/thresholds.json.",
+  "d1_threshold": 0.5,
+  "d2_threshold": 5.0,
+  "d3_threshold": 5.0,
+  "weights": {
+    "dmarc_fail": 5.0,
+    "spf_fail": 1.5,
+    "dkim_fail": 1.5,
+    "lookalike_from_domain": 4.0,
+    "display_brand_mismatch": 3.0,
+    "link_mismatch": 2.0
+  }
+}

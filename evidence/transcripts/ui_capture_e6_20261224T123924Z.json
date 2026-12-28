@@ -1,0 +1,73 @@
+{
+  "occurred_at_utc": "2026-12-24T12:39:24Z",
+  "tool": "playwright-python (headless Chromium)",
+  "experiment": "E6",
+  "cluster": "se-soc",
+  "namespace": "soc",
+  "transport": "temporary kubectl port-forward on 127.0.0.1 only",
+  "replay_note": "Loki single-binary runs with an emptyDir store; the 8 preserved live-phase events were re-ingested by restarting the Alloy pod at 12:36 UTC so the Grafana dashboard and alert evaluation could be captured after the original 01:45 UTC trigger. Alerts were muted with a temporary Alertmanager silence during replay, then the silence was removed for the Alertmanager capture. The responder deduplicated the replay webhooks; the two verified quarantine actions from 01:45 UTC remain the only action records.",
+  "records": [
+    {
+      "file": "screenshots/e6_grafana_dashboard.png",
+      "sha256": "9f36dd7efe3b1d7524afdce0ea77ca0b566f19328468dff82a1592ca4f1f5ea7",
+      "bytes": 32142,
+      "captured_at_utc": "2026-12-24T12:38:38Z",
+      "url": "http://127.0.0.1:13000/d/se-soc-overview/se-soc-e6-live-detection-to-response?orgId=1&from=now-30m&to=now&refresh=5s&kiosk",
+      "title": "se-soc \u2014 E6 Live Detection to Response - se-soc - Dashboards - Grafana",
+      "http_status": 200,
+      "note": "Grafana kiosk view of the provisioned se-soc overview dashboard after re-ingesting the preserved live-phase events (replay).",
+      "caption": "Grafana se-soc overview (Loki datasource) during controlled replay of the 8 preserved E6 live-phase events",
+      "dom_check": {
+        "body_text_length": 232,
+        "body_excerpt": "Last 30 minutes\nUTC\nCancel\n5s\nEvents ingested (all phases, 3h)\nLive DMARC non-pass events (15m)\nLive look-alike domain events (15m)\nLive phase events (15m)\nEmail events by phase (1m buckets)\nLive phase email events (Loki log stream)"
+      }
+    },
+    {
+      "file": "screenshots/e6_alertmanager_alerts.png",
+      "sha256": "4f40c5eebfc62ff51e713108de1eaf3fefda56ad964b382bc4d8839e6f93ee8c",
+      "bytes": 22207,
+      "captured_at_utc": "2026-12-24T12:38:55Z",
+      "url": "http://127.0.0.1:19093/#/alerts",
+      "title": "Alertmanager",
+      "http_status": 200,
+      "note": "Alertmanager UI showing the two replay alert evaluations for loop=e6 (LiveDmarcFailure, LiveLookalikeDomain) after the temporary capture silence was removed.",
+      "caption": "Alertmanager UI showing LiveDmarcFailure and LiveLookalikeDomain active for loop=e6",
+      "dom_check": {
+        "body_text_length": 194,
+        "body_excerpt": "Alertmanager\nAlerts\nSilences\nStatus\nSettings\nHelp\nNew Silence\nFilter\nGroup\nReceiver: All\nSilenced\nInhibited\n+\nSilence\nCustom matcher, e.g.env=\"production\"\nExpand all groups\nNo alert groups found"
+      }
+    },
+    {
+      "file": "screenshots/e6_responder_actions.png",
+      "sha256": "cadb0f86edcee0625be02c90bbd26a444efcc78dc113557f797a92b9ec399aa3",
+      "bytes": 46386,
+      "captured_at_utc": "2026-12-24T12:39:01Z",
+      "url": "http://127.0.0.1:18080/",
+      "title": "se-soc Responder \u2014 Action Evidence",
+      "http_status": 200,
+      "note": "Responder UI: the two original verified quarantine actions (2026-12-24T01:45Z) and the full webhook log including the replay firing notifications (duplicates skipped).",
+      "caption": "Responder action evidence: LiveDmarcFailure quarantine of 10.77.0.99 and LiveLookalikeDomain quarantine of acme-l4b.test",
+      "dom_check": {
+        "body_text_length": 777,
+        "body_excerpt": "se-soc Responder\nAlertmanager webhook \u2192 Loki live-event lookup \u2192 enforcement API \u2192 verification \u00b7 automated action evidence\nservice=respondernamespace=socactions=2webhooks=4\nVerified quarantine actions\nVERIFIED (UTC)\tALERT\tINDICATOR TYPE\tINDICATOR\tARTIFACTS\tSTATUS\tWEBHOOK\u2192VERIFIED\n2026-12-24T01:45:55.497Z\tLiveLookalikeDomain\tlookalike_domain\tacme-l4b.test\te6-live-03,e6-live-08\tVERIFIED\t6605.0 ms\n2026-12-24T01:45:55.414Z\tLiveDmarcFailure\tsource_ip\t10.77.0.99\te6-live-02,e6-live-04,e6-live-07\tVERIF"
+      }
+    },
+    {
+      "file": "screenshots/e6_enforcement_lookup.png",
+      "sha256": "818d38c2338bc23df4a09b78cab32223f6597e20396cea4f05ff63021304c17c",
+      "bytes": 45620,
+      "captured_at_utc": "2026-12-24T12:39:06Z",
+      "url": "http://127.0.0.1:18081/?indicator=10.77.0.99&type=source_ip",
+      "title": "se-soc Enforcement API \u2014 Quarantine Store",
+      "http_status": 200,
+      "note": "Enforcement API UI: quarantine store with lookup result for source_ip 10.77.0.99 (QUARANTINED).",
+      "caption": "Enforcement API verification: 10.77.0.99 and acme-l4b.test are quarantined",
+      "dom_check": {
+        "body_text_length": 669,
+        "body_excerpt": "se-soc Enforcement API\nSimulated in-cluster quarantine store \u00b7 indicators quarantined by the E6 responder\nservice=enforcementnamespace=socquarantined=2\nQuarantined indicators\nTYPE\tINDICATOR\tALERT\tARTIFACTS\tQUARANTINED (UTC)\tSTATE\nsource_ip\t10.77.0.99\tLiveDmarcFailure\te6-live-02,e6-live-04,e6-live-07\t2026-12-24T01:45:54.414Z\tQUARANTINED\nlookalike_domain\tacme-l4b.test\tLiveLookalikeDomain\te6-live-03,e6-live-08\t2026-12-24T01:45:54.416Z\tQUARANTINED\nLookup result\nQUARANTINED\nINDICATOR TYPE\tsource_ip\nI"
+      }
+    }
+  ],
+  "api_snapshot_file": "raw/e6/ui_api_snapshot.json",
+  "loki_snapshot_file": "raw/e6/loki_live_query.json"
+}

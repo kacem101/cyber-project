@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074905; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=JrSZvcPmMagX1TLKFO75OjEABEABH7UGd68cC+HpmLI=;
+ b=ghvo71bySxzr45GVSG74/K2Gt1jXtFrJnvFnguIKvknEVfEnCccyhstiDP+2u+lApT7aR
+ UugRPAQFvGKZd3xGtTpBGJCSJx1itv4QmXzm67QlNruSUIDSbECH1CtVmayC+9N1B0hl8CR
+ vspsp1i7Dx5ZN+dvFZ14HHJlpzyaqzGWwip8sJHQXgZCr0XqLXc9ujw1i4iOrcmtDTVamr4
+ dIIKBmU3UgFoUaLc/IZD6hcclBhHpb50QH/JiRsdheO8dQ/o80Bcp9+WIfht/7wF3rcCuk1
+ u60FeJWK2A7uz+WLVjA93PSoI3O40rdr4R4nOEU662PXIfgbv3aiaRWCeidQ==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Invitation: Finance planning session
+Date: Tue, 22 Dec 2026 09:54:00 +0000
+Message-ID: <e3-test-0055@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+You are invited to the Finance planning session. Reminder: please review at y=
+our convenience.
+Agenda: workshop schedule.
+Joining notes will be posted on the staff portal.
+
+Best,
+ACME Lab Scheduling

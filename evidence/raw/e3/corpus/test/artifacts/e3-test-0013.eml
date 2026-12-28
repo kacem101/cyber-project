@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074904; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=y/wl05qXSHxgw/+kranHrnOtPVMU4XL+ZVj3vnYzpFY=;
+ b=FMwYaoi8UxocY8bNcDQGpZMyxve6/TtjrPQHFlQnvinsDg+MeQRWGFZDKlcIPcsOGZ2XW
+ WXihNND3RMhfco32CK+VtZKvw8qnZzOdOGolxhp1t99TAuXomrq7i6xHDScRUZliBBt95O9
+ 04SQPNEBYyrJjV4PGH1UkDB40/oaAbSPNc+Cui9TrVy76+ny+hpzlZz4D9B8ztNBp8cMzYu
+ rgSdGvyyJXSRlmaw1u6UTmSOom1OQRU42BoNDGd4XZbkWnYNp6mMyVbq8Yq0JaIROHOFXVS
+ hloDUMcx2YdaWnGc0uFbOgPyd5eQ0LqnMs0JHb6HZ1W7oqVJDaXWZ1DfAlgA==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-975585
+Date: Tue, 22 Dec 2026 09:12:00 +0000
+Message-ID: <e3-test-0013@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+No immediate action is required.
+Here is the summary for invoice PL-975585 covering the Facilities account and=
+ the records retention notice.
+Online copy: http://billing.partner-lab.test/invoices/PL-975585
+
+Regards,
+Partner Lab Billing

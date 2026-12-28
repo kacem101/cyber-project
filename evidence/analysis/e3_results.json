@@ -1,0 +1,872 @@
+{
+  "experiment": "E3",
+  "generated_at_utc": "2026-12-24T21:02:49Z",
+  "protocol_version": "1.0",
+  "thresholds_file": "evidence\\raw\\e3\\thresholds.json",
+  "thresholds_sha256": "a85121938244f7a235387333c8eb4ee21e976e41ade5ffb98db274289dce6a39",
+  "thresholds": {
+    "D1": {
+      "primary_threshold": 0.5,
+      "cost_optimal_threshold": 0.5
+    },
+    "D2": {
+      "primary_threshold": 0.1,
+      "cost_optimal_threshold": 0.099999
+    },
+    "D3": {
+      "primary_threshold": 0.1,
+      "cost_optimal_threshold": 0.1
+    }
+  },
+  "cost_matrix": {
+    "C_FN": 10.0,
+    "C_FP": 1.0,
+    "prevalence_for_cost_curve": 0.05
+  },
+  "evaluation_policy": "test evaluated once with thresholds frozen on dev; no tuning on test",
+  "data": {
+    "dev": {
+      "n": 300,
+      "ham": 150,
+      "phish": 150,
+      "split": "dev",
+      "manifest_total": 300,
+      "events_joined": 300,
+      "missing_events": 0,
+      "missing_examples": [],
+      "manifest_sha256": "f4d5e2c81fc4793f1893e03e3ccb6c8138be37cfa798fb4aa67aadee68413aa3",
+      "corpus_hash_mismatches": 0,
+      "invalid_labels": 0
+    },
+    "test": {
+      "n": 500,
+      "ham": 250,
+      "phish": 250,
+      "split": "test",
+      "manifest_total": 500,
+      "events_joined": 500,
+      "missing_events": 0,
+      "missing_examples": [],
+      "manifest_sha256": "72b9fdb87fa75a7071748f559788273e1d9d403422f1d1d769a91ac2ec14deaf",
+      "corpus_hash_mismatches": 0,
+      "invalid_labels": 0
+    },
+    "nan_scores_test": {
+      "D1": 0,
+      "D2": 0,
+      "D3": 0
+    }
+  },
+  "test": {
+    "auc": {
+      "D1": {
+        "auc": 0.748,
+        "ci95_low": 0.716,
+        "ci95_high": 0.778,
+        "bootstrap_mean": 0.747688
+      },
+      "D2": {
+        "auc": 0.748,
+        "ci95_low": 0.716,
+        "ci95_high": 0.778,
+        "bootstrap_mean": 0.747688
+      },
+      "D3": {
+        "auc": 1.0,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0,
+        "bootstrap_mean": 1.0
+      }
+    },
+    "auc_differences_paired_bootstrap": {
+      "D3_minus_D2": {
+        "point": 0.252,
+        "ci95_low": 0.22199999999999998,
+        "ci95_high": 0.28400000000000003,
+        "bootstrap_mean": 0.25231200000000004,
+        "prob_diff_gt_zero": 1.0
+      },
+      "D3_minus_D1": {
+        "point": 0.252,
+        "ci95_low": 0.22199999999999998,
+        "ci95_high": 0.28400000000000003,
+        "bootstrap_mean": 0.25231200000000004,
+        "prob_diff_gt_zero": 1.0
+      },
+      "D2_minus_D1": {
+        "point": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "bootstrap_mean": 0.0,
+        "prob_diff_gt_zero": 0.0
+      }
+    },
+    "bootstrap": {
+      "resamples": 2000,
+      "seed": 20261224,
+      "stratified_by_class": true
+    },
+    "primary_confusion": {
+      "D1": {
+        "threshold": 0.5,
+        "tp": 124,
+        "fp": 0,
+        "tn": 250,
+        "fn": 126,
+        "tpr": 0.496,
+        "fpr": 0.0,
+        "tnr": 1.0,
+        "precision": 1.0,
+        "recall": 0.496,
+        "f1": 0.6631016042780749,
+        "balanced_accuracy": 0.748,
+        "accuracy": 0.748,
+        "youden_j": 0.496
+      },
+      "D2": {
+        "threshold": 0.1,
+        "tp": 124,
+        "fp": 0,
+        "tn": 250,
+        "fn": 126,
+        "tpr": 0.496,
+        "fpr": 0.0,
+        "tnr": 1.0,
+        "precision": 1.0,
+        "recall": 0.496,
+        "f1": 0.6631016042780749,
+        "balanced_accuracy": 0.748,
+        "accuracy": 0.748,
+        "youden_j": 0.496
+      },
+      "D3": {
+        "threshold": 0.1,
+        "tp": 250,
+        "fp": 0,
+        "tn": 250,
+        "fn": 0,
+        "tpr": 1.0,
+        "fpr": 0.0,
+        "tnr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "accuracy": 1.0,
+        "youden_j": 1.0
+      }
+    },
+    "cost_optimal_confusion": {
+      "D1": {
+        "threshold": 0.5,
+        "tp": 124,
+        "fp": 0,
+        "tn": 250,
+        "fn": 126,
+        "tpr": 0.496,
+        "fpr": 0.0,
+        "tnr": 1.0,
+        "precision": 1.0,
+        "recall": 0.496,
+        "f1": 0.6631016042780749,
+        "balanced_accuracy": 0.748,
+        "accuracy": 0.748,
+        "youden_j": 0.496
+      },
+      "D2": {
+        "threshold": 0.099999,
+        "tp": 250,
+        "fp": 250,
+        "tn": 0,
+        "fn": 0,
+        "tpr": 1.0,
+        "fpr": 1.0,
+        "tnr": 0.0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "balanced_accuracy": 0.5,
+        "accuracy": 0.5,
+        "youden_j": 0.0
+      },
+      "D3": {
+        "threshold": 0.1,
+        "tp": 250,
+        "fp": 0,
+        "tn": 250,
+        "fn": 0,
+        "tpr": 1.0,
+        "fpr": 0.0,
+        "tnr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "accuracy": 1.0,
+        "youden_j": 1.0
+      }
+    },
+    "partial_operating_points": {
+      "D1": [
+        {
+          "target_fpr": 0.01,
+          "tpr": 0.50104,
+          "interpolated_threshold": -1e-08
+        },
+        {
+          "target_fpr": 0.05,
+          "tpr": 0.5212,
+          "interpolated_threshold": -5e-08
+        }
+      ],
+      "D2": [
+        {
+          "target_fpr": 0.01,
+          "tpr": 0.50104,
+          "interpolated_threshold": 0.09999999000000001
+        },
+        {
+          "target_fpr": 0.05,
+          "tpr": 0.5212,
+          "interpolated_threshold": 0.09999995
+        }
+      ],
+      "D3": [
+        {
+          "target_fpr": 0.01,
+          "tpr": 1.0,
+          "interpolated_threshold": 0.09999999000000001
+        },
+        {
+          "target_fpr": 0.05,
+          "tpr": 1.0,
+          "interpolated_threshold": 0.09999995
+        }
+      ]
+    },
+    "prevalence_metrics": {
+      "1pct": {
+        "D1": {
+          "prevalence": 0.01,
+          "tpr_recall": 0.496,
+          "fpr": 0.0,
+          "precision": 1.0,
+          "expected_tp_per_1000": 4.96,
+          "expected_fp_per_1000": 0.0,
+          "expected_fn_per_1000": 5.04
+        },
+        "D2": {
+          "prevalence": 0.01,
+          "tpr_recall": 0.496,
+          "fpr": 0.0,
+          "precision": 1.0,
+          "expected_tp_per_1000": 4.96,
+          "expected_fp_per_1000": 0.0,
+          "expected_fn_per_1000": 5.04
+        },
+        "D3": {
+          "prevalence": 0.01,
+          "tpr_recall": 1.0,
+          "fpr": 0.0,
+          "precision": 1.0,
+          "expected_tp_per_1000": 10.0,
+          "expected_fp_per_1000": 0.0,
+          "expected_fn_per_1000": 0.0
+        }
+      },
+      "5pct": {
+        "D1": {
+          "prevalence": 0.05,
+          "tpr_recall": 0.496,
+          "fpr": 0.0,
+          "precision": 1.0,
+          "expected_tp_per_1000": 24.8,
+          "expected_fp_per_1000": 0.0,
+          "expected_fn_per_1000": 25.2
+        },
+        "D2": {
+          "prevalence": 0.05,
+          "tpr_recall": 0.496,
+          "fpr": 0.0,
+          "precision": 1.0,
+          "expected_tp_per_1000": 24.8,
+          "expected_fp_per_1000": 0.0,
+          "expected_fn_per_1000": 25.2
+        },
+        "D3": {
+          "prevalence": 0.05,
+          "tpr_recall": 1.0,
+          "fpr": 0.0,
+          "precision": 1.0,
+          "expected_tp_per_1000": 50.0,
+          "expected_fp_per_1000": 0.0,
+          "expected_fn_per_1000": 0.0
+        }
+      }
+    },
+    "cost_marks": {
+      "D1": {
+        "primary_threshold": 0.5,
+        "primary_cost_per_1000": 252.0,
+        "dev_cost_optimal_threshold": 0.5,
+        "dev_cost_optimal_cost_per_1000": 252.0
+      },
+      "D2": {
+        "primary_threshold": 0.1,
+        "primary_cost_per_1000": 252.0,
+        "dev_cost_optimal_threshold": 0.099999,
+        "dev_cost_optimal_cost_per_1000": 950.0
+      },
+      "D3": {
+        "primary_threshold": 0.1,
+        "primary_cost_per_1000": 0.0,
+        "dev_cost_optimal_threshold": 0.1,
+        "dev_cost_optimal_cost_per_1000": 0.0
+      }
+    },
+    "per_family_errors": [
+      {
+        "detector": "D1",
+        "label": "ham",
+        "family": "H1_internal_notice",
+        "n": 50,
+        "tp": 0,
+        "fp": 0,
+        "tn": 50,
+        "fn": 0,
+        "tpr": null,
+        "fpr": 0.0
+      },
+      {
+        "detector": "D1",
+        "label": "ham",
+        "family": "H2_meeting_invite",
+        "n": 50,
+        "tp": 0,
+        "fp": 0,
+        "tn": 50,
+        "fn": 0,
+        "tpr": null,
+        "fpr": 0.0
+      },
+      {
+        "detector": "D1",
+        "label": "ham",
+        "family": "H3_hr_policy",
+        "n": 50,
+        "tp": 0,
+        "fp": 0,
+        "tn": 50,
+        "fn": 0,
+        "tpr": null,
+        "fpr": 0.0
+      },
+      {
+        "detector": "D1",
+        "label": "ham",
+        "family": "H4_partner_newsletter",
+        "n": 50,
+        "tp": 0,
+        "fp": 0,
+        "tn": 50,
+        "fn": 0,
+        "tpr": null,
+        "fpr": 0.0
+      },
+      {
+        "detector": "D1",
+        "label": "ham",
+        "family": "H5_partner_invoice",
+        "n": 50,
+        "tp": 0,
+        "fp": 0,
+        "tn": 50,
+        "fn": 0,
+        "tpr": null,
+        "fpr": 0.0
+      },
+      {
+        "detector": "D1",
+        "label": "phish",
+        "family": "P1_direct_spoof",
+        "n": 62,
+        "tp": 62,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "tpr": 1.0,
+        "fpr": null
+      },
+      {
+        "detector": "D1",
+        "label": "phish",
+        "family": "P2_forged_dkim",
+        "n": 62,
+        "tp": 62,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "tpr": 1.0,
+        "fpr": null
+      },
+      {
+        "detector": "D1",
+        "label": "phish",
+        "family": "P3_lookalike_domain",
+        "n": 63,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 63,
+        "tpr": 0.0,
+        "fpr": null
+      },
+      {
+        "detector": "D1",
+        "label": "phish",
+        "family": "P4_brand_mismatch_legit_sender",
+        "n": 63,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 63,
+        "tpr": 0.0,
+        "fpr": null
+      },
+      {
+        "detector": "D2",
+        "label": "ham",
+        "family": "H1_internal_notice",
+        "n": 50,
+        "tp": 0,
+        "fp": 0,
+        "tn": 50,
+        "fn": 0,
+        "tpr": null,
+        "fpr": 0.0
+      },
+      {
+        "detector": "D2",
+        "label": "ham",
+        "family": "H2_meeting_invite",
+        "n": 50,
+        "tp": 0,
+        "fp": 0,
+        "tn": 50,
+        "fn": 0,
+        "tpr": null,
+        "fpr": 0.0
+      },
+      {
+        "detector": "D2",
+        "label": "ham",
+        "family": "H3_hr_policy",
+        "n": 50,
+        "tp": 0,
+        "fp": 0,
+        "tn": 50,
+        "fn": 0,
+        "tpr": null,
+        "fpr": 0.0
+      },
+      {
+        "detector": "D2",
+        "label": "ham",
+        "family": "H4_partner_newsletter",
+        "n": 50,
+        "tp": 0,
+        "fp": 0,
+        "tn": 50,
+        "fn": 0,
+        "tpr": null,
+        "fpr": 0.0
+      },
+      {
+        "detector": "D2",
+        "label": "ham",
+        "family": "H5_partner_invoice",
+        "n": 50,
+        "tp": 0,
+        "fp": 0,
+        "tn": 50,
+        "fn": 0,
+        "tpr": null,
+        "fpr": 0.0
+      },
+      {
+        "detector": "D2",
+        "label": "phish",
+        "family": "P1_direct_spoof",
+        "n": 62,
+        "tp": 62,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "tpr": 1.0,
+        "fpr": null
+      },
+      {
+        "detector": "D2",
+        "label": "phish",
+        "family": "P2_forged_dkim",
+        "n": 62,
+        "tp": 62,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "tpr": 1.0,
+        "fpr": null
+      },
+      {
+        "detector": "D2",
+        "label": "phish",
+        "family": "P3_lookalike_domain",
+        "n": 63,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 63,
+        "tpr": 0.0,
+        "fpr": null
+      },
+      {
+        "detector": "D2",
+        "label": "phish",
+        "family": "P4_brand_mismatch_legit_sender",
+        "n": 63,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 63,
+        "tpr": 0.0,
+        "fpr": null
+      },
+      {
+        "detector": "D3",
+        "label": "ham",
+        "family": "H1_internal_notice",
+        "n": 50,
+        "tp": 0,
+        "fp": 0,
+        "tn": 50,
+        "fn": 0,
+        "tpr": null,
+        "fpr": 0.0
+      },
+      {
+        "detector": "D3",
+        "label": "ham",
+        "family": "H2_meeting_invite",
+        "n": 50,
+        "tp": 0,
+        "fp": 0,
+        "tn": 50,
+        "fn": 0,
+        "tpr": null,
+        "fpr": 0.0
+      },
+      {
+        "detector": "D3",
+        "label": "ham",
+        "family": "H3_hr_policy",
+        "n": 50,
+        "tp": 0,
+        "fp": 0,
+        "tn": 50,
+        "fn": 0,
+        "tpr": null,
+        "fpr": 0.0
+      },
+      {
+        "detector": "D3",
+        "label": "ham",
+        "family": "H4_partner_newsletter",
+        "n": 50,
+        "tp": 0,
+        "fp": 0,
+        "tn": 50,
+        "fn": 0,
+        "tpr": null,
+        "fpr": 0.0
+      },
+      {
+        "detector": "D3",
+        "label": "ham",
+        "family": "H5_partner_invoice",
+        "n": 50,
+        "tp": 0,
+        "fp": 0,
+        "tn": 50,
+        "fn": 0,
+        "tpr": null,
+        "fpr": 0.0
+      },
+      {
+        "detector": "D3",
+        "label": "phish",
+        "family": "P1_direct_spoof",
+        "n": 62,
+        "tp": 62,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "tpr": 1.0,
+        "fpr": null
+      },
+      {
+        "detector": "D3",
+        "label": "phish",
+        "family": "P2_forged_dkim",
+        "n": 62,
+        "tp": 62,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "tpr": 1.0,
+        "fpr": null
+      },
+      {
+        "detector": "D3",
+        "label": "phish",
+        "family": "P3_lookalike_domain",
+        "n": 63,
+        "tp": 63,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "tpr": 1.0,
+        "fpr": null
+      },
+      {
+        "detector": "D3",
+        "label": "phish",
+        "family": "P4_brand_mismatch_legit_sender",
+        "n": 63,
+        "tp": 63,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "tpr": 1.0,
+        "fpr": null
+      }
+    ]
+  },
+  "dev": {
+    "metrics_at_frozen_thresholds": {
+      "D1": {
+        "auc": 0.75,
+        "primary": {
+          "threshold": 0.5,
+          "tp": 75,
+          "fp": 0,
+          "tn": 150,
+          "fn": 75,
+          "tpr": 0.5,
+          "fpr": 0.0,
+          "tnr": 1.0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "balanced_accuracy": 0.75,
+          "accuracy": 0.75,
+          "youden_j": 0.5
+        },
+        "cost_optimal": {
+          "threshold": 0.5,
+          "tp": 75,
+          "fp": 0,
+          "tn": 150,
+          "fn": 75,
+          "tpr": 0.5,
+          "fpr": 0.0,
+          "tnr": 1.0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "balanced_accuracy": 0.75,
+          "accuracy": 0.75,
+          "youden_j": 0.5
+        }
+      },
+      "D2": {
+        "auc": 0.75,
+        "primary": {
+          "threshold": 0.1,
+          "tp": 75,
+          "fp": 0,
+          "tn": 150,
+          "fn": 75,
+          "tpr": 0.5,
+          "fpr": 0.0,
+          "tnr": 1.0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "balanced_accuracy": 0.75,
+          "accuracy": 0.75,
+          "youden_j": 0.5
+        },
+        "cost_optimal": {
+          "threshold": 0.099999,
+          "tp": 150,
+          "fp": 150,
+          "tn": 0,
+          "fn": 0,
+          "tpr": 1.0,
+          "fpr": 1.0,
+          "tnr": 0.0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.5,
+          "youden_j": 0.0
+        }
+      },
+      "D3": {
+        "auc": 1.0,
+        "primary": {
+          "threshold": 0.1,
+          "tp": 150,
+          "fp": 0,
+          "tn": 150,
+          "fn": 0,
+          "tpr": 1.0,
+          "fpr": 0.0,
+          "tnr": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "accuracy": 1.0,
+          "youden_j": 1.0
+        },
+        "cost_optimal": {
+          "threshold": 0.1,
+          "tp": 150,
+          "fp": 0,
+          "tn": 150,
+          "fn": 0,
+          "tpr": 1.0,
+          "fpr": 0.0,
+          "tnr": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "accuracy": 1.0,
+          "youden_j": 1.0
+        }
+      }
+    },
+    "threshold_selection": {
+      "D1": {
+        "score": "d1_risk",
+        "primary_threshold": 0.5,
+        "cost_optimal_threshold": 0.5,
+        "note": "natural binary threshold fixed by protocol (score=1 if dmarc != pass)",
+        "dev_primary_metrics": {
+          "threshold": 0.5,
+          "tp": 75,
+          "fp": 0,
+          "tn": 150,
+          "fn": 75,
+          "tpr": 0.5,
+          "fpr": 0.0,
+          "tnr": 1.0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "balanced_accuracy": 0.75,
+          "accuracy": 0.75,
+          "youden_j": 0.5
+        }
+      },
+      "D2": {
+        "score": "rspamd_score",
+        "primary_threshold": 0.1,
+        "cost_optimal_threshold": 0.099999,
+        "selection_rule": "primary: maximize Youden's J (TPR-FPR), ties -> lower threshold; cost: minimize C=10*FN+1*FP, ties -> lower threshold",
+        "candidate_count": 4,
+        "dev_primary_metrics": {
+          "threshold": 0.1,
+          "tp": 75,
+          "fp": 0,
+          "tn": 150,
+          "fn": 75,
+          "tpr": 0.5,
+          "fpr": 0.0,
+          "tnr": 1.0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "balanced_accuracy": 0.75,
+          "accuracy": 0.75,
+          "youden_j": 0.5
+        },
+        "dev_cost_optimal_metrics": {
+          "threshold": 0.099999,
+          "tp": 150,
+          "fp": 150,
+          "tn": 0,
+          "fn": 0,
+          "tpr": 1.0,
+          "fpr": 1.0,
+          "tnr": 0.0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.5,
+          "youden_j": 0.0
+        },
+        "dev_cost_at_cost_threshold": 150.0
+      },
+      "D3": {
+        "score": "d3_risk",
+        "primary_threshold": 0.1,
+        "cost_optimal_threshold": 0.1,
+        "selection_rule": "primary: maximize Youden's J (TPR-FPR), ties -> lower threshold; cost: minimize C=10*FN+1*FP, ties -> lower threshold",
+        "candidate_count": 6,
+        "dev_primary_metrics": {
+          "threshold": 0.1,
+          "tp": 150,
+          "fp": 0,
+          "tn": 150,
+          "fn": 0,
+          "tpr": 1.0,
+          "fpr": 0.0,
+          "tnr": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "accuracy": 1.0,
+          "youden_j": 1.0
+        },
+        "dev_cost_optimal_metrics": {
+          "threshold": 0.1,
+          "tp": 150,
+          "fp": 0,
+          "tn": 150,
+          "fn": 0,
+          "tpr": 1.0,
+          "fpr": 0.0,
+          "tnr": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "accuracy": 1.0,
+          "youden_j": 1.0
+        },
+        "dev_cost_at_cost_threshold": 0.0
+      }
+    }
+  },
+  "files": {
+    "cost_curve_csv": "evidence\\analysis\\e3_cost_curve.csv",
+    "roc_curves_csv": "evidence\\analysis\\e3_roc_curves.csv",
+    "family_errors_csv": "evidence\\analysis\\e3_family_errors.csv"
+  }
+}

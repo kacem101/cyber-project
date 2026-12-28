@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=1nF/05jwb7k/Kcz5MnYw+PJjDL7t40+iJtAsN5PyWc8=;
+ b=DnXHDeBk+EKHoUdbe/osN46lhxoCjXgaPoBYDv+mh3/uFPQVgeNjp5Bm6C+dl2g4SIy3w
+ CFHv8yU7G5AT7DBM5jFBVzxooehIUYOhDuYssYTS//Pi0SCjT+MKbQFMSvpPnqQn8gY/Yvm
+ uitgM2YfYUh5+y6mJkvpbpVrqxVl2ZqCi7Jmvo3hVgCf/kgD80/IOL75ZHaQLuzP3Mo466k
+ gllped5BkmgbV+q8RB92i+lsh+kbfW1WGGuYAB1hiNSJKhJAiujIJrpESRzdQnOU/HQOoZp
+ 1mHw1bbHqCCe+IELZ9oY/5tZTpKuMz2QvgAhjkbLs62tWmnorp6Q/MYzHviQ==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Calendar note: Research review
+Date: Sun, 20 Dec 2026 11:51:00 +0000
+Message-ID: <e3-dev-0172@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+You are invited to the Research planning session. Time-sensitive: please chec=
+k today.
+Agenda: annual security awareness module.
+Joining notes will be posted on the staff portal.
+
+Thanks,
+ACME Lab Scheduling

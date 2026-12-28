@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074910; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=OSsRHHEmGDOXMVZEVFwVUoYZAu7DbGexuw13Sjn1KYE=;
+ b=FNr9WGyH7oAPNdnCepz3QZi0F6xJeuPskQHuZVZmzP5AQNcQc3+v2/SJmRgKp+Y92qNf3
+ UJVAVFoxaIrQ8i1yoyi7dF4rIIcX/UlPGTrQi+7Ic7mAwKQgyb6+fbL7c2zat1OVGZHp8+F
+ qzc5DJoMr7o3Eqx2VUDnGptLywjMOcCLXxcfoivbYZ6rW5RrgSgH/2f/HzmDiN9VcxkBAcd
+ F9FJzjEH8WYWjcbP7zjpE+KUSdx5WgBXhORs38vJKqmM6dBtjm9H/bs/pK7eq9GT8McbI6w
+ EABDyXl7qM9Dn8A8nLaAYYSefS1s0WKUEPEqh6DwC/f4Lz4zfbD4M8d7pjVw==
+From: ACME Lab People Team <people@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Updated records retention notice
+Date: Tue, 22 Dec 2026 15:58:00 +0000
+Message-ID: <e3-test-0419@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+For your attention this week.
+The People Team has posted the latest records retention notice for Research.
+Review the details here: http://portal.acme-lab.test/policies/records-retenti=
+on-notice-8390
+
+Thank you,
+ACME Lab People Team

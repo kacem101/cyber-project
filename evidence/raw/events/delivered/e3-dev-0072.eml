@@ -1,0 +1,65 @@
+Return-Path: <scheduling@acme-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:21 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id CBE7A1DFD7B
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:21 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=acme-lab.test header.s=s1 header.b=PofZVsc1;
+	spf=pass (mail.acme-lab.test: domain of scheduling@acme-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=scheduling@acme-lab.test;
+	dmarc=pass (policy=quarantine) header.from=acme-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074898; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=Rm5SDUPUgs3PZGzyhJTRwYS5rylGTwPcv5gbiD8OmTM=;
+ b=PofZVsc1Vmf/7NkgHiXutRAGujj/ueaaN6K1EoF1cGh7CxWxKSgeJcr9wKLB/Gxb0c4GY
+ a+AtcUqifL/o1KT5C/j4ENxPqBpSdficTHF1r81gsutoGdE4bZEEf53vjDs0iNGHRv+6HHH
+ yHwsaEGRCqsyOIZku8fctVOUBUP7VM41Hj0Z5KG5lt4M1q9NAMe7KOOCplNXe5LptNZHC3e
+ frlgnnSISFo7BbkWc+3UZ8E4oSBjgQIXuBOF9yRiy+3FnCBu1p4npzuyq6exeUTYHnQp8zY
+ Nkx+Z7mlUAFtHw4D6X8CBrOEcUQZm3PK9t3HuAcGvp/DKd2qZYT/N3JpuRKw==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: HR planning session
+Date: Sun, 20 Dec 2026 10:11:00 +0000
+Message-ID: <e3-dev-0072@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[87];
+	DMARC_POLICY_ALLOW(-0.50)[acme-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	R_DKIM_ALLOW(-0.10)[acme-lab.test:s=s1];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	MISSING_XM_UA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	TO_DOM_EQ_FROM_DOM(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	TO_DN_NONE(0.00)[];
+	DKIM_TRACE(0.00)[acme-lab.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: CBE7A1DFD7B
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Hi colleagues,
+
+You are invited to the HR planning session. Reminder: please review at your c=
+onvenience.
+Agenda: annual security awareness module.
+Joining notes: http://portal.acme-lab.test/calendar/annual-security-awareness=
+-module-8933
+
+Thank you,
+ACME Lab Scheduling

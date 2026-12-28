@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=PK3t4j9EYO35NsCA+Tzj2gWPbsvuVuOs42oEFWq1yqI=;
+ b=qMF13PGpJEeJALYGlWYuGQbWk2gNJKamdqSJwhXIkP/bw3us3d4YWAiJPvgW0aHq2qU3M
+ qPmlHU5NdCw7A3zTuEAbZw9eFiiOGaIPeA4/8/n/XIgivSmxCJcLe9X8KWKvEu+z46P7U3w
+ UlE6m6bZ2Lac+YE912fkCeiUy8feuzz/PLOwvOl/EA4NKB/FRXetbaiPCkZtck4YYj74fGp
+ f2iC/9Tgdpk7l7VP/5rwpecjUHj3TWWdRYz0zHhaHLLAo5+WsUNVn6R85lxSDrg/XgoXesl
+ zzcsoddCBgKPwQCpyF1GVt1F9vS4yo1cGQk8xpgUeUUJIfSErZsMTlvgFjXA==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Invitation: Travel planning session
+Date: Sun, 20 Dec 2026 11:47:00 +0000
+Message-ID: <e3-dev-0168@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Good morning,
+
+You are invited to the Travel planning session. Action requested by Friday.
+Agenda: winter closure plan.
+Joining notes: http://portal.acme-lab.test/calendar/winter-closure-plan-7703
+
+Regards,
+ACME Lab Scheduling

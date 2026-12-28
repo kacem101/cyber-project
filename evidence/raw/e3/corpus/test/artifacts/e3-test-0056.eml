@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074905; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=9yWBocFQHbIJBptaTC+h0ono1ZQO3r9tpDJlwnpt1lc=;
+ b=hliDznNRj+JECBa+pZBBd0Y66qkUwtOXq9x9DqJ8NoyFnJXXSnXUfijSW8sbCcxwCQrtj
+ bhlopuDMbtSZN+ArlDRmWKpZtu4nScRm8F+b6lAq1jpzlxmlVhFebGdKA63pCPHwbjQAIXk
+ lImDoABy4eOel5gmTmY00u1AwG6XN9XX0BOL/vs4R+z1W6B27oyNiXy7wu1R2sVi5C4YX4u
+ 3DkilEYTzHDNWdPJg+Q0IgkkSLFxFWHRndqWAcEd5ei/9+s47zazlWjNF5mX0HV0jhLH9ab
+ kyZcFcKkfSBX9XFgLxgEZ3wdC7qpX5rxDK9JAhVLTUnKLvmalcQxuVIcW8vA==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Billing update PL-371339 - Procurement
+Date: Tue, 22 Dec 2026 09:55:00 +0000
+Message-ID: <e3-test-0056@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+Please review before Friday.
+Here is the summary for invoice PL-371339 covering the Procurement account an=
+d the workshop schedule.
+Online copy: http://billing.partner-lab.test/invoices/PL-371339
+
+Best,
+Partner Lab Billing

@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: soc
+  labels:
+    se-lab/role: soc
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: sim-untrusted
+  labels:
+    se-lab/role: untrusted

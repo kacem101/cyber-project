@@ -1,0 +1,16 @@
+id,namespace,pod,expected,observed,passed,residual,note
+untrusted_dns_internal_service,sim-untrusted,untrusted-probe,allowed,allowed,True,False,
+untrusted_dns_kubernetes_api,sim-untrusted,untrusted-probe,allowed,allowed,True,False,
+untrusted_to_loki_3100,sim-untrusted,untrusted-probe,blocked,blocked,True,False,
+untrusted_to_grafana_3000,sim-untrusted,untrusted-probe,blocked,blocked,True,False,
+untrusted_to_alertmanager_9093,sim-untrusted,untrusted-probe,blocked,blocked,True,False,
+untrusted_to_responder_8080,sim-untrusted,untrusted-probe,blocked,blocked,True,False,
+untrusted_to_enforcement_8080,sim-untrusted,untrusted-probe,blocked,blocked,True,False,
+untrusted_to_kubernetes_api_443,sim-untrusted,untrusted-probe,blocked,blocked,True,False,
+untrusted_public_egress_1_1_1_1_443,sim-untrusted,untrusted-probe,blocked,blocked,True,False,
+untrusted_external_dns_resolution,sim-untrusted,untrusted-probe,blocked,allowed,False,True,Residual DNS-tunnelling channel: allowed DNS egress to kube-dns lets CoreDNS forward external names upstream even though all non-DNS egress is blocked. Recorded as a finding.
+soc_responder_to_loki,soc,deploy/responder,allowed,allowed,True,False,
+alloy_to_loki_ingestion,soc,,allowed,allowed,True,False,
+grafana_health_local,soc,deploy/grafana,allowed,allowed,True,False,
+loki_ruler_to_alertmanager_and_alertmanager_to_responder,,,allowed,allowed,True,False,
+responder_to_enforcement_and_loki_verification,,,allowed,allowed,True,False,

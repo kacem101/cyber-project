@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074905; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=OuR4JeTJwS7tDBK6k6U40PsMaXwlPzRsKq96xxBJD5k=;
+ b=lCNyd6X/oD/HSCjjBvjd4n9y3R1wWYNBRGuxkuedAe22MJ3eATb6Bhp8v5ZlD6VwBadWs
+ nIrowjkY5tOCaQpM0IStUfYXHHasj4k+yApFajdE/vo71KnHiamLkKOrSwFjK9hcrfXI2tY
+ J8B84h4OiQew4dmENGlNRlFFSCKjXL6uWFgPxuKAPLIgSJCAyQ3xv9HDyhSXjEoRD+hKCPN
+ uPtv9xf3ge0Zfp2TtwOdOcs1BsVxTD4+cJXHJtshmtM1H690EG0NNw6m594xFRYpra3fRPk
+ Dcd3Mm4YxJ0EtMsvPrGEplMwBqjvYFdqqj+Ka0wMzBROH2+ErQMIRHumJtlg==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-139350
+Date: Tue, 22 Dec 2026 10:48:00 +0000
+Message-ID: <e3-test-0109@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+No immediate action is required.
+Here is the summary for invoice PL-139350 covering the IT account and the lab=
+ safety handbook.
+Online copy: http://billing.partner-lab.test/invoices/PL-139350
+
+Best,
+Partner Lab Billing

@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074908; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=s/pjBavGPAXrM1ErjGwKOm6bJd2CdZC5JHOA9pXhKfU=;
+ b=aEH0RKXXWcgHp5yDd5ZZZsxFrzioE7kWG2g5r0e2r6YyaAGv7mcy4htuCXf2ZsTTCvDMK
+ +Mixtz2/IX8heNU1CxY1sRVe+X5E8hBWrYaWuZTQ9vVXFCbND6SOvmW+2JYNGfDWxyYSN1q
+ LXIyvZPeExiapOoBhMSC1bx5WO3XMB2y6N3Eig/f9tBaNa09LD8koc12XTSWN+T8inWBwJe
+ BaUABdKhxrTTekVFIWYk5XYlTukQEHastcVcIINgHIwm52LZ5g+KZtGz1fY10Bx0h6TkeEt
+ y49LDR2f1xyFaUZF7o6RBNEH9oivoEnZt/qIOhwsv+pxAatmeowyWKJawuJA==
+From: ACME Lab IT Support <support@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: Review requested: winter closure plan
+Date: Tue, 22 Dec 2026 13:12:00 +0000
+Message-ID: <e3-test-0253@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi colleagues,
+
+Please take a moment to review this update.
+A winter closure plan has been shared with you for the Research team.
+Open it here: http://portal.acme-l4b.test/docs/winter-closure-plan-6450
+
+Regards,
+ACME Lab IT Support

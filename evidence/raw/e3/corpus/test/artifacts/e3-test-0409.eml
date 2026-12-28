@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074910; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=CnIwDNcJZeFSDMLqrXtKWwydDNggvqZnwyNHvuIrMUo=;
+ b=I7NoZUfbR7ViKhSMOX5TrqWOHZGtk+tq53oURCKA/uHp0r5fgQ3kNAqHHRoDeEwN0j45Y
+ kPwIiqmocIdgA/ctgasMfnDE5X8L0xswvgISVvxOpp9d/EQZbUS/V96r8jfTXUXGwSwYi1d
+ UcfX5F1K+dZcwe9ADZt88sLbGW52MhcudmxxxXaVLAApY1UUTUg9I0/O3N25zWfviKZeReD
+ m4fXGcVYTJwhlgbypzzS0yAcoLaqEc1M1tDOT8W2XwGL9XaZr+CYA4I6Gk4JonVLCY7LCUW
+ IKFBX5rCN4jDeD+tOF8oqhh4XqiNwVVFOfSFqaHBudhD5y4P0TY8j2e42yXw==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-366516
+Date: Tue, 22 Dec 2026 15:48:00 +0000
+Message-ID: <e3-test-0409@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+No immediate action is required.
+Here is the summary for invoice PL-366516 covering the Operations account and=
+ the winter closure plan.
+Online copy: http://billing.partner-lab.test/invoices/PL-366516
+
+Best,
+Partner Lab Billing

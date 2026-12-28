@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074898; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=LatXSxxqp9OOxBFQuJQmirCUlWd0/44FVHDjATfz2TE=;
+ b=QHv2PN7brYA7005JEcV7I0D1+s2aBiaySLJed2PPM9qXKv7irnhrwD/+Zu5rByueBHaLT
+ v/pAXYzAzpE96QRGCrwJPy7SmdPMNMsdk6FmpgkhZIlJq5kBnufYazflvRWs9drfEVRTq+X
+ KKyGok8yt0aBpKEErISzH5jyOdOGE/P7s2R1oW7YDvpEPaHlTz0ORnuRcRdQluQ5UqzvNRI
+ tGa/qTmkzD1RNI6lwR9c7IHbdaMOVrz5hDbVrA+1iwtCARhfcT1+3phPgc4d5lBZmpiri9+
+ RBRP9DcAhuRcR/Z97TlU5OboPGNmTV4w2KW8eZEFn+onAqMYDMTUC7aUr4+A==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-588152
+Date: Sun, 20 Dec 2026 10:40:00 +0000
+Message-ID: <e3-dev-0101@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+Please check at your convenience.
+Here is the summary for invoice PL-588152 covering the Operations account and=
+ the annual security awareness module.
+A printed copy will follow.
+
+Thanks,
+Partner Lab Billing

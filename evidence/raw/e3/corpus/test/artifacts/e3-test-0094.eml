@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074905; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=5VjSwUgz08aIhLxwp4c0j8W9WB0AmoT7PGx7+UWd7+Y=;
+ b=GCqZM2jIaMKVt0cNjbR3zMruHcbonPj9uT1H4x7SsepM3DSWyTUBc0QjTF5gUImrpUJkY
+ KEffE3fWiYa9onMXcyy8StneCUxqeS+mDM3SmZpoWdF0YxT2L+cFKoaGzQU2EmEKblXTN8w
+ siELJ95+autNLFVVWZqmxtwKbjR3gAfeicc5rMZD+T8rf+n943LqYITx3F8fkPL7PokpVBJ
+ gNN+Eb778djdu9gjn8O3+HfXlCci7WwDjOLksIx9RWNRFEGuOKgj1xySTOHKN6abKDI7Kg7
+ z092K+Mojq21f8CqlxBIN3tCSMnPQGZTsh3gqEbCDXM/XxTBumiYxl0FgQkg==
+From: ACME Lab IT Support <support@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: IT notice: Q4 travel policy
+Date: Tue, 22 Dec 2026 10:33:00 +0000
+Message-ID: <e3-test-0094@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Good morning,
+
+Please review before end of day.
+A Q4 travel policy has been shared with you for the IT team.
+Open it here: http://portal.acme-l4b.test/docs/q4-travel-policy-4115
+
+Best,
+ACME Lab IT Support

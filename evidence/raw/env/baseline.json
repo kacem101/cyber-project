@@ -1,0 +1,72 @@
+{
+  "captured_at_utc": "2026-12-24T00:37:23Z",
+  "host": {
+    "os": "Microsoft Windows 11 Home",
+    "logical_cpus": 22,
+    "free_disk_c_gib": 32.92,
+    "version": "10.0.26300",
+    "total_ram_gib": 15.46
+  },
+  "docker": {
+    "cpus": "22",
+    "os": "Docker Desktop",
+    "server": "28.3.2",
+    "client": "28.3.2",
+    "driver": "overlay2",
+    "mem_total": "8036466688"
+  },
+  "compose": "Docker Compose version v2.38.2-desktop.1",
+  "kubectl": "v1.32.2",
+  "k3d": "k3d version v5.9.0\r\nk3s version v1.35.5-k3s1 (default)",
+  "helm": "v4.3.3+gcd79a89",
+  "python": "Python 3.10.10",
+  "node": "v22.15.0",
+  "browsers": [
+    "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+  ],
+  "k3d_clusters": [
+    {
+      "agentsCount": 0,
+      "name": "eh-range",
+      "serversCount": 1
+    }
+  ],
+  "existing_containers": [
+    "jovial_mendel|hashicorp/terraform-mcp-server|Up 16 minutes",
+    "angry_keldysh|hashicorp/terraform-mcp-server|Up 2 hours",
+    "musing_booth|hashicorp/terraform-mcp-server|Up 4 hours",
+    "opencode-litellm|ghcr.io/berriai/litellm:main-stable|Up 37 hours (healthy)",
+    "upbeat_ganguly|hashicorp/terraform-mcp-server|Up 37 hours",
+    "ctf-northbridge-frontend-1|ctf-northbridge-frontend|Up 2 days",
+    "ctf-northbridge-backend-1|ctf-northbridge-backend|Up 2 days",
+    "ctf-northbridge-jumpbox-1|ctf-northbridge-jumpbox|Up 2 days",
+    "ctf-northbridge-gateway-1|nginx:alpine|Up 2 days",
+    "ctf-northbridge-hr-api-1|ctf-northbridge-hr-api|Up 2 days",
+    "ctf-northbridge-db-1|postgres:15-alpine|Up 2 days",
+    "ctf-northbridge-internal-admin-1|ctf-northbridge-internal-admin|Up 2 days",
+    "nice_albattani|a34a0b187ed1|Up 2 days",
+    "k3d-eh-range-serverlb|ghcr.io/k3d-io/k3d-proxy:5.9.0|Up 2 days",
+    "k3d-eh-range-server-0|rancher/k3s:v1.35.5-k3s1|Up 2 days",
+    "library-web-1|library-web|Up 2 days"
+  ],
+  "k3d_eh_range_image": "docker.io/rancher/k3s:v1.35.5-k3s1",
+  "containers_memory": [
+    "jovial_mendel|6.633MiB / 7.485GiB|0.00%",
+    "angry_keldysh|12.37MiB / 7.485GiB|0.00%",
+    "musing_booth|10.6MiB / 7.485GiB|0.00%",
+    "opencode-litellm|988MiB / 7.485GiB|0.22%",
+    "upbeat_ganguly|13.71MiB / 7.485GiB|0.00%",
+    "ctf-northbridge-frontend-1|17.71MiB / 256MiB|0.00%",
+    "ctf-northbridge-backend-1|95.86MiB / 512MiB|0.15%",
+    "ctf-northbridge-jumpbox-1|5.102MiB / 512MiB|0.00%",
+    "ctf-northbridge-gateway-1|18.78MiB / 7.485GiB|0.00%",
+    "ctf-northbridge-hr-api-1|49.3MiB / 256MiB|0.11%",
+    "ctf-northbridge-db-1|63.95MiB / 512MiB|0.00%",
+    "ctf-northbridge-internal-admin-1|46.23MiB / 256MiB|0.09%",
+    "nice_albattani|3.234MiB / 7.485GiB|0.00%",
+    "k3d-eh-range-serverlb|20.57MiB / 7.485GiB|0.02%",
+    "k3d-eh-range-server-0|990MiB / 7.485GiB|13.13%",
+    "library-web-1|32.86MiB / 7.485GiB|0.00%"
+  ]
+}

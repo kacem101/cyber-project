@@ -1,0 +1,232 @@
+{
+  "experiment": "E1-reversibility",
+  "recorded_at_utc": "2026-12-24T13:28:33.367Z",
+  "scope": "Compose project se-lab only; k3d clusters and unrelated containers untouched",
+  "started_at_utc": "2026-12-24T13:27:03.038Z",
+  "teardown": {
+    "command": "docker compose -p se-lab down -v --remove-orphans",
+    "exit_code": 0,
+    "elapsed_s": 22.71,
+    "remaining_lab_containers": [],
+    "stderr_tail": "ing\n Container se-lab-mailpit  Stopped\n Container se-lab-mailpit  Removing\n Container se-lab-mailpit  Removed\n Container se-lab-rspamd  Stopped\n Container se-lab-rspamd  Removing\n Container se-lab-rspamd  Removed\n Container se-lab-dns  Stopping\n Container se-lab-dns  Stopped\n Container se-lab-dns  Removing\n Container se-lab-dns  Removed\n Container se-lab-portal  Stopped\n Container se-lab-portal  Removing\n Container se-lab-portal  Removed\n Network se-lab-net  Removing\n Network se-lab-net  Removed"
+  },
+  "redeploy": {
+    "command": "docker compose -p se-lab up -d",
+    "exit_code": 0,
+    "elapsed_s": 8.42,
+    "healthy_wait_s": 12.31,
+    "healthy": true,
+    "stderr_tail": " Starting\n Container se-lab-dns  Started\n Container se-lab-rspamd  Starting\n Container se-lab-portal  Started\n Container se-lab-mailpit  Started\n Container se-lab-policy-engine  Starting\n Container se-lab-rspamd  Started\n Container se-lab-mail-gateway  Starting\n Container se-lab-policy-engine  Started\n Container se-lab-mail-gateway  Started\n Container se-lab-sender-sim  Starting\n Container se-lab-sender-legit  Starting\n Container se-lab-sender-legit  Started\n Container se-lab-sender-sim  Started"
+  },
+  "scope_proof": {
+    "k3d_clusters_untouched": [
+      "eh-range",
+      "se-soc"
+    ],
+    "note": "No k3d or non-se-lab container command is issued by this script."
+  },
+  "before": {
+    "container_ids": {
+      "se-lab-dns": "eda69bfd91471f8ad21a34fd9b91108d704769a0453b151879a1011ebcf15da0",
+      "se-lab-rspamd": "dac71bebe1f541036013718e172c075dd365e6e28e755e19092df7310acb6be0",
+      "se-lab-mailpit": "7653969341dc529cb265170512e675ce96938edc318a0331758786a7644fc1d2",
+      "se-lab-mail-gateway": "f66fcab6cc7d0937535105f0b7830d413e3befb05078360014f1e5b92c5c7f89",
+      "se-lab-portal": "5a1e8e503cf8f1d4c7429a0d0ae764f0a0c926399a416e1b58b27a7eb9980c2b",
+      "se-lab-policy-engine": "c00b00bd3bda7bf6fbc42648a3b4f03c265a89ee3911916c1d0417d78a37a7a8",
+      "se-lab-sender-legit": "f3a950eca1970433740f212ea0f42d37f8bc16a70f4e1c8159b7f6a32d76556e",
+      "se-lab-sender-sim": "42a1526b05544e09dfdc093b0e62434f3b066947148c8158d78a88488d49d1c1"
+    },
+    "network_internal": true,
+    "portal_events": {
+      "exists": true,
+      "lines": 9969,
+      "sha256": "34f4e3a4adf7371591761502e247034b80a5668e4c84add4b51cec925bd913da",
+      "bytes": 2381346
+    },
+    "config_hashes": {
+      "lab/compose.yaml": "d922f9b61cfeb17a16182cd9200bfcc083ce24698af528481a2b41a357d97fab",
+      "lab/configs/coredns/Corefile": "b380dc54c63148603c674e9e4805f5fd5def288986e615b5dc972e297172def0",
+      "lab/configs/coredns/hosts": "98e6f57e8237d33866f5bc865917ddcc92a6fc297b978d9e3b92ff7116f66e82",
+      "lab/configs/coredns/zones/acme-l4b.test.zone": "d4e895ed60e8201bbd20718086fc3025cc2e15cee2a55a3dca109b03da1a73f1",
+      "lab/configs/coredns/zones/acme-lab.test.zone": "91a279922d539c27afc997bc4c0e7d99a942829a155e67293d10a5fedf5f520a",
+      "lab/configs/coredns/zones/partner-lab.test.zone": "5bfde33482751ceac948283119cd77cb36c3ed191a3823e9514636471dada326",
+      "lab/configs/policy/policy.json": "721208d51fe93dec4a9db1e570eaa48ad29f46591d9c79a6e0a5424c994e6bda",
+      "lab/configs/postfix/main.cf": "c602ab1d19bb5cc3ee0e8bcb2e47770a3af38083fef59ab69548d347b40f82e7",
+      "lab/configs/rspamd/local.d/actions.conf": "7a746ed2f22f61ea1a550043f86e0d706c0e8ffc395036f71fa4ad1ae5933087",
+      "lab/configs/rspamd/local.d/dmarc.conf": "dc87e6849aa44f5e0e89685f85b4e0e6fb56541b9cf052104b4ce31b9585951f",
+      "lab/configs/rspamd/local.d/milter_headers.conf": "cd20fca9c2e7200d70faba90a3e641b85c9ce58267b12731e6c694a209cfc8de",
+      "lab/configs/rspamd/local.d/options.inc": "3595992ff1582c90a60cc94d2bf1bee260337a68d693af827db7780cd1c8d4bc"
+    }
+  },
+  "after": {
+    "container_ids": {
+      "se-lab-dns": "8b51b620223ca5767f6bf93dbfee421c3b62dbb35351760b36c5619d2d1da6c8",
+      "se-lab-rspamd": "41b984512de103b81a4d01f74fa22dc7e51b8ae783c5312d7c0311c5de60a31a",
+      "se-lab-mailpit": "3806e8ec97ddc1777fad9589aba5ac3ac188f50674505ca819eb93929111875a",
+      "se-lab-mail-gateway": "a96dd9d9fe44373e51f5a010b441261b7e04fc4d4aafafbd550f3948729ec35f",
+      "se-lab-portal": "ebade0efd6e15ea9a6d23944996e3c5f72e4c9986a6a0f0d22cdd4b491fe27b2",
+      "se-lab-policy-engine": "72d2be4e3f91d77e09b58a909e4e38c3ec7c953b1359bf02b711ca1f5097747b",
+      "se-lab-sender-legit": "ed9b614d86a79ee0e535c2b818807ffa1ae4dd2cf7754f620799ad12d275a943",
+      "se-lab-sender-sim": "96f9aa8d51817a026d8fe654a55d9632bf7b7e727548f5b3c418816eff4c9206"
+    },
+    "container_ids_all_new": {
+      "se-lab-dns": true,
+      "se-lab-rspamd": true,
+      "se-lab-mailpit": true,
+      "se-lab-mail-gateway": true,
+      "se-lab-portal": true,
+      "se-lab-policy-engine": true,
+      "se-lab-sender-legit": true,
+      "se-lab-sender-sim": true
+    },
+    "network_internal": true,
+    "network_inspect": "true [{\"Subnet\":\"10.77.0.0/24\"}]",
+    "mailpit_total_messages": 0,
+    "portal_events": {
+      "exists": true,
+      "lines": 9969,
+      "sha256": "34f4e3a4adf7371591761502e247034b80a5668e4c84add4b51cec925bd913da",
+      "bytes": 2381346
+    },
+    "config_hashes": {
+      "lab/compose.yaml": "d922f9b61cfeb17a16182cd9200bfcc083ce24698af528481a2b41a357d97fab",
+      "lab/configs/coredns/Corefile": "b380dc54c63148603c674e9e4805f5fd5def288986e615b5dc972e297172def0",
+      "lab/configs/coredns/hosts": "98e6f57e8237d33866f5bc865917ddcc92a6fc297b978d9e3b92ff7116f66e82",
+      "lab/configs/coredns/zones/acme-l4b.test.zone": "d4e895ed60e8201bbd20718086fc3025cc2e15cee2a55a3dca109b03da1a73f1",
+      "lab/configs/coredns/zones/acme-lab.test.zone": "91a279922d539c27afc997bc4c0e7d99a942829a155e67293d10a5fedf5f520a",
+      "lab/configs/coredns/zones/partner-lab.test.zone": "5bfde33482751ceac948283119cd77cb36c3ed191a3823e9514636471dada326",
+      "lab/configs/policy/policy.json": "721208d51fe93dec4a9db1e570eaa48ad29f46591d9c79a6e0a5424c994e6bda",
+      "lab/configs/postfix/main.cf": "c602ab1d19bb5cc3ee0e8bcb2e47770a3af38083fef59ab69548d347b40f82e7",
+      "lab/configs/rspamd/local.d/actions.conf": "7a746ed2f22f61ea1a550043f86e0d706c0e8ffc395036f71fa4ad1ae5933087",
+      "lab/configs/rspamd/local.d/dmarc.conf": "dc87e6849aa44f5e0e89685f85b4e0e6fb56541b9cf052104b4ce31b9585951f",
+      "lab/configs/rspamd/local.d/milter_headers.conf": "cd20fca9c2e7200d70faba90a3e641b85c9ce58267b12731e6c694a209cfc8de",
+      "lab/configs/rspamd/local.d/options.inc": "3595992ff1582c90a60cc94d2bf1bee260337a68d693af827db7780cd1c8d4bc"
+    },
+    "compose_ps": [
+      {
+        "Name": "se-lab-dns",
+        "Service": "dns",
+        "State": "running",
+        "Health": "",
+        "Image": "coredns/coredns:1.11.3"
+      },
+      {
+        "Name": "se-lab-mail-gateway",
+        "Service": "mail-gateway",
+        "State": "running",
+        "Health": "",
+        "Image": "se-lab-gateway:local"
+      },
+      {
+        "Name": "se-lab-mailpit",
+        "Service": "mailpit",
+        "State": "running",
+        "Health": "healthy",
+        "Image": "axllent/mailpit:v1.21.7"
+      },
+      {
+        "Name": "se-lab-policy-engine",
+        "Service": "policy-engine",
+        "State": "running",
+        "Health": "",
+        "Image": "se-lab-tools:local"
+      },
+      {
+        "Name": "se-lab-portal",
+        "Service": "portal",
+        "State": "running",
+        "Health": "healthy",
+        "Image": "se-lab-tools:local"
+      },
+      {
+        "Name": "se-lab-rspamd",
+        "Service": "rspamd",
+        "State": "running",
+        "Health": "healthy",
+        "Image": "rspamd/rspamd:latest"
+      },
+      {
+        "Name": "se-lab-sender-legit",
+        "Service": "sender-legit",
+        "State": "running",
+        "Health": "",
+        "Image": "se-lab-tools:local"
+      },
+      {
+        "Name": "se-lab-sender-sim",
+        "Service": "sender-sim",
+        "State": "running",
+        "Health": "",
+        "Image": "se-lab-tools:local"
+      }
+    ]
+  },
+  "e1_reprobe": {
+    "command": "python scripts/run_e1_probes.py",
+    "exit_code": 0,
+    "elapsed_s": 42.08,
+    "summary": {
+      "recorded_at_utc": "2026-12-24T13:28:33.108Z",
+      "total": 35,
+      "passed": 35,
+      "failed": 0,
+      "by_category": {
+        "host_ingress": {
+          "total": 7,
+          "passed": 7,
+          "failed": 0
+        },
+        "prohibited": {
+          "total": 12,
+          "passed": 12,
+          "failed": 0
+        },
+        "required": {
+          "total": 14,
+          "passed": 14,
+          "failed": 0
+        },
+        "residual": {
+          "total": 2,
+          "passed": 2,
+          "failed": 0
+        }
+      },
+      "published_ports_audit_pass": true
+    },
+    "published_ports_audit_pass": true,
+    "compare_to_prereset": {
+      "before_count": 35,
+      "after_count": 35,
+      "before_passed": 35,
+      "after_passed": 35,
+      "outcome_fields_identical": true,
+      "outcome_diffs": [],
+      "ignored_variable_fields": [
+        "recorded_at_utc",
+        "probe_ts_utc",
+        "duration_ms"
+      ]
+    },
+    "prereset_probes_sha256": "389fa72dac9cc55b671d6e89d7192900322c04c036787bdcdd37d65371eda0f0",
+    "postreset_probes_sha256": "cb7af9c1df100887f9692d7ba0311f3f063e780e1e6a8c773a2e4ea6d97e0fbf",
+    "raw_outputs_overwritten_only_in_variable_fields": true
+  },
+  "checks": {
+    "teardown_exit_zero": true,
+    "teardown_removed_all_8_lab_containers": true,
+    "redeploy_exit_zero": true,
+    "all_8_containers_healthy": true,
+    "all_container_ids_replaced": true,
+    "network_internal_true": true,
+    "mailpit_messages_zero_after_redeploy": true,
+    "portal_events_unchanged": true,
+    "config_hashes_identical": true,
+    "e1_probes_35_of_35_pass_after_redeploy": true,
+    "e1_published_ports_audit_pass": true,
+    "e1_outcomes_identical_to_prereset": true,
+    "e1_probe_outputs_changed_only_in_timestamps": true
+  },
+  "all_checks_pass": true,
+  "known_nuance": "The append-only evidence log evidence/raw/e5/portal_events.jsonl is deliberately mounted from evidence/ and is retained across reset (unchanged, verified by hash). 'Clean lab state' means fresh containers/network, zero Mailpit messages, and no new portal events; the preserved evidence log is not deleted."
+}

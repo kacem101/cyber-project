@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074911; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=dS7MWzxxEYcr/eU5ZpqNiaj8tzmyntNeYlj1pYDTyRw=;
+ b=iBtZ2qt3rpnSVPo17careud1DASMy3frK508xR7OwlleiCLxrv/6WFecA3TIR4icdY3a9
+ WeHQltk3KcbnCWHogBho4d/FE+nwZSugHFC2snkHXCX4jh/1RHI5ZiwSrcRg06Sjn1eszdH
+ PCe4k+Xf8JmBdiHQuz3apIx0+tTbkTvDJ7qycoW0T8MLBBgYAcPdhkpXKG4k5ZBOS/MLrQE
+ YhEidSOI1riqOFDgxl3l5hexrn9bAx5BHNHTDR7zqd4+GdIBz1pgcpoj4SswAq6nTNgKc3F
+ dnw1NJpP4NuTBl6HAC3rotwcjIeiFJ27ILZN93eUwe4pjxexa4jmjasqou+w==
+From: ACME Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Action requested: Q4 travel policy
+Date: Tue, 22 Dec 2026 16:14:00 +0000
+Message-ID: <e3-test-0435@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Good morning,
+
+For your attention this week.
+Please review the Q4 travel policy from the ACME Lab Billing team.
+Open the notice here: http://portal.acme-l4b.test/review/q4-travel-policy-5328
+
+Thank you,
+ACME Lab Billing

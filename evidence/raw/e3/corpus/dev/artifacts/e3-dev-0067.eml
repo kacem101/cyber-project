@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074898; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=C4iBOiCUASkdm7ylBAMu5ZRYKIo1TvOxCcoMja0lFoc=;
+ b=XiVEZPnUSsdKf703rTnRXEfjTLpqm0RTo+6jMgjBn5yFRoUe1nefcgjlG/UCF7qIwnteL
+ bXnVwJCLVq9uwXIZU8oF26JkBZYPXuFmSbGsMOgqlDefyK6EgfjADf0w4Dc9aZYr+kI411v
+ 6heqR0bcU6IdGbCCMX+T85UV/udkBfaPHD6Bpn2ppjuPcn1FKdQHdJZY7iqTG5DHoASgsYJ
+ NNlF0cVi4sa8cEhg3+OOhzjJcU8cRIgr0zjVu67sCYUJrcWvCu82O9ZkxVk+XpmMAutP4wz
+ Atjar3Aq+sQDsCcA0ne1hkZYjmfdeFBF+GRDfGF+5WKhrn+xM8X5TMVbED/Q==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Billing update PL-146901 - Travel
+Date: Sun, 20 Dec 2026 10:06:00 +0000
+Message-ID: <e3-dev-0067@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+No immediate action is required.
+Here is the summary for invoice PL-146901 covering the Travel account and the=
+ expense guidelines.
+Online copy: http://billing.partner-lab.test/invoices/PL-146901
+
+Regards,
+Partner Lab Billing

@@ -1,0 +1,16 @@
+$ORIGIN acme-l4b.test.
+$TTL 60
+@ IN SOA ns1.acme-l4b.test. hostmaster.acme-l4b.test. ( 2026122401 3600 600 86400 60 )
+@ IN NS ns1.acme-l4b.test.
+ns1 IN A 10.77.0.53
+@ IN MX 10 mail.acme-l4b.test.
+mail IN A 10.77.0.25
+portal IN A 10.77.0.80
+news IN A 10.77.0.80
+billing IN A 10.77.0.80
+@ IN TXT "v=spf1 ip4:10.77.0.99 -all"
+s1._domainkey IN TXT ( "v=DKIM1; k=rsa; p="
+    "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAr4G1Q6uYqCRBXuVblHD0giV+kyg4W4VJMDZKB5ynRmuqiP26z5aC+Por1SRHooL86Lo7Fh3UxnnTS6/3zqp2pUtkYYqR3Y6HF10OBo0JzJlPJvti1mrBO9PgrR9OVu9zmDVtIhkf"
+    "s+gdLYGoxLiIyGA3IH0sVfhCRg9NtYBO2y1sArh1KiJCtjNdE8c0PI2GQYAkRajSsUZbTf6MQiwHK/ZPQ5r2a91/nHeAU8qeKSDPosyUf8+DaqzCnA0xod/s+6wLdV0XSH2HJbALb2qzOnRI0I22ycjqEZKq2+wYx3Q5SZiZCEH0Csp59Sie"
+    "5iHSzqS1ba+hXOrqOIqCYALnRwIDAQAB" )
+_dmarc IN TXT "v=DMARC1; p=quarantine; rua=mailto:dmarc-reports@acme-l4b.test; adkim=s; aspf=s; pct=100"

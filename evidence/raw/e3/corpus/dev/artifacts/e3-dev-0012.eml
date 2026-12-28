@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074897; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=g7AigmsIh79pFsLJ2xv6OPd40QM1L4voW3I/u7R1AJY=;
+ b=oN2Xdj1hehh5t9Yjoay6LyShQoYVDC71ITWSWIK56vS/ijGKngnGMO6beTXUzfFhgsRMo
+ xore5Jl71KPNtMbghgCgIPpw8iGBXoRklG0AC0Br4lxvdaTvQp4A3qjYhxr+TcIuE3iiReU
+ OW+6ZQB/EtayIpybgbHcTIfc5V+OmobTvThj5qBmwMq04WhIswui4+BkVnmk9cRqrjJRSVB
+ I01+tf0A4BHQHwTS/JAYCEpQvMh8RH201SaOaqq+BXmbfvTAiCMXvtrsTKqSrAgf1ZqLzF4
+ Y+TdNbqF6ZNLrue/sXa26vpd13JUFv9V+Ef36tN1JBUKr0D35ICHzxDjTAnw==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Calendar note: Finance review
+Date: Sun, 20 Dec 2026 09:11:00 +0000
+Message-ID: <e3-dev-0012@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Dear staff,
+
+You are invited to the Finance planning session. For your attention this week.
+Agenda: Q4 travel policy.
+Joining notes: http://portal.acme-lab.test/calendar/q4-travel-policy-7472
+
+Thanks,
+ACME Lab Scheduling

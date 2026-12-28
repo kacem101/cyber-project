@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798076705; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=w1LP18z54Tp6Z3jFgRYAZsOEojlWZ0OTSkInY6KdKlg=;
+ b=llbmag+Ri4VBAfYDz3F9cBlhEIUijY2wkubUGOPweUEBMalOPmppmNeBBz3waG3z0TKzv
+ mA/pj3uvMcrZNi2wl7r1vcP+O18k5pg6VgJWNx39vWKqR5UVrJysny3MMOR+e6g+33TmCX5
+ 9RlmN7Ljz69e9wJgQ3aWq/TSHOQoCF73F2oGfDQST97oftO/B2dxs496zcAPNS1kz3Vs6lF
+ UHf7+ImEmASSqRSvyTqlVqtNVXztOsNn+EhWrt9s1DkDfLuTi5EFLQe+N4T85Uoul5vbdpg
+ bQ4JqihMQJZ960UqaemG6POpolcZ5S8DHSxKnTs2NCBCGeXu++s+Ygpi4yLQ==
+From: ACME Lab People Team <people-team@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Procurement update: benefits summary
+Date: Thu, 24 Dec 2026 01:45:11 +0000
+Message-ID: <e6-live-06@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+Action requested by Friday.
+The Procurement team has published an updated benefits summary.
+Please review it here: http://portal.acme-lab.test/notices/benefits-summary-8=
+490
+
+Thank you,
+ACME Lab People Team

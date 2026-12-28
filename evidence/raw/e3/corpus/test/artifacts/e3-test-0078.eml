@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074905; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=i+yZAgPZ5XOyA9bikQM1cYK35pHJsv0ra8OelBFjr5o=;
+ b=jSjKTd9sBD9G6DnKeEc3xFPFfRWdq1j9zxDTI+vBq7J4JU9jCss1L2mPmT1UY1wcfReoW
+ k1LuKmHr2LfO3009YTvxtk9TvVvlPclMtWjipREFtRLJPRkK3TycsJ2IJ/nOuCxPuaHtNNK
+ hHq4g5UpsrkH9iKpfhV82d7rYRpSRyZEPM2EcHevdTZlwM2+klxkrZDbj4mhjF7hWChCAUq
+ itd31His4U2a+5c6L2HrauU/gOoLhuiHBqbXAT12xwb1lma4Ro9KFaDCH++4SOJQHVD1YkP
+ tphsiAJ3mln3vubJsL1GjRU9H0dtaqUKYoyh+EGpCuHwbXC/wuyuRq9U2fxA==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-957319
+Date: Tue, 22 Dec 2026 10:17:00 +0000
+Message-ID: <e3-test-0078@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+Please review before Friday.
+Here is the summary for invoice PL-957319 covering the Research account and t=
+he workshop schedule.
+Online copy: http://billing.partner-lab.test/invoices/PL-957319
+
+Regards,
+Partner Lab Billing

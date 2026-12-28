@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074896; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=CL57t6/uJ4+u6GyTqeUcTZtUQ8GHOYvUPTDla8ej6Aw=;
+ b=bmJPW6eh/8DoRQj+QVXB2FklvoS26Qr4O7MAyrSDISkZl2EmnBNPtGS8GT1iQSuqNszVG
+ NhuGpMcsX/xfbjAeQi5cmXFrqThalzFKvCGLZSBWnkMkXOcW0TJ6jslFt9PQmSXfRXgNT55
+ opIN89QiY8QCfKNntgkqw8T/jJ40z9omagiYGnc3z5f+27kelJIh0GUdX2UBjpOEPNyAPtH
+ rdhcv8YvAoMTfJVOxCxkvXE1ueqVCB3ESKM9IVY6gHAFGE7WeTjhIDUGW6y+rR24mBa54h8
+ ZbgGo2NaY9O7XLSwQ8QcDIrmdb7LIV/2Yy/e5HiabsISdkfuz/jtxg0T/k6A==
+From: ACME Lab Payroll <payroll@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Action requested: workshop schedule
+Date: Sun, 20 Dec 2026 09:02:00 +0000
+Message-ID: <e3-dev-0003@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+Time-sensitive: please check today.
+Please review the workshop schedule from the ACME Lab Payroll team.
+Open the notice here: http://portal.acme-l4b.test/review/workshop-schedule-16=
+07
+
+Best,
+ACME Lab Payroll

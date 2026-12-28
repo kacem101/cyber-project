@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074898; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=Gk91Re0ZcvMU6diV2G5pKLkK4vVbkwcUMU7N0nP9kes=;
+ b=T+9KxGwuPUA3fLX7R575mOLRjp1uxKxiLrmR/nOZV4iMjhdhQuLi6t3kYiJUvhn8NHdau
+ zUPCswk4fqwP98WjuZyE1GufKSwtdNXN74G6GiOjibgnEYBXA02ygdCtuGHeQiVmaI9feqx
+ YdDz/+JVYy2R7gnWzJsJQs27ycQYj48jln/MYBv5WdlU1zzH+8mRhTSomE6yVK6SWRRRVRE
+ EtXsexnY4AI3PMjsZOKuL7IPkFeFm4HH/Xlb+T2PeyxbrgogpzbxE/RVxK0Xs7CdXttNgQi
+ k8u6Ly6B/WwAQTv/Paa1EWJAlmJCYzMhWndNr3Mgx9enb7koiNEg8NJ7xemw==
+From: ACME Lab Payroll <payroll@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Payroll update: expense guidelines
+Date: Sun, 20 Dec 2026 10:39:00 +0000
+Message-ID: <e3-dev-0100@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+For your attention this week.
+Please review the expense guidelines from the ACME Lab Payroll team.
+Open the notice here: http://portal.acme-l4b.test/review/expense-guidelines-2=
+268
+
+Regards,
+ACME Lab Payroll

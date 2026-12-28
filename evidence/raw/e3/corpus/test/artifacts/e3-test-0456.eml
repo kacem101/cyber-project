@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074911; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=spHHmQCoFYoweQevwxDChpd5ZTO3SWbLKA1pfSpUBC0=;
+ b=edgN6qQ3JmbWrK8n8Stx+/EGrv028BJD0EUjBprOwWpoh2j/8SafWnklup9INzRcj33zZ
+ zHJZUSS3UQrXoLh5XDeM0UvoXKHuy+kEhtKJHCbj08rLu93sFJrsu3yd29jI+1Vea0CzNvJ
+ fEtu0DNKMJIv/EKTjlx8z+B2s2cY/2YUc7rm2IN1l17A3RPwZJpKTkHRMKpLXc81GvQ0qoI
+ R0osEvut5GFKElCAV2YCLGUFk5sljPAHj5EhYTZ2ryIyet74bs6i8G59Itd5dg7GGf/ESpt
+ n85rP8IjGhS5/lnnEDOzrqT3yR6XATPeVwTa+m8GdoFcCiaZG4I2z+5Vec2w==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab briefing: research workshop
+Date: Tue, 22 Dec 2026 16:35:00 +0000
+Message-ID: <e3-test-0456@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+Limited seats are still available.
+This month's Partner Lab briefing covers the research workshop and the Q4 tra=
+vel policy.
+Read the full briefing: http://partner-lab.test/updates/q4-travel-policy-7335
+
+Thanks,
+Partner Lab News

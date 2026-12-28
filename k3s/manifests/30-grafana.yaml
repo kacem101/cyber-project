@@ -1,0 +1,218 @@
+# Grafana with provisioned Loki datasource and the E6 overview dashboard.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: grafana-datasources
+  namespace: soc
+data:
+  datasources.yaml: |
+    apiVersion: 1
+    datasources:
+      - name: Loki
+        uid: loki-se-soc
+        type: loki
+        access: proxy
+        url: http://loki.soc.svc.cluster.local:3100
+        isDefault: true
+        editable: false
+        jsonData:
+          maxLines: 1000
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: grafana-dashboard-provider
+  namespace: soc
+data:
+  provider.yaml: |
+    apiVersion: 1
+    providers:
+      - name: se-soc
+        orgId: 1
+        folder: se-soc
+        type: file
+        disableDeletion: true
+        editable: false
+        options:
+          path: /var/lib/grafana/dashboards
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: grafana-dashboard
+  namespace: soc
+data:
+  se-soc-overview.json: |
+    {
+      "uid": "se-soc-overview",
+      "title": "se-soc — E6 Live Detection to Response",
+      "description": "Provisioned dashboard for the E6 k3s SOC loop. All panels query Loki via the provisioned datasource; no mock data.",
+      "tags": ["se-soc", "e6", "loki"],
+      "timezone": "utc",
+      "schemaVersion": 39,
+      "version": 1,
+      "refresh": "",
+      "time": {"from": "now-3h", "to": "now"},
+      "annotations": {"list": []},
+      "panels": [
+        {
+          "id": 1,
+          "type": "stat",
+          "title": "Events ingested (all phases, 3h)",
+          "gridPos": {"x": 0, "y": 0, "w": 6, "h": 5},
+          "datasource": {"type": "loki", "uid": "loki-se-soc"},
+          "targets": [
+            {"refId": "A", "queryType": "range", "expr": "sum(count_over_time({job=\"se-lab\", event_type=\"email_event\"}[3h]))"}
+          ],
+          "fieldConfig": {"defaults": {"unit": "none", "color": {"mode": "thresholds"}, "thresholds": {"mode": "absolute", "steps": [{"color": "blue", "value": null}]}}, "overrides": []},
+          "options": {"reduceOptions": {"calcs": ["lastNotNull"], "fields": "", "values": false}, "colorMode": "value", "graphMode": "none", "textMode": "auto"}
+        },
+        {
+          "id": 2,
+          "type": "stat",
+          "title": "Live DMARC non-pass events (15m)",
+          "gridPos": {"x": 6, "y": 0, "w": 6, "h": 5},
+          "datasource": {"type": "loki", "uid": "loki-se-soc"},
+          "targets": [
+            {"refId": "A", "queryType": "range", "expr": "sum(count_over_time({job=\"se-lab\", event_type=\"email_event\", phase=\"live\"} | json | dmarc != \"pass\" [15m]))"}
+          ],
+          "fieldConfig": {"defaults": {"unit": "none", "color": {"mode": "thresholds"}, "thresholds": {"mode": "absolute", "steps": [{"color": "green", "value": null}, {"color": "red", "value": 1}]}}, "overrides": []},
+          "options": {"reduceOptions": {"calcs": ["lastNotNull"], "fields": "", "values": false}, "colorMode": "value", "graphMode": "none", "textMode": "auto"}
+        },
+        {
+          "id": 3,
+          "type": "stat",
+          "title": "Live look-alike domain events (15m)",
+          "gridPos": {"x": 12, "y": 0, "w": 6, "h": 5},
+          "datasource": {"type": "loki", "uid": "loki-se-soc"},
+          "targets": [
+            {"refId": "A", "queryType": "range", "expr": "sum(count_over_time({job=\"se-lab\", event_type=\"email_event\", phase=\"live\"} | json | lookalike_from_domain = 1 [15m]))"}
+          ],
+          "fieldConfig": {"defaults": {"unit": "none", "color": {"mode": "thresholds"}, "thresholds": {"mode": "absolute", "steps": [{"color": "green", "value": null}, {"color": "red", "value": 1}]}}, "overrides": []},
+          "options": {"reduceOptions": {"calcs": ["lastNotNull"], "fields": "", "values": false}, "colorMode": "value", "graphMode": "none", "textMode": "auto"}
+        },
+        {
+          "id": 4,
+          "type": "stat",
+          "title": "Live phase events (15m)",
+          "gridPos": {"x": 18, "y": 0, "w": 6, "h": 5},
+          "datasource": {"type": "loki", "uid": "loki-se-soc"},
+          "targets": [
+            {"refId": "A", "queryType": "range", "expr": "sum(count_over_time({job=\"se-lab\", event_type=\"email_event\", phase=\"live\"}[15m]))"}
+          ],
+          "fieldConfig": {"defaults": {"unit": "none", "color": {"mode": "thresholds"}, "thresholds": {"mode": "absolute", "steps": [{"color": "blue", "value": null}]}}, "overrides": []},
+          "options": {"reduceOptions": {"calcs": ["lastNotNull"], "fields": "", "values": false}, "colorMode": "value", "graphMode": "none", "textMode": "auto"}
+        },
+        {
+          "id": 5,
+          "type": "timeseries",
+          "title": "Email events by phase (1m buckets)",
+          "gridPos": {"x": 0, "y": 5, "w": 24, "h": 8},
+          "datasource": {"type": "loki", "uid": "loki-se-soc"},
+          "targets": [
+            {"refId": "A", "queryType": "range", "expr": "sum by (phase) (count_over_time({job=\"se-lab\", event_type=\"email_event\"}[1m]))"}
+          ],
+          "fieldConfig": {"defaults": {"unit": "none", "custom": {"drawStyle": "bars", "fillOpacity": 60, "lineWidth": 1}}, "overrides": []},
+          "options": {"legend": {"displayMode": "list", "placement": "bottom", "showLegend": true}, "tooltip": {"mode": "multi", "sort": "none"}}
+        },
+        {
+          "id": 6,
+          "type": "logs",
+          "title": "Live phase email events (Loki log stream)",
+          "gridPos": {"x": 0, "y": 13, "w": 24, "h": 11},
+          "datasource": {"type": "loki", "uid": "loki-se-soc"},
+          "targets": [
+            {"refId": "A", "queryType": "range", "expr": "{job=\"se-lab\", event_type=\"email_event\", phase=\"live\"}"}
+          ],
+          "options": {"showTime": true, "showLabels": true, "showCommonLabels": false, "wrapLogMessage": true, "sortOrder": "Descending", "enableLogDetails": true, "dedupStrategy": "none"}
+        }
+      ]
+    }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: grafana
+  namespace: soc
+  labels:
+    app: grafana
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: grafana
+  template:
+    metadata:
+      labels:
+        app: grafana
+    spec:
+      containers:
+        - name: grafana
+          image: grafana/grafana:11.4.0
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: GF_AUTH_ANONYMOUS_ENABLED
+              value: "true"
+            - name: GF_AUTH_ANONYMOUS_ORG_ROLE
+              value: Viewer
+            - name: GF_AUTH_DISABLE_LOGIN_FORM
+              value: "true"
+            - name: GF_USERS_ALLOW_SIGN_UP
+              value: "false"
+            - name: GF_ANALYTICS_REPORTING_ENABLED
+              value: "false"
+            - name: GF_ANALYTICS_CHECK_FOR_UPDATES
+              value: "false"
+            - name: GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES
+              value: "false"
+            - name: GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH
+              value: /var/lib/grafana/dashboards/se-soc-overview.json
+          ports:
+            - name: http
+              containerPort: 3000
+          volumeMounts:
+            - name: datasources
+              mountPath: /etc/grafana/provisioning/datasources
+              readOnly: true
+            - name: dashboard-provider
+              mountPath: /etc/grafana/provisioning/dashboards
+              readOnly: true
+            - name: dashboards
+              mountPath: /var/lib/grafana/dashboards
+              readOnly: true
+            - name: data
+              mountPath: /var/lib/grafana
+          resources:
+            requests:
+              cpu: 50m
+              memory: 128Mi
+            limits:
+              cpu: 300m
+              memory: 320Mi
+      volumes:
+        - name: datasources
+          configMap:
+            name: grafana-datasources
+        - name: dashboard-provider
+          configMap:
+            name: grafana-dashboard-provider
+        - name: dashboards
+          configMap:
+            name: grafana-dashboard
+        - name: data
+          emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: grafana
+  namespace: soc
+  labels:
+    app: grafana
+spec:
+  selector:
+    app: grafana
+  ports:
+    - name: http
+      port: 3000
+      targetPort: 3000

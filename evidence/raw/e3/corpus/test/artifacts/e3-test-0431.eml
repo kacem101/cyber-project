@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074911; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=0RnQU8Q1lbBU4VrWFrwACwDA8zwv0v2iR2UjSLZ71X0=;
+ b=OaRb3LFAHskco8xVcA17+Dfr17E/bklYhz5lq3IqTu8yhJe1aZ0H3u/M2dZcGPeZFuvNg
+ UB3qnW78O5pdugXB+THEgG4oboxvvn5lO3O06Ly1s+iXFNb2tc0g4gmyEOnG2w8gafBwI5F
+ m/TQdg+pVRTIALuedSK/tbAFXZxnZJg3P4yk+JKTUNdOSw064+tNglx1KGpecPrlZRVz9Bv
+ ZikJ47PPvqTpf57Q8Oz9KvVthDlV41wlE2Aa7yTveSD1QdI79WMD2eGOR5xpzWFgvKdpXAg
+ h+TaOzFl70hPpfxXcbFf7cyWIRCwiMdCsahMzpjSwMEBNSI+G1mtkpjZHySg==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Procurement planning session
+Date: Tue, 22 Dec 2026 16:10:00 +0000
+Message-ID: <e3-test-0431@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+You are invited to the Procurement planning session. Please take a moment to =
+review this update.
+Agenda: benefits summary.
+Joining notes: http://portal.acme-lab.test/calendar/benefits-summary-7691
+
+Best,
+ACME Lab Scheduling

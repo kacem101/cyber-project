@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074907; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=PgVLHmcuDoloKxVCxRj38Im9NH1GnWzUBYz6fMIVYPs=;
+ b=BjDQc6yKwDbWDc6OZWi+EF0G5I6gN3zebnprkaB2sN8WkJOFjjxGBXvzxSpaw5Liu/07c
+ OF5RKO7Yyi9q7ErA97Dj51xvNoFzFT9uOQH2kX/25xkt6+ZB9lwEruqdtxyt4eRFDZ/Tlo3
+ 5PZJ+5BX5yuKQrJ0QvyEBe+GzhviniYPKelnGG+Ktcrde6EWDTWK8VpJOabXpj5bvkAE7Wh
+ 2wZIHvT4/9gCWJI+jns64UkiPArHknXOoRDRQbkZGHk4SUJzQ0Mz5GKr1UgjyCa82SJxDmE
+ UEJfzHwKq1iFqIpa3CuXTTFsdQ55g+EWBe5nGnSIuW21QJRQ5A8OuyMIsLdQ==
+From: ACME Lab People Team <people@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Policy reminder: annual security awareness module
+Date: Tue, 22 Dec 2026 12:41:00 +0000
+Message-ID: <e3-test-0222@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+Please review before end of day.
+The People Team has posted the latest annual security awareness module for Pr=
+ocurement.
+Review the details here: http://portal.acme-lab.test/policies/annual-security=
+-awareness-module-5633
+
+Thank you,
+ACME Lab People Team

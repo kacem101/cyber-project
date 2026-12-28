@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074906; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=VWvTjDxs+uWEJNjxvuy8ufc3qr7f8prRB+qYDH2IPBc=;
+ b=MBV0imWZTO2TiqyPPfCjkfyYcW5LsOMzmlOYlk5CVJsp5v/fmLklf9H+v9TKwkrP9x8I/
+ yvy5GBrry1jC/jN+mtKKWIocsTy4OuOWk0yn9koWgw6nhv/Wzxs6azxWtOdhJ7q6dAbg0Vn
+ i1LlutCINr+xSen/42MCUHI0rRvItPYaZKTCYAaOLDp9dCOs0df+a8ABjJREP9akhefPvNn
+ vhYEWYo1oMoVFZ3W5fpYjNV7hm4XYYBCf2H4gZJFJFN6g9NlBEHAQzjgRZ6iWF30nKNCzJ9
+ Q4p7UInJvfUuS5+nTf9ykcNDNvF2lzwqjUCpM8Gkl4KzC9Ssou4cUcb7ALwQ==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Billing update PL-906427 - Facilities
+Date: Tue, 22 Dec 2026 11:22:00 +0000
+Message-ID: <e3-test-0143@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+Please check at your convenience.
+Here is the summary for invoice PL-906427 covering the Facilities account and=
+ the annual security awareness module.
+A printed copy will follow.
+
+Thank you,
+Partner Lab Billing

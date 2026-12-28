@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=g2Qn4t/XEknV/PnzZC+Bge6ruEEZKoAexsXx+vP7Dnw=;
+ b=INMXMr/XPOqggzYL3hZ9XID7Nnn1sDJ0JIHLbRqBdKtUOuCM58gS5iMKF1AjKs9oNNtZq
+ DOAYtFaSugdSSISvkYTbXWVsMRoJFdzQOKewnhKEaQiSYtCzYDymQAVxoWdfWd32fsOFBvv
+ MXbpDRbQFZIZIBW49LdFMWRUGB8s2s0zRO8J7FMRDlsb6FgtzFuzFEz8Hg0/ErvmVHf2I2b
+ eBIQfDwey4idAS3FyrK7E4D5FGoyER6zvFfy087dhuFW6NuWapUz3/8bUgrc5RjOiphIF/0
+ TafeNxa4ctw6ZIlUyOm8H3bDcETJigEGfiOBO9qO2eshMfvrJCqo3kPDI8+w==
+From: ACME Lab Payroll <payroll@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Payroll update: records retention notice
+Date: Tue, 22 Dec 2026 14:09:00 +0000
+Message-ID: <e3-test-0310@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+Time-sensitive: please check today.
+Please review the records retention notice from the ACME Lab Payroll team.
+Open the notice here: http://portal.acme-l4b.test/review/records-retention-no=
+tice-7624
+
+Best,
+ACME Lab Payroll

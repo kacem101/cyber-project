@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074908; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=L88ZNqDf1SY6fWgGEsR26+6eQzy06a2SYCjZl0oMiM8=;
+ b=PYBBNmnKP+fH0DrRLH/IBOest5EYZVtxWJxzklm/dnWmhaqXBeTxBcal2mguEtv9/jdcv
+ Zu191rPNcXZH6hQHYsbWyJGnPD0hKuAypPosoUAsiqB/q8DhYMpTW+4mfFdWn2D7a5/JE+O
+ 0qV4zb02nHFJvPmkuxesnQF1I75him3WP3XvC2yDN0SODjwW1HeVqtIPM/6KPxi+yOkGpTF
+ V35FfMVi73dhAM+2PV4CLr7isHdbARXxQCynwd7E/rGsvwcFqZqhSzhm20XKFTu+2ciWcrw
+ 6VASkTLo7R4uk4Pso4OExToOq6zk5cWrt+rlJCpkd3wyM08TdvgfQxMLyk1Q==
+From: ACME Lab IT Support <support@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: Research notice: benefits summary
+Date: Tue, 22 Dec 2026 12:56:00 +0000
+Message-ID: <e3-test-0237@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello team,
+
+Please review before end of day.
+A benefits summary has been shared with you for the Research team.
+Open it here: http://portal.acme-l4b.test/docs/benefits-summary-2904
+
+Thanks,
+ACME Lab IT Support

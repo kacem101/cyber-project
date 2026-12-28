@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074904; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=LYyHVjAmAq6U9A3/T5xMQPQMbJ/p8gGaLQcaUeIpgzA=;
+ b=O8WnsHLD60HXolCehMrM4GKBcLrcR/0Ekkd9ethz2Lc5edxuoLeHFFL6e2VWfWifi1Okk
+ 1nRcstHk/1Qq2R9uCh8xAls583Qp9N1bE4MB3KqVjAd7X49TW+oPcfMS4sg/KI2unqZ0h/g
+ c9EuZxgtA5U3E3iPQ+icdZfvLlL7qZulN+1WexNgHZeNctuBM3piuTcW6uCK1Hx3B2/p1LG
+ hJduJkIQNgIM6MmQfJX8zCpqcBusn/XqZ+GO4Tc0vf8+Nx22Kh2nFvJcqX89G5wzv4l3AJa
+ RRiDe/61B3W3rIcu0U73nDV1Hd1Zx2a5kdKeiWVp0kP8j3OyVUeXZ1aAQYkQ==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-694183
+Date: Sun, 20 Dec 2026 13:56:00 +0000
+Message-ID: <e3-dev-0297@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+No immediate action is required.
+Here is the summary for invoice PL-694183 covering the Research account and t=
+he records retention notice.
+Online copy: http://billing.partner-lab.test/invoices/PL-694183
+
+Thank you,
+Partner Lab Billing

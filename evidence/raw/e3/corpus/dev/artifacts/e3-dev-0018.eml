@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074897; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=/WMo6Eytf1IxkKT5FjMyvF7UQSgUPuC4rW9LyDgSKX8=;
+ b=H+3bjZuIoIM5Zu/BFiNSBaBX30xpap68WCLfyNYfEfRs80hxSBVq0z2HkMxnVyr2ZGyU3
+ CBm5V0x7RMjwZselI1q/8biPjMKs5vM0d9mZxHshGbF9iMwNrHXspD9lcZtXpZvxGJ23EIs
+ EhBH14JL19zdJ5sTOxItuXfsODnnEIwDQzl65uP+zhTgBaA1fnS4n82fHpCpAMPjB5e+8Bf
+ 3qzEKgUtjOzHROGktRScHi0xO2IyKjW6K8zz/BwcmKriOwZHmiCCT3IdlSq7l50TcG6HcCN
+ mpkcw/rqyNgQMugJX+SaPgWNJS3u2yC3VsmSBQSuVyrpwRUduCeM+ms0J2bQ==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab briefing: research workshop
+Date: Sun, 20 Dec 2026 09:17:00 +0000
+Message-ID: <e3-dev-0018@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Registration closes Friday.
+This month's Partner Lab briefing covers the research workshop and the vendor=
+ onboarding checklist.
+Read the full briefing: http://partner-lab.test/updates/vendor-onboarding-che=
+cklist-8384
+
+Thank you,
+Partner Lab News

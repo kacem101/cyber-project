@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074897; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=E2EfX3B5wwhVKPVzB2slkY4t61v4bb4WhwiUbG3s7zM=;
+ b=jDkOowCrTGxoeRh4mzarszO+PXjEXgySsBLBEXGl3ZikkZk/soq0PCLjSArrQywiqUSYb
+ iEZGxnupcECpkbzqnv3VXbhIRlY41eNggXgmaaiCtOuO97Yb/JVdBQS/HDEkJg5VfUSyuQ4
+ hV+cDYChzFAck9LMFYvBuyKbQakNRLOTFd73XuSGOPgJR7k1uYGM0GqWcbtrtbPmYdfHIka
+ phuJLqEqMZO3WueADwV+WgM+zEsvO4kAkEvjWsXJREYJzYoP8nWq9ADDIgQcfpIoMdshzvO
+ VBWQSkUM4g4+BiRAmwItLAFnylYpVSQgHXfeegMYmthHFqdTP5DZ8Edofqkw==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-686604
+Date: Sun, 20 Dec 2026 09:49:00 +0000
+Message-ID: <e3-dev-0050@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+Please review before Friday.
+Here is the summary for invoice PL-686604 covering the HR account and the Q4 =
+travel policy.
+Online copy: http://billing.partner-lab.test/invoices/PL-686604
+
+Thanks,
+Partner Lab Billing

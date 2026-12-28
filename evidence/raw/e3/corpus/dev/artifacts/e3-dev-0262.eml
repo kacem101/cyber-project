@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074901; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=u0whp71I91cHNU5QTz06k4KNtdgXoEGX5igz8ULRBO4=;
+ b=KoCTaM1/+OAelMCpo8SdJ8LfzM4iA0jUa/so9qHzEQaXIXpnbCoeS074LjGx/OWO6kxie
+ zFZZX8Tqlr1Ku7cpEHqRE0OzbiD0qbT6ADS/8SkxnAmgHEgei6kZkd/1d4bNu4xaAy4n31Y
+ wenmc5tQm96VK3RoMMVHu2QkmI/B6dxsQBE494m+gs42nOK8OZfmSObQoE65ORkW9zRPfVh
+ 1J3pfX0hgNNZDQYkdR7PAIlEHnZK7RYNtajTEHrKB1LB1exZPPbof8ns+rp1NhSYLRzster
+ +m7g8R656d/WAIxPhcbT8KHu88UMIlSSYaFXSeiRg8PhX9LtzFsGEmm3Fcbw==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-248859
+Date: Sun, 20 Dec 2026 13:21:00 +0000
+Message-ID: <e3-dev-0262@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+For your records this week.
+Here is the summary for invoice PL-248859 covering the Research account and t=
+he winter closure plan.
+A printed copy will follow.
+
+Thanks,
+Partner Lab Billing

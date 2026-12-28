@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074897; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=d+N4EIlxwBztWO2eYTcmqzZJsz+d/f0rZwOnfo1B+FQ=;
+ b=A8EJDmsteGEsjfMMGn2McMIF3vN8l8RI9surqIcgN1G9VCjORG015JjEm6b6MU82Poqig
+ z9rFpHMwCNI/VHmXiPm+ihGdc7iL+F9Ed28c9zALWzIgiFuhdb1WZmBdIiwsBjT5Xu+epmF
+ 2IKQm5RL3Yr6onCIER9NEVEkKnqG9KZVvvTNu8m6JaiRjpZWhyG/WRjpFphlg2waBFXBVvD
+ 5AJSVlJPLBRCa0I1mPy/ttWM16kfiW8pyYYNE5KlDgiACK5iMxihpYLdtBv2ULSQ4/dV4TG
+ RNSZmKUGg3F893eYz6g3Oc3r27PbeGzpgKoUr3Z5w3VfyUqlT8LiiDxeavWQ==
+From: ACME Lab People Ops <people-ops@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Please review: benefits summary
+Date: Sun, 20 Dec 2026 09:47:00 +0000
+Message-ID: <e3-dev-0048@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Good morning,
+
+Please take a moment to review this update.
+A benefits summary has been posted for the Finance team.
+Review it here: http://portal.acme-lab.test/policies/benefits-summary-5393
+
+Thanks,
+ACME Lab People Ops

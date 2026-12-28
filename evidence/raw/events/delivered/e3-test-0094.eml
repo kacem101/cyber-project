@@ -1,0 +1,62 @@
+Return-Path: <support@acme-l4b.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:46 +0000 (UTC)
+Received: from sim.se-lab.test (unknown [10.77.0.99])
+	by mail.acme-lab.test (Postfix) with ESMTP id AA2061DFCF1
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:46 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=acme-l4b.test header.s=s1 header.b=GCqZM2jI;
+	spf=pass (mail.acme-lab.test: domain of support@acme-l4b.test designates 10.77.0.99 as permitted sender) smtp.mailfrom=support@acme-l4b.test;
+	dmarc=pass (policy=quarantine) header.from=acme-l4b.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074905; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=5VjSwUgz08aIhLxwp4c0j8W9WB0AmoT7PGx7+UWd7+Y=;
+ b=GCqZM2jIaMKVt0cNjbR3zMruHcbonPj9uT1H4x7SsepM3DSWyTUBc0QjTF5gUImrpUJkY
+ KEffE3fWiYa9onMXcyy8StneCUxqeS+mDM3SmZpoWdF0YxT2L+cFKoaGzQU2EmEKblXTN8w
+ siELJ95+autNLFVVWZqmxtwKbjR3gAfeicc5rMZD+T8rf+n943LqYITx3F8fkPL7PokpVBJ
+ gNN+Eb778djdu9gjn8O3+HfXlCci7WwDjOLksIx9RWNRFEGuOKgj1xySTOHKN6abKDI7Kg7
+ z092K+Mojq21f8CqlxBIN3tCSMnPQGZTsh3gqEbCDXM/XxTBumiYxl0FgQkg==
+From: ACME Lab IT Support <support@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: IT notice: Q4 travel policy
+Date: Tue, 22 Dec 2026 10:33:00 +0000
+Message-ID: <e3-test-0094@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[38];
+	DMARC_POLICY_ALLOW(-0.50)[acme-l4b.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.99:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	R_DKIM_ALLOW(-0.10)[acme-l4b.test:s=s1];
+	MISSING_XM_UA(0.00)[];
+	ASN_FAIL(0.00)[99.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_DN_NONE(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	DKIM_TRACE(0.00)[acme-l4b.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: AA2061DFCF1
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Good morning,
+
+Please review before end of day.
+A Q4 travel policy has been shared with you for the IT team.
+Open it here: http://portal.acme-l4b.test/docs/q4-travel-policy-4115
+
+Best,
+ACME Lab IT Support

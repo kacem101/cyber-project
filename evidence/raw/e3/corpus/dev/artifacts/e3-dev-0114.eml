@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074898; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=Cc0ooAIAeP3xNuGd/WzUM5DTzpjG8/3SiGkzPfO8pq8=;
+ b=QPMeCrfSt9rw2VlgGaOLjDKWssVItMcDFb9rMSL0sd7GcnwPm43xGNjFQqp7cO6Os2l0q
+ 3IQS65ZJ0BbOF8hOMJtSJjbtoZ5wR6yp9hYWuWHb6jKGHNOAJtFXqIZO12hZ1TrE3y85xga
+ uUDRuYVmI9S3ky9LIybojF//G4puBWe/D7E8EQ6N0CydCAJuvXEa1llTcXM+SvMKTrDTqc5
+ EoVFrEUMMfWWGNvjbFlcAuSNYeu7k9t6N6Vh1sfsGGUN13h+Mp/tXSp0NgEv2z9aUTg7985
+ fLN5C61RtRw6TwVN+rqI0IecM3PcPrc77vJzLhTRhr4o1Eui29ezVZmhLL9A==
+From: ACME Lab Operations <operations@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Travel update: expense guidelines
+Date: Sun, 20 Dec 2026 10:53:00 +0000
+Message-ID: <e3-dev-0114@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+For your attention this week.
+The Travel team has published an updated expense guidelines.
+Please review it here: http://portal.acme-lab.test/notices/expense-guidelines=
+-1056
+
+Thank you,
+ACME Lab Operations

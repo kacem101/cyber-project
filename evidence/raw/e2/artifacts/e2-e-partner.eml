@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798073490; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=tapt6b3mcxvJ8PLdD/uN7flUP5HjqfRBg4MafSbBCss=;
+ b=SJqm1Lra/DejGSDtOni+Z09vkweKVRQp8G0t3KWx/qCjetlk17Jb9+n1zznK5ucgsC49G
+ NzRtoO/yFX5o6qGk5mFE09nDA+FJnYzNQgf8bZew/muOxDu4uG3L8+vnzGiiIa6DwMcnl2q
+ 8CZjy/Cdnuy9dBVhtlKktSKdJOufXOIsP9Qy5NQHKM857ImMjHNj5MY/Gg2sW8oqWaXdzv8
+ 1t2QBe14REVh6fgbJrQTRxChK1O62Ld3bGtpii5RG6vPi14jgLi3o70oFAzoMZrnRZKvrVi
+ +O+NHRVTznSikOjCeZcEBdjgkFq0M6F9yBb5FkpWrmnqjOy76QAoLDloI4yg==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab monthly briefing
+Date: Sat, 19 Dec 2026 09:04:00 +0000
+Message-ID: <e2-e-partner@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+This month's Partner Lab briefing covers the research workshop schedule and t=
+he spring collaboration fair.
+Read the full briefing: http://news.partner-lab.test/briefing/monthly
+
+Regards,
+Partner Lab News

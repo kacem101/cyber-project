@@ -1,0 +1,106 @@
+# Alloy DaemonSet: tails the read-only evidence mount, parses JSON, attaches
+# low-cardinality labels (phase, experiment), and pushes to Loki.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: alloy-config
+  namespace: soc
+data:
+  config.alloy: |
+    logging {
+      level = "info"
+    }
+
+    local.file_match "email_events" {
+      path_targets = [{
+        __path__ = "/evidence/raw/events/email_events.jsonl",
+        job = "se-lab",
+        event_type = "email_event",
+      }]
+    }
+
+    loki.source.file "email_events" {
+      targets = local.file_match.email_events.targets
+      forward_to = [loki.process.email_events.receiver]
+    }
+
+    loki.process "email_events" {
+      forward_to = [loki.write.default.receiver]
+
+      stage.json {
+        expressions = {
+          phase = "phase",
+          experiment = "experiment",
+          artifact_id = "artifact_id",
+        }
+      }
+
+      stage.labels {
+        values = {
+          phase = "",
+          experiment = "",
+        }
+      }
+    }
+
+    loki.write "default" {
+      endpoint {
+        url = "http://loki.soc.svc.cluster.local:3100/loki/api/v1/push"
+        batch_wait = "1s"
+        batch_size = "64KiB"
+      }
+    }
+---
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: alloy
+  namespace: soc
+  labels:
+    app: alloy
+spec:
+  selector:
+    matchLabels:
+      app: alloy
+  template:
+    metadata:
+      labels:
+        app: alloy
+    spec:
+      containers:
+        - name: alloy
+          image: grafana/alloy:v1.5.1
+          imagePullPolicy: IfNotPresent
+          args:
+            - run
+            - --server.http.listen-addr=127.0.0.1:12345
+            - --storage.path=/var/lib/alloy/data
+            - /etc/alloy/config.alloy
+          securityContext:
+            runAsUser: 0
+          volumeMounts:
+            - name: config
+              mountPath: /etc/alloy
+              readOnly: true
+            - name: evidence
+              mountPath: /evidence
+              readOnly: true
+            - name: data
+              mountPath: /var/lib/alloy/data
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 250m
+              memory: 192Mi
+      volumes:
+        - name: config
+          configMap:
+            name: alloy-config
+        - name: evidence
+          hostPath:
+            path: /evidence
+            type: Directory
+        - name: data
+          emptyDir: {}

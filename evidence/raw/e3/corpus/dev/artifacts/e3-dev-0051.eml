@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074897; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=sAF1dwPP2u04jd5D4i9DHm8FcZkrU2XwyLtoUb24VXQ=;
+ b=ezVDKAt2b6+tbW3k/MKhMbwFhhXBOj2l/S5/Zep9r1+Wr1RQoxaPBHIV6czUhkj75G5bB
+ ewL3kZo0Anq7AKmULv9UiL2N88knxb5fEYC/JSbq18sJkVzUJRP+ZWh6o0hWewJg3VRNLM1
+ k1DWsXeo8xKpIC9b2NthzSSZt7RGir9YOIbls6gzaR6p6qwmgRhRDYPeb838os7qfW4gBN3
+ 3XDZD8uQ73HV5nwFk1YQFr/zPWeRbdo8lCH/g321agUfZR4Udm9RptbfSZR134zWup2dQDW
+ u8Vx/mhTqpcq/i8aeB40KIQOk8W6Ls/Emct/bP3rkHwPe+gmNP8t8xbQLcAQ==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-955086
+Date: Sun, 20 Dec 2026 09:50:00 +0000
+Message-ID: <e3-dev-0051@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+Please check at your convenience.
+Here is the summary for invoice PL-955086 covering the Research account and t=
+he winter closure plan.
+Online copy: http://billing.partner-lab.test/invoices/PL-955086
+
+Best,
+Partner Lab Billing

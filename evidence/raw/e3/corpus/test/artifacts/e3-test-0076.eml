@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074905; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=989YFnQEe3+TEf63cK3c07fX7C1j5ZRTKCDS4L6eTxE=;
+ b=fVLhJjBPrZ9N/R8j1eG1Q0f0/3QaLrg37E0zeVqj6pmLUUmRQpwYI3QsQPS/y0F8XW+b7
+ tZZjo7AbyWXlQz3IoaFf4KuOjCoCa2CSpUBIAHliacWIQsr4Et3iR+f0ckqtXSECJ7i42gP
+ 4KJXQEwJv6Pm6i04UTmTg9RIXIXJLlpk2U+pMA0qIF47mYRxlDxGGtULi/nI8Xz/T1eWHMh
+ zJmTfj8XsG35V9T8XCJ3NIhuo3CLVV6o7mSxVlQffybrLSwIIM6/lin4Cgqduiabs4FxmC9
+ +XfkbeOTS7xzHJDhtIYTbmbtQ7+QVrUSnXSbb8gn5OXrjjRqKIzQvvIItrig==
+From: ACME Lab Operations <operations@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Travel update: benefits summary
+Date: Tue, 22 Dec 2026 10:15:00 +0000
+Message-ID: <e3-test-0076@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+For your attention this week.
+The Travel team has published an updated benefits summary.
+Please review it here: http://portal.acme-lab.test/notices/benefits-summary-8=
+390
+
+Best,
+ACME Lab Operations

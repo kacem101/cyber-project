@@ -1,0 +1,64 @@
+Return-Path: <billing@partner-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:52 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id B6BEB1DFCF1
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:51 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=partner-lab.test header.s=s1 header.b=SN4m7VWN;
+	spf=pass (mail.acme-lab.test: domain of billing@partner-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=billing@partner-lab.test;
+	dmarc=pass (policy=quarantine) header.from=partner-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074907; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=mmLVHbTw8dOaNLr1hqyibe565+UumhqJV45C8OndfG8=;
+ b=SN4m7VWNsQXpytvesin2Dj3tIPFtME0g5lDm/K/R8uZ9RfpJMBJne3ChAr2qCNLbcMYQg
+ Dd/XkuU0m81gX6kpSecEzD5wHXnxG9aSUwxi8fk6Jvz6VIOxbcwSsvaOJGJT0mrdKX9PP9H
+ HKMbS45UBp7jGzq6dIdc3w12We+n2+78m4uoydTZQSz7hV0Gk/xOkuM4cgYElGoKscXPeKj
+ SgjJnQI2/nnQawzpboh8F77RPKWb5aLOrs+EmoNnujZcColYyOgTm7F4rH2z14pFlz17BDE
+ rQU/pq6BjCDmlukw3CKZy3otnNsybcXM9bq46+c+9kfpo/2SmS7VpwNigyHg==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Billing update PL-382931 - Facilities
+Date: Tue, 22 Dec 2026 11:55:00 +0000
+Message-ID: <e3-test-0176@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[37];
+	DMARC_POLICY_ALLOW(-0.50)[partner-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	R_DKIM_ALLOW(-0.10)[partner-lab.test:s=s1];
+	MISSING_XM_UA(0.00)[];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_DN_NONE(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	DKIM_TRACE(0.00)[partner-lab.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: B6BEB1DFCF1
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Good morning,
+
+No immediate action is required.
+Here is the summary for invoice PL-382931 covering the Facilities account and=
+ the Q4 travel policy.
+Online copy: http://billing.partner-lab.test/invoices/PL-382931
+
+Regards,
+Partner Lab Billing

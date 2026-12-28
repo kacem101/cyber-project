@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074901; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=dFD/C98+haHB8U6vvvnJ7mYxQxyS3/a9kMl85PnMZ3A=;
+ b=K2uhrChPYazH+80L4CoeDCmknKcuYj70YDakMfo2LW0/tBsnLwwuBJGYnjy0UacshJpSt
+ CuKSsYGej7feKSAHeqc0wivzBUeoYG7ahhxLuE1XzdSg4PwwWep22jyuw5TNoiyGO1YAMs7
+ wP2aR/mky+Ue3cMg1XXaBKljI0lrFMc4NjtaiRhiChCwaLN4HpTzHLzwQUYEpK+MSmodGjR
+ bTGPetFgmE3VeGeqTkJyPM+WPc7RdpcFSqX5vBUse4ZwftjySw8Q/pVbmgfrM/Wddi0pF8I
+ 4XZBDgDSyE9G1SUVk3oulhgeRVt2xfxEAoQCkBd0ozt3uy4jNwncbYlUTTqA==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: This week at Partner Lab: innovation grants
+Date: Sun, 20 Dec 2026 13:34:00 +0000
+Message-ID: <e3-dev-0275@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+No action is needed if you have already registered.
+This month's Partner Lab briefing covers the innovation grants and the expens=
+e guidelines.
+Read the full briefing: http://partner-lab.test/updates/expense-guidelines-89=
+12
+
+Thanks,
+Partner Lab News

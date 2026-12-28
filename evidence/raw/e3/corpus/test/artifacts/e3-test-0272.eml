@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074908; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=xcZHP2eoFpIh8cgUVxnYiGRKkvy/dwQtAuZVg8DA7as=;
+ b=A6AC6iEGh2EbvzkxVcoSGe1sCV/9Zf6qmEP16Ze5Nktx6d4bS7es6sYglFH2WM3wdLPeP
+ kXj+GF3MaGkMzj4dEIzoUvc15o/3WvCo9QRdEt3n1+ePpMAldvyqMDWoyGmDMOZql+mHh0R
+ GXavA8b5q/+VBpaTo/B5cvLdo6pgaoN5Lrity6sX+ANH/uuorGozN91vQ9shlnWbOLKvWAA
+ jQN0heQrQmshIHiTYyT18+YF62gPrHzceFbAfrpqkmXY9jGl3/lJRwjeYLpaRfk3TCbginO
+ aHCWTRPKTa+YQsagdN1XC+0I6ReXp859g78nKu+lu6w7M14jheizBtEMx02A==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-450957
+Date: Tue, 22 Dec 2026 13:31:00 +0000
+Message-ID: <e3-test-0272@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+No immediate action is required.
+Here is the summary for invoice PL-450957 covering the Finance account and th=
+e Q4 travel policy.
+Online copy: http://billing.partner-lab.test/invoices/PL-450957
+
+Thank you,
+Partner Lab Billing

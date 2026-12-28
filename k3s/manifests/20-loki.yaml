@@ -1,0 +1,156 @@
+# Loki single-binary with local filesystem storage and ruler.
+# Rules are loaded from the ConfigMap mounted at /etc/loki/rules/fake.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: loki-config
+  namespace: soc
+data:
+  loki.yaml: |
+    auth_enabled: false
+    server:
+      http_listen_port: 3100
+      grpc_listen_port: 9096
+      log_level: info
+    common:
+      instance_addr: 127.0.0.1
+      path_prefix: /tmp/loki
+      storage:
+        filesystem:
+          chunks_directory: /tmp/loki/chunks
+          rules_directory: /tmp/loki/rules
+      replication_factor: 1
+      ring:
+        kvstore:
+          store: inmemory
+    schema_config:
+      configs:
+        - from: 2024-01-01
+          store: tsdb
+          object_store: filesystem
+          schema: v13
+          index:
+            prefix: index_
+            period: 24h
+    ruler:
+      storage:
+        type: local
+        local:
+          directory: /etc/loki/rules
+      rule_path: /tmp/loki/rules-temp
+      alertmanager_url: http://alertmanager.soc.svc.cluster.local:9093
+      ring:
+        kvstore:
+          store: inmemory
+      enable_api: true
+      evaluation_interval: 10s
+      poll_interval: 10s
+    limits_config:
+      allow_structured_metadata: true
+      retention_period: 24h
+    analytics:
+      reporting_enabled: false
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: loki-rules
+  namespace: soc
+data:
+  e6-alerts.yaml: |
+    groups:
+      - name: e6-live-email
+        interval: 10s
+        rules:
+          - alert: LiveDmarcFailure
+            expr: >-
+              sum(count_over_time({job="se-lab", event_type="email_event", phase="live"}
+              | json | dmarc != "pass" [1m])) > 0
+            for: 0s
+            labels:
+              severity: high
+              loop: e6
+            annotations:
+              summary: "Live lab email event with DMARC non-pass detected"
+              description: "At least one email_event with phase=live and dmarc != pass arrived in the last minute."
+          - alert: LiveLookalikeDomain
+            expr: >-
+              sum(count_over_time({job="se-lab", event_type="email_event", phase="live"}
+              | json | lookalike_from_domain = 1 [1m])) > 0
+            for: 0s
+            labels:
+              severity: high
+              loop: e6
+            annotations:
+              summary: "Live lab email event with look-alike from-domain detected"
+              description: "At least one email_event with phase=live and lookalike_from_domain=1 arrived in the last minute."
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: loki
+  namespace: soc
+  labels:
+    app: loki
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: loki
+  template:
+    metadata:
+      labels:
+        app: loki
+    spec:
+      containers:
+        - name: loki
+          image: grafana/loki:3.3.2
+          imagePullPolicy: IfNotPresent
+          args:
+            - -config.file=/etc/loki/loki.yaml
+          ports:
+            - name: http
+              containerPort: 3100
+            - name: grpc
+              containerPort: 9096
+          volumeMounts:
+            - name: config
+              mountPath: /etc/loki/loki.yaml
+              subPath: loki.yaml
+              readOnly: true
+            - name: rules
+              mountPath: /etc/loki/rules/fake
+              readOnly: true
+            - name: data
+              mountPath: /tmp/loki
+          resources:
+            requests:
+              cpu: 100m
+              memory: 192Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
+      volumes:
+        - name: config
+          configMap:
+            name: loki-config
+        - name: rules
+          configMap:
+            name: loki-rules
+        - name: data
+          emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: loki
+  namespace: soc
+  labels:
+    app: loki
+spec:
+  selector:
+    app: loki
+  ports:
+    - name: http
+      port: 3100
+      targetPort: 3100

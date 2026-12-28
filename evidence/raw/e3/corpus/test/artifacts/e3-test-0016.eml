@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074904; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=S7QCrTBDzbkVG93nIg0/jb9AN0ppnEQMMTBcA1yalpM=;
+ b=L9hO7R1u1AdvceaySr5VbZKk6AC6vhCrcBELseSc2PAz/ZatRKNAP7W6EvFdC0YUU7jJ8
+ vCH67dLVqtQR+vaVkcheycSjYbdEEcRMG57hwsiKU1pz2vMtX+pTNuWP09U31/7rRPeIReA
+ 6CHmX0Cpb/7EheLB2GDhTYrGqMpA64s/2Ol1Ei1xEAN5fgZvTgL7Jk4SZz9Nfl/cAfgvTyc
+ +6MH+S0YbS3dqr/DLY0BuE9f/93iLaZeNbB3QbHC08M4zydjnpBTrPnkinSRNNkKWVy4z2z
+ LabVHXXMMatbh3p/IEimTs5ws9SCMedZv0p6iRhRL3UvDufRRzeIknoOBbMw==
+From: ACME Lab Operations <operations@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Finance update: Q4 travel policy
+Date: Tue, 22 Dec 2026 09:15:00 +0000
+Message-ID: <e3-test-0016@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+Please review before end of day.
+The Finance team has published an updated Q4 travel policy.
+Please review it here: http://portal.acme-lab.test/notices/q4-travel-policy-6=
+034
+
+Best,
+ACME Lab Operations

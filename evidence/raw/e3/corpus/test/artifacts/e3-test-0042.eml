@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074904; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=DjOcar2GSBpPuYH5h1z/ErevbKDXs8exan0zq3f0ZiE=;
+ b=Cikmqa2c8HwHPy6eD9THHFYzomAqAN+DYuUapia0xRqTU18NH2FV9a3Mzaqw+c5YwQbpI
+ dzdYliqnI9Pl1tEO1aXyxAHhUkxIhD+ZJLhatCGKOxJtdDEcoSdVJX4AOr39Tyq3PmZNwdZ
+ EDbUf1axdTnM855vrOuM0aln8prIA/knJMCrw02jLImxMF4U/WGncEUPCUsdd2iMhSIf4Xq
+ dBItp0aouyzX8GP9xTsbBSKlR4Y1x8dmrfJxI/j7ozFJTUEcRa3eaylKiRNOgb1K9GhaZ9E
+ TsBTTXEP3OdBanW7ga9hd7e1ONpDcIsjMzwFLNIYZYDmsjvpCnGqN2QlDX9Q==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab news - autumn seminar series
+Date: Tue, 22 Dec 2026 09:41:00 +0000
+Message-ID: <e3-test-0042@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+No action is needed if you have already registered.
+This month's Partner Lab briefing covers the autumn seminar series and the re=
+cords retention notice.
+Read the full briefing: http://partner-lab.test/updates/records-retention-not=
+ice-6078
+
+Thanks,
+Partner Lab News

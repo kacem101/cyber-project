@@ -1,0 +1,64 @@
+Return-Path: <scheduling@acme-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:55 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id E3F291DFD7B
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:55 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=acme-lab.test header.s=s1 header.b=UAJ+h+wf;
+	spf=pass (mail.acme-lab.test: domain of scheduling@acme-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=scheduling@acme-lab.test;
+	dmarc=pass (policy=quarantine) header.from=acme-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=7Lw0hIVquZotWDioje1GFKn7fRsZ04EhvYAwqISIh9E=;
+ b=UAJ+h+wfaSL4DY2FveKZGI6ELXX0ojhiD5pnHY1B67CIOTlJPX466CqI/EAH7Pr7PZo2n
+ rhg9MgH3ZrXNKvUN4j8TfCOfNm6JJYJiFcMPGRbzVTSRNF8MO3JB6bcXL8w9pW71Lf1peBW
+ GhB7CT7g1I2HPC+7EQtR5BbEfiz3uL9/fKGZOBDbJpmxeJ1q/c7dYCGohBAmuKjr54+wTGM
+ RW6z0cOtOFubec5Uc59pI0sca59vwUPJPcVM5DJomaGlcCaDyl/7HYF4iVOrDMNj22wrkSl
+ /uTbIVpXYlSRo+6oS+41drkU+6rBQ3acc7oMVjLT55b1ymFKx7zyi4iV+KGQ==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Procurement planning session
+Date: Tue, 22 Dec 2026 14:00:00 +0000
+Message-ID: <e3-test-0301@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[35];
+	DMARC_POLICY_ALLOW(-0.50)[acme-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	R_DKIM_ALLOW(-0.10)[acme-lab.test:s=s1];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	MISSING_XM_UA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	TO_DOM_EQ_FROM_DOM(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	TO_DN_NONE(0.00)[];
+	DKIM_TRACE(0.00)[acme-lab.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: E3F291DFD7B
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Hello,
+
+You are invited to the Procurement planning session. Time-sensitive: please c=
+heck today.
+Agenda: winter closure plan.
+Joining notes: http://portal.acme-lab.test/calendar/winter-closure-plan-5469
+
+Thanks,
+ACME Lab Scheduling

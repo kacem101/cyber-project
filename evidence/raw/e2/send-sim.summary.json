@@ -1,0 +1,11 @@
+{
+  "manifest": "/evidence/raw/e2/manifest.jsonl",
+  "role": "sim",
+  "selected": 3,
+  "sent": 3,
+  "failed": 0,
+  "batch_started_utc": "2026-12-24T00:51:41.382Z",
+  "first_started_utc": "2026-12-24T00:51:41.382Z",
+  "last_finished_utc": "2026-12-24T00:51:41.606Z",
+  "log": "/evidence/raw/e2/send-sim.jsonl"
+}

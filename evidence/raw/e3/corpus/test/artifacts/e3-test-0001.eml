@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074904; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=2q+2PkXn3Y5oIFmeYXSt0YX4s4Ie5hPmLDkypra6bn4=;
+ b=ds/P9z/lpeLqLtXJ8VwTszFKmtCmhBav3L8F9auEnKUIqgm39zApiywipI+yFUL1IEbe1
+ SqumLc0iHITHEy5Ub83QCoI9q+fxCsEwTay3Lz8ChpcplFzsfvICTI0CCc7x6Ds02gQ3bap
+ BCEA0vYwXN8iUxLpPJ3f3BlT9kkWi34M8qQSR0Z97z/IETU95R4rTyLvnI22tEabhCmsWCX
+ AGC9ubE3odj+M+RjVYg5LGmVA3UHzs24wg3Pz8OEeqJGcvCDMRbc4aCbxcVFy3bjHzahEUS
+ eeGHlQDzPH+hAY8+0O9y2OIWN7Eg9Q5pSAJkY4LZcmfCKk2yW1CuvXWHkZHw==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Calendar note: Operations review
+Date: Tue, 22 Dec 2026 09:00:00 +0000
+Message-ID: <e3-test-0001@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+You are invited to the Operations planning session. Action requested by Frida=
+y.
+Agenda: Q4 travel policy.
+Joining notes: http://portal.acme-lab.test/calendar/q4-travel-policy-4826
+
+Best,
+ACME Lab Scheduling

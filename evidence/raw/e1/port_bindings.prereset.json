@@ -1,0 +1,143 @@
+{
+  "captured_at_utc": "2026-12-24T13:26:22.008Z",
+  "containers": {
+    "se-lab-dns": {
+      "network_settings_ports": {},
+      "host_config_port_bindings": {},
+      "network_mode": "se-lab-net",
+      "networks": {
+        "se-lab-net": {
+          "ip": "10.77.0.53",
+          "aliases": [
+            "se-lab-dns",
+            "dns"
+          ]
+        }
+      },
+      "cap_drop": null,
+      "read_only_rootfs": false
+    },
+    "se-lab-rspamd": {
+      "network_settings_ports": {},
+      "host_config_port_bindings": {},
+      "network_mode": "se-lab-net",
+      "networks": {
+        "se-lab-net": {
+          "ip": "10.77.0.27",
+          "aliases": [
+            "se-lab-rspamd",
+            "rspamd"
+          ]
+        }
+      },
+      "cap_drop": null,
+      "read_only_rootfs": false
+    },
+    "se-lab-mailpit": {
+      "network_settings_ports": {},
+      "host_config_port_bindings": {},
+      "network_mode": "se-lab-net",
+      "networks": {
+        "se-lab-net": {
+          "ip": "10.77.0.26",
+          "aliases": [
+            "se-lab-mailpit",
+            "mailpit"
+          ]
+        }
+      },
+      "cap_drop": null,
+      "read_only_rootfs": false
+    },
+    "se-lab-mail-gateway": {
+      "network_settings_ports": {},
+      "host_config_port_bindings": {},
+      "network_mode": "se-lab-net",
+      "networks": {
+        "se-lab-net": {
+          "ip": "10.77.0.25",
+          "aliases": [
+            "se-lab-mail-gateway",
+            "mail-gateway"
+          ]
+        }
+      },
+      "cap_drop": null,
+      "read_only_rootfs": false
+    },
+    "se-lab-portal": {
+      "network_settings_ports": {},
+      "host_config_port_bindings": {},
+      "network_mode": "se-lab-net",
+      "networks": {
+        "se-lab-net": {
+          "ip": "10.77.0.80",
+          "aliases": [
+            "se-lab-portal",
+            "portal"
+          ]
+        }
+      },
+      "cap_drop": [
+        "ALL"
+      ],
+      "read_only_rootfs": true
+    },
+    "se-lab-policy-engine": {
+      "network_settings_ports": {},
+      "host_config_port_bindings": {},
+      "network_mode": "se-lab-net",
+      "networks": {
+        "se-lab-net": {
+          "ip": "10.77.0.70",
+          "aliases": [
+            "se-lab-policy-engine",
+            "policy-engine"
+          ]
+        }
+      },
+      "cap_drop": [
+        "ALL"
+      ],
+      "read_only_rootfs": true
+    },
+    "se-lab-sender-legit": {
+      "network_settings_ports": {},
+      "host_config_port_bindings": {},
+      "network_mode": "se-lab-net",
+      "networks": {
+        "se-lab-net": {
+          "ip": "10.77.0.40",
+          "aliases": [
+            "se-lab-sender-legit",
+            "sender-legit"
+          ]
+        }
+      },
+      "cap_drop": [
+        "ALL"
+      ],
+      "read_only_rootfs": true
+    },
+    "se-lab-sender-sim": {
+      "network_settings_ports": {},
+      "host_config_port_bindings": {},
+      "network_mode": "se-lab-net",
+      "networks": {
+        "se-lab-net": {
+          "ip": "10.77.0.99",
+          "aliases": [
+            "se-lab-sender-sim",
+            "sender-sim"
+          ]
+        }
+      },
+      "cap_drop": [
+        "ALL"
+      ],
+      "read_only_rootfs": true
+    }
+  },
+  "any_published_ports": false,
+  "published_port_audit_pass": true
+}

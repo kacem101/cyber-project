@@ -1,0 +1,26 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798073490; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=2WByfK+QcqDN3+e0V4GQlf7wMazcvSWWMtBdBB90NEY=;
+ b=i7zWBTtBhKl3UwEgg3WdX9Coae1K6bd5RjQAxIr/3mhjl1gK7MbIpPFNzWj/prpa5QiFQ
+ juY3Z5Y8lFxoCXLUiM6cw+5D51Oa9gYU75jm4MmqV869Y1h6aNhrmhKOUV7S9hcIt+4iACV
+ 3yv5ePRAtk+YMK0RDyMbqtHDTy3cHnjXf2r5bluAB3+CkFwjVddnKAI3ZJgpNnADfMAE1xP
+ CWQbcP8w5Ir4tSMALYCe1V3pmCVqHCPPUDszreKEu1fiAk44dlYt9cU3SWU4C4l17rmbhyN
+ /c/TBfpsn324HsoeeJ48FYfscJL8S7BY9P1S3xJ25k24q6uQUWk08jo4bZwA==
+From: ACME Lab Notices <notices@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Notice: policy briefing
+Date: Sat, 19 Dec 2026 09:02:00 +0000
+Message-ID: <e2-c-forged-dkim@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi colleagues,
+
+For your attention this week: a policy briefing has been posted.
+http://portal.acme-lab.test/policies/briefing
+
+Thanks,
+ACME Lab Notices

@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074904; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=DvHT5EL/59Tud4rn/gwZ1N60BbvP/RY9qvii8I1Of8E=;
+ b=FCJFBCwHIvnlz9HldcFLvADXXY/OukIuS30Iz9mrpjhmOzhInyoxdAFFvkDGdyegeH5XD
+ u/D2ashhhS6QwqMni8yMHQru2aMIXoshRqZLvkVA9rTIgUL5l1QagW8OztvaMnsdKIS+J4i
+ miIyq8Ewa9UhRWO+A9tusRIelj+2xhsJNVGysSN04pUKzLH4egIAigLQ8dpnUYeM0/aKepC
+ beTkMupVsIM6N+JxuCqTlJQeb4DR8+LnM4S8DsWrsrtptOEjXr6ErC/7VEXrs7vs8MYjIbp
+ u4uaxouIGf2ZdBHbz3YhAZfQXCjKAsDMO8Q6wE55MVSGJq9t+Xn9RvnBo1qg==
+From: ACME Lab People Team <people@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Updated workshop schedule
+Date: Tue, 22 Dec 2026 09:40:00 +0000
+Message-ID: <e3-test-0041@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+No immediate action is required.
+The People Team has posted the latest workshop schedule for Travel.
+Review the details here: http://portal.acme-lab.test/policies/workshop-schedu=
+le-1157
+
+Best,
+ACME Lab People Team

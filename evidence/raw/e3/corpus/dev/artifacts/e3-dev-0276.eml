@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074901; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=z3ymrY5IOhWCS8b80q44pz/W/4VgfqGFBkeZuGnnRGA=;
+ b=l0FfuLgj4PyPHSb1uR5XPDIq+V62isZFLkKTLkhCiotv4rlYgh04ORzzqdtcK7mY957qG
+ 8TgkcOQBWC9Ok26jdioeMCmnq48WSOr/0njhtUdz0v2p0+O3L7s14cVVsKlt24hCzEtowqR
+ 0KqsclqLCztp0KqBvAka0b5QYFF27w8f1Q9KL/r+lLq9CO/JyFgHDCntymhjD5KVVQFw6H0
+ iH/m20V9FgRASb/PzpGUlw1I+dHRGciKoBA1pjYFQirBRQlabs0kmefvhoUXa1nhTTbuiPv
+ oBMMqh2pNJMOgHQvv3v/Wr/mbxjEw39FNDxKpwO/oGD1LnGsCmd0LM+OM9rQ==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: This week at Partner Lab: innovation grants
+Date: Sun, 20 Dec 2026 13:35:00 +0000
+Message-ID: <e3-dev-0276@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+Limited seats are still available.
+This month's Partner Lab briefing covers the innovation grants and the winter=
+ closure plan.
+Read the full briefing: http://news.partner-lab.test/briefing/winter-closure-=
+plan-8797
+
+Thanks,
+Partner Lab News

@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074910; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=aoMl3b0a7+GX9ySjxNakpQ9+gQQDDw2z2rJMgiJ4NJY=;
+ b=P4GlL5VkDYhSSYs1G4lq+jaIGwijWRbWgq7VtEe91Zwz2BAF2/HaWlFnAK5cV/5Ez909v
+ Vpyy0zaVHIh1SFMdHmtaCmx1ymGKTHc4OWmXXRsz0Ua+jIQJCE/Jz1X56rkZZrjkrjXpIWJ
+ jzflfMw7ypDs5/j9T7yyEyBGe339P5YAZ6CBcWjlvlObNQKhX2KUcIPcbQUtWgcCrRsEWLK
+ o05lfahXsK7p+aNltNmJPfMGOob7w3vP9QUxv41Nt19J8vg6KnDyDc91W6OcTjm21/1wcuZ
+ 2eMAFR173UH3y3gc/lk1tOLn7KXZ+UX4aZHef9qaPMVswxeTAUZxZoX7IGsg==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: IT planning session
+Date: Tue, 22 Dec 2026 15:33:00 +0000
+Message-ID: <e3-test-0394@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+You are invited to the IT planning session. Reminder: please review at your c=
+onvenience.
+Agenda: vendor onboarding checklist.
+Joining notes: http://portal.acme-lab.test/calendar/vendor-onboarding-checkli=
+st-8133
+
+Thank you,
+ACME Lab Scheduling

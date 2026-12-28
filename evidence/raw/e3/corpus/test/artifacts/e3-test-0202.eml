@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074907; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=T1iQfzGHJfnCj0kBgRpOYNu9l9ee0j4GWHsoP7RpUFU=;
+ b=qiJEq/pA0URXPszf/ss992b6BQymtrhtpn8SbdwYKi6WIsZv+fW0QPXyQplcjS/vtuql+
+ kdnMtfmkLL9us7Ef++JmQxOjJrP7T2635tF9PRzoK/q8sO3xXjx16LtUI8AHOaec3MzAbB9
+ A1r5jyrIk2HffplFnR4Hzmdw91lBPpQL4SqrGrYx+5+op1V7nfsf0ZlHHN7101mBgiZ4MTC
+ lQ0MR2WcGwaoa6iNFR0XNO2VZi5ow5OmlJ01069vFMq3i4oPv4GJxamNlP7Eaq1X4JjaPJm
+ W7tSx/27JPOWh8BhQQyhA0ux8T89+yFq+3IXVq9kcUFDTHmj+naS4qdJioaQ==
+From: ACME Lab People Team <people@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Updated vendor onboarding checklist
+Date: Tue, 22 Dec 2026 12:21:00 +0000
+Message-ID: <e3-test-0202@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+Please take a moment to review this update.
+The People Team has posted the latest vendor onboarding checklist for Researc=
+h.
+Review the details here: http://portal.acme-lab.test/policies/vendor-onboardi=
+ng-checklist-6020
+
+Best,
+ACME Lab People Team

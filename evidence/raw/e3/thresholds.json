@@ -1,0 +1,128 @@
+{
+  "protocol_version": "1.0",
+  "locked_at_utc": "2026-12-24T01:19:36Z",
+  "split_used_for_selection": "dev",
+  "dev_manifest_sha256": "f4d5e2c81fc4793f1893e03e3ccb6c8138be37cfa798fb4aa67aadee68413aa3",
+  "events_file_sha256": "cb9b0a85bac4552cdab7d074b2fc6e7282e7c5407421791c53a8ec2e28593134",
+  "cost_matrix": {
+    "C_FN": 10.0,
+    "C_FP": 1.0
+  },
+  "decision_rule": "quarantine if score > threshold else allow",
+  "detectors": {
+    "D1": {
+      "score": "d1_risk",
+      "primary_threshold": 0.5,
+      "cost_optimal_threshold": 0.5,
+      "note": "natural binary threshold fixed by protocol (score=1 if dmarc != pass)",
+      "dev_primary_metrics": {
+        "threshold": 0.5,
+        "tp": 75,
+        "fp": 0,
+        "tn": 150,
+        "fn": 75,
+        "tpr": 0.5,
+        "fpr": 0.0,
+        "tnr": 1.0,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "balanced_accuracy": 0.75,
+        "accuracy": 0.75,
+        "youden_j": 0.5
+      }
+    },
+    "D2": {
+      "score": "rspamd_score",
+      "primary_threshold": 0.1,
+      "cost_optimal_threshold": 0.099999,
+      "selection_rule": "primary: maximize Youden's J (TPR-FPR), ties -> lower threshold; cost: minimize C=10*FN+1*FP, ties -> lower threshold",
+      "candidate_count": 4,
+      "dev_primary_metrics": {
+        "threshold": 0.1,
+        "tp": 75,
+        "fp": 0,
+        "tn": 150,
+        "fn": 75,
+        "tpr": 0.5,
+        "fpr": 0.0,
+        "tnr": 1.0,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "balanced_accuracy": 0.75,
+        "accuracy": 0.75,
+        "youden_j": 0.5
+      },
+      "dev_cost_optimal_metrics": {
+        "threshold": 0.099999,
+        "tp": 150,
+        "fp": 150,
+        "tn": 0,
+        "fn": 0,
+        "tpr": 1.0,
+        "fpr": 1.0,
+        "tnr": 0.0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "balanced_accuracy": 0.5,
+        "accuracy": 0.5,
+        "youden_j": 0.0
+      },
+      "dev_cost_at_cost_threshold": 150.0
+    },
+    "D3": {
+      "score": "d3_risk",
+      "primary_threshold": 0.1,
+      "cost_optimal_threshold": 0.1,
+      "selection_rule": "primary: maximize Youden's J (TPR-FPR), ties -> lower threshold; cost: minimize C=10*FN+1*FP, ties -> lower threshold",
+      "candidate_count": 6,
+      "dev_primary_metrics": {
+        "threshold": 0.1,
+        "tp": 150,
+        "fp": 0,
+        "tn": 150,
+        "fn": 0,
+        "tpr": 1.0,
+        "fpr": 0.0,
+        "tnr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "accuracy": 1.0,
+        "youden_j": 1.0
+      },
+      "dev_cost_optimal_metrics": {
+        "threshold": 0.1,
+        "tp": 150,
+        "fp": 0,
+        "tn": 150,
+        "fn": 0,
+        "tpr": 1.0,
+        "fpr": 0.0,
+        "tnr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "accuracy": 1.0,
+        "youden_j": 1.0
+      },
+      "dev_cost_at_cost_threshold": 0.0
+    }
+  },
+  "integrity": {
+    "dev": {
+      "split": "dev",
+      "manifest_total": 300,
+      "events_joined": 300,
+      "missing_events": 0,
+      "missing_examples": [],
+      "manifest_sha256": "f4d5e2c81fc4793f1893e03e3ccb6c8138be37cfa798fb4aa67aadee68413aa3",
+      "corpus_hash_mismatches": 0,
+      "invalid_labels": 0
+    }
+  }
+}

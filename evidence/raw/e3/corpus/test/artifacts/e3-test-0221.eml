@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074907; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=sboS3C4Vby6BLIZkAbYxiy20xEjgekEVIQmxCJST0mA=;
+ b=fx9EO/mMNyQntjNTmp+VKlffiexIJD59RnVI68/LX4KwFJeQbA6sCsW19TD4ByYEp8Wqb
+ dMM6qfgY78JsY6Dj0wE0SW4a8Y4iWgzfm5R1gitnYNtM7/5uAvNAyvZDL+Wwyp2XCGhjjNq
+ U+OmD4I/1FBQQ5z6AMYFk8MGn+t0/NYKgashdCRcYEQ8pnMvB3JVT8nJ1h2LRwGqo05+sU/
+ Zr/BxQfU0o504cpPdJszhms/sQdcAXQxogPxuFJ/YwnyRjYYgoMJ33wIuISpPhcv3Yp2B5X
+ v2DMqp1VRqfY+tUSblUsXX+FuelSv57vZdlJkg1/fx6NsdkjaMvFHOc51j+Q==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-672064
+Date: Tue, 22 Dec 2026 12:40:00 +0000
+Message-ID: <e3-test-0221@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+For your records this week.
+Here is the summary for invoice PL-672064 covering the HR account and the rec=
+ords retention notice.
+Online copy: http://billing.partner-lab.test/invoices/PL-672064
+
+Thank you,
+Partner Lab Billing

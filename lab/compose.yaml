@@ -1,0 +1,220 @@
+name: se-lab
+
+x-tools-base: &tools-base
+  build:
+    context: ./tools
+  image: se-lab-tools:local
+  restart: unless-stopped
+  cap_drop:
+    - ALL
+  security_opt:
+    - no-new-privileges:true
+  read_only: true
+  tmpfs:
+    - /tmp
+
+x-dns-client: &dns-client
+  dns:
+    - 10.77.0.53
+
+networks:
+  se-lab-net:
+    name: se-lab-net
+    driver: bridge
+    internal: true
+    ipam:
+      config:
+        - subnet: 10.77.0.0/24
+
+services:
+  dns:
+    image: coredns/coredns:1.11.3
+    container_name: se-lab-dns
+    restart: unless-stopped
+    command: ["-conf", "/etc/coredns/Corefile"]
+    volumes:
+      - ./configs/coredns/Corefile:/etc/coredns/Corefile:ro
+      - ./configs/coredns/hosts:/etc/coredns/hosts:ro
+      - ./configs/coredns/zones:/etc/coredns/zones:ro
+    networks:
+      se-lab-net:
+        ipv4_address: 10.77.0.53
+    mem_limit: 128m
+
+  rspamd:
+    image: rspamd/rspamd:latest
+    container_name: se-lab-rspamd
+    hostname: rspamd.se-lab.test
+    restart: unless-stopped
+    <<: *dns-client
+    volumes:
+      - ./configs/rspamd/local.d:/etc/rspamd/local.d:ro
+    networks:
+      se-lab-net:
+        ipv4_address: 10.77.0.27
+    depends_on:
+      - dns
+    mem_limit: 512m
+
+  mailpit:
+    image: axllent/mailpit:v1.21.7
+    container_name: se-lab-mailpit
+    hostname: mailpit.se-lab.test
+    restart: unless-stopped
+    <<: *dns-client
+    environment:
+      MP_MAX_MESSAGES: "5000"
+      MP_DISABLE_VERSION_CHECK: "true"
+    networks:
+      se-lab-net:
+        ipv4_address: 10.77.0.26
+    mem_limit: 256m
+
+  mail-gateway:
+    build:
+      context: .
+      dockerfile: gateway/Dockerfile
+    image: se-lab-gateway:local
+    container_name: se-lab-mail-gateway
+    hostname: mail.acme-lab.test
+    restart: unless-stopped
+    <<: *dns-client
+    networks:
+      se-lab-net:
+        ipv4_address: 10.77.0.25
+    depends_on:
+      - dns
+      - rspamd
+      - mailpit
+    mem_limit: 256m
+
+  portal:
+    <<: [*tools-base, *dns-client]
+    container_name: se-lab-portal
+    hostname: portal.acme-lab.test
+    environment:
+      EVIDENCE_DIR: /evidence
+      PORTAL_PORT: "8080"
+    command: ["python", "/app/portal.py"]
+    volumes:
+      - ../evidence:/evidence
+    networks:
+      se-lab-net:
+        ipv4_address: 10.77.0.80
+    mem_limit: 128m
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/healthz', timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  policy-engine:
+    <<: [*tools-base, *dns-client]
+    container_name: se-lab-policy-engine
+    hostname: policy-engine.se-lab.test
+    environment:
+      EVIDENCE_DIR: /evidence
+      MAILPIT_URL: http://10.77.0.26:8025
+      POLICY_CONFIG: /config/policy.json
+    command: ["python", "/app/policy_engine.py"]
+    volumes:
+      - ../evidence:/evidence
+      - ./secrets:/secrets:ro
+      - ./configs/policy:/config:ro
+    networks:
+      se-lab-net:
+        ipv4_address: 10.77.0.70
+    depends_on:
+      - mailpit
+      - dns
+    mem_limit: 256m
+
+  sender-legit:
+    <<: [*tools-base, *dns-client]
+    container_name: se-lab-sender-legit
+    hostname: sender-legit.se-lab.test
+    environment:
+      EVIDENCE_DIR: /evidence
+      SMTP_HOST: 10.77.0.25
+    command: ["sleep", "infinity"]
+    volumes:
+      - ../evidence:/evidence
+    networks:
+      se-lab-net:
+        ipv4_address: 10.77.0.40
+    depends_on:
+      - mail-gateway
+      - portal
+    mem_limit: 128m
+
+  sender-sim:
+    <<: [*tools-base, *dns-client]
+    container_name: se-lab-sender-sim
+    hostname: sender-sim.se-lab.test
+    environment:
+      EVIDENCE_DIR: /evidence
+      SMTP_HOST: 10.77.0.25
+    command: ["sleep", "infinity"]
+    volumes:
+      - ../evidence:/evidence
+    networks:
+      se-lab-net:
+        ipv4_address: 10.77.0.99
+    depends_on:
+      - mail-gateway
+      - portal
+    mem_limit: 128m
+
+  builder:
+    <<: *tools-base
+    profiles: ["tools"]
+    container_name: se-lab-builder
+    network_mode: none
+    environment:
+      EVIDENCE_DIR: /evidence
+      SECRETS_DIR: /secrets
+    command: ["sleep", "infinity"]
+    volumes:
+      - ../evidence:/evidence
+      - ./secrets:/secrets:ro
+    mem_limit: 128m
+
+  bot-runner:
+    <<: [*tools-base, *dns-client]
+    profiles: ["tools"]
+    container_name: se-lab-bot-runner
+    environment:
+      EVIDENCE_DIR: /evidence
+      PORTAL_URL: http://10.77.0.80:8080
+    command: ["python", "/app/bots.py", "--help"]
+    volumes:
+      - ../evidence:/evidence
+    networks:
+      se-lab-net:
+        ipv4_address: 10.77.0.90
+    mem_limit: 384m
+
+  browser-capture:
+    build:
+      context: ./tools/capture
+      dockerfile: Dockerfile
+    image: se-lab-browser-capture:local
+    profiles: ["tools"]
+    container_name: se-lab-browser-capture
+    restart: "no"
+    dns:
+      - 10.77.0.53
+    environment:
+      EVIDENCE_DIR: /evidence
+      PORTAL_URL: http://10.77.0.80:8080
+      MAILPIT_URL: http://10.77.0.26:8025
+      HOME: /tmp
+    volumes:
+      - ../evidence:/evidence
+      - ./tools/capture:/capture:ro
+    command: ["python", "/capture/capture.py", "--help"]
+    networks:
+      se-lab-net:
+        ipv4_address: 10.77.0.91
+    mem_limit: 512m
+    shm_size: 256m

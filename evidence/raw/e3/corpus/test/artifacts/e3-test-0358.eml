@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074910; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=a2si+RGZ9Wm44/9Z0Xa4rLlvsq+ZukB0oSnmw68PPyE=;
+ b=dJbIsDKLUyXKj3jzCDvDU/ZfQ4sifXJLvhIrSgDFwfvDv7Go7iDq8ux3lKqdaBYnwOD8b
+ Kw1bS8n/CgA9fRuE9d/ny7axy1s62yMeOgRhRGiZYkrkKRpHbYZS/xD6Il3WjuRWQ1tRQQV
+ TQluMP+YI1GJmqHkFMoCmD0OFek9W8e+ONdIBfBpFzyySZL+KlVmV7wfqQJzFfK5d5nYYgw
+ WHkb4R9BZYG5ZBaZBO836EUdgE+FG9GcNT98+s4pCH3TezfwB3JQQN5kqp4Co47ZC0UxxXV
+ /tHq0zg5DY+xs53Kr4cTBjeS9eIzj0iMek4cue5QgLIWtt6opHxrdWbICYHg==
+From: ACME Lab People Ops <people-ops@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Notice: winter closure plan
+Date: Tue, 22 Dec 2026 14:57:00 +0000
+Message-ID: <e3-test-0358@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Good morning,
+
+Time-sensitive: please check today.
+A winter closure plan has been posted for the IT team.
+Review it here: http://portal.acme-lab.test/policies/winter-closure-plan-1770
+
+Thanks,
+ACME Lab People Ops

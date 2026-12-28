@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074905; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=2HKPgRH2jAnokRbymGJRv4mlNsJPo/U3KcmQ8p9ziBg=;
+ b=VExtmd32N8YAQqmxms/EV/GkpMP0Xpox26piCAkywUYMwgjSPmVkrOBqpT7bqChU3hUH5
+ d9Z1It1fgCp0WTZnQZoMJ2V2nfMddNYhDURiHs2sfdCC7bA/77LkU38oP3zp5duiu/wCSwn
+ RA+6QRy2ecP91EP3L3hcGKVDj0ShR1OdtjvVBWArAqUby5DzwVuDVgqMLpsKezv47QKUD9H
+ NCD+SxNMH6CPECCdxY9yWgdERLs5dAQtv29N2Lb04VExoHPlmOZlmh8sP++knv3w78unQUn
+ WAAnYbD2NO/tDX6/AqNLjD+h4iQC5k6RQOAY2xi2MmcRQuClJtHRJUou+XKQ==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Procurement planning session
+Date: Tue, 22 Dec 2026 10:42:00 +0000
+Message-ID: <e3-test-0103@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+You are invited to the Procurement planning session. For your attention this =
+week.
+Agenda: annual security awareness module.
+Joining notes: http://portal.acme-lab.test/calendar/annual-security-awareness=
+-module-3187
+
+Best,
+ACME Lab Scheduling

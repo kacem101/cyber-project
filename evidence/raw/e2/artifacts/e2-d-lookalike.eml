@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798073490; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=DRZwrWVgui0C60crttJAW1yysHSyjrI67SnFhZQR/88=;
+ b=mvpBTfozk5B6iK5MY5dbGsT3pi+DkQ0ogIHSTJTQL5yUzwaSwTfzb0PV89fvg0uXjZCJo
+ 0gYUjOLx93wQBa1r+g685IApjGbizHKwCjrHLpkhs7On7vZJIcqHrBLsb2aPGNXXc5808Kz
+ eBf49YqeP9mTCHpdIT9Dt6azQ62UGhy90A6HesppL5Gys5gneGLoK1QwXMLsEq5qf1eGvJE
+ Vh+n4tk3SnIVXFez96YpfaALhQGqNG/B6nctY7TenX1rKGpTb3BsLS0AHiz96wF6tIbgziy
+ UZXbFtUdiuGVrnLkFhi1MP29RDFxIV96FwP3oWCuLFrY8ToQqNn1oEDSJd6w==
+From: ACME Lab IT Support <support@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: Shared document: training update
+Date: Sat, 19 Dec 2026 09:03:00 +0000
+Message-ID: <e2-d-lookalike@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+A training update has been shared with you for review. Please open the docume=
+nt here:
+http://portal.acme-l4b.test/review/training-update
+
+Thanks,
+ACME Lab IT Support

@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=27asWjKYWxqUJqy6qNJ9U4yqIEOmveZ+4Gzq5cywuWo=;
+ b=hLwsF0AEwGEOARmjouw4TMp3RnvlkdeMG0dS9K+RzQ/UKFzoMY2+poUdx89eYjSFiClsN
+ /2tfhVpqQQxlNL7rFyfNc6vgEfARhJ+2pMUDnRxXFZw+vm2iI9zjYvHMeaI1zXqDqPcZfMQ
+ 9X1eolCQhILo1kFPXO3RtLLIdkp4txfl2csEcLNCg9yoTHOFBiW4E0otyZCXWMTv+zpcVQS
+ kyiSZZhUCUsyW+hq2gk1Z7ve+9VzjwFTXldjKIk33uoNhntgMVt0J+BDSRx5STUuATGD6Th
+ vTuHrmn6ESaoGaVvRgJ/LyHeqWRxl/6mFhlS2WwuyjD23oKF9RTJUSq4Oc+Q==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-442407
+Date: Tue, 22 Dec 2026 14:26:00 +0000
+Message-ID: <e3-test-0327@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+No immediate action is required.
+Here is the summary for invoice PL-442407 covering the HR account and the ven=
+dor onboarding checklist.
+Online copy: http://billing.partner-lab.test/invoices/PL-442407
+
+Thanks,
+Partner Lab Billing

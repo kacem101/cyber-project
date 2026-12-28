@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074900; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=PVVoWDWr68boHWxbBqKhBaNOma0Nb7Kvo5TCJz3+YbY=;
+ b=aVlRES4phPo4/YWPpXPMIH6RULRaUCZ0dsgwt8zAdKj0Fx5AqJoqsQLM8oEt3TkvTVy2o
+ bETsPY9zbxarmQuqmqUdcTW/VQmtcZjXZM2CVc+iAUY74/iEzh6gbPlKtkCNMHbZzYvL8KE
+ VQOOyZf2JYpUZGBilZ/CbLPMWwbmE2qET8IFVgBzZ2Yfn8iFoq1b8DuAZfSNXmunvFvxTcd
+ EbRJVjeROB5ZVdGGQfSY8mm4Jyiievaae6NWn+NKgJA6z0dxBiXzwpcX8ualrzkZlqMO2EV
+ 7jt7vFnzaxTyQtp0JVPQ+X5WCDLX92S7UwrAK14NK7Nm75CIKe/dcShCHYsA==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab briefing: research workshop
+Date: Sun, 20 Dec 2026 12:50:00 +0000
+Message-ID: <e3-dev-0231@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+This week's highlight is now online.
+This month's Partner Lab briefing covers the research workshop and the expens=
+e guidelines.
+Read the full briefing: http://partner-lab.test/updates/expense-guidelines-58=
+82
+
+Thank you,
+Partner Lab News

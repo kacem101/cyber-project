@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074907; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=CUuGeUFk8zEAIcU4GGb08+1udnrxv+iC+1rIy+XD0EY=;
+ b=KtyLjAKYCyzADL6KtxAHdxBfd3tWZoe4oj+nZQUwI8Ma+iCF+HLd2DtSDvr+aIsV6SVdw
+ f3YTRLLhRcL51LGB4pkCrXVcN0srATxCfhzAo2wd7o3QY4WoqZ6q5AqVpM69yZ29RoBzIF0
+ DkbQNq4jDpp5e8YL/ohvZfVs/9O/ecZUtg3UqdKnMxIKmAiG1pEg/NYrLcWak4545Vy476w
+ GvjLBjSTpsAln3eBFKYU4JPYiMb4z1hBbNl5WWjkoJobA+9N0IvwBzbpq4BnxkNFO7Odbon
+ Sa7GJc4EP9K+DHIWiU0UBudXItp1v8bjGQ9W2E5PiEVmgfP1qt8/eFdAsulA==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Billing update PL-470157 - Finance
+Date: Tue, 22 Dec 2026 12:08:00 +0000
+Message-ID: <e3-test-0189@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+Please review before Friday.
+Here is the summary for invoice PL-470157 covering the Finance account and th=
+e winter closure plan.
+Online copy: http://billing.partner-lab.test/invoices/PL-470157
+
+Thanks,
+Partner Lab Billing

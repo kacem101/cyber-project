@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074904; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=YBqc3C/BWnUqRfBJzC/PTp6olUx4ussuWEvhC74BFP0=;
+ b=UK2/HdDXZZt2JfpxKMA++oIDrgFq5KlvulKtlosfFRayF9GAsQ2v8hIUm26ysrFX/+hy6
+ g0/OV9lq2AKo5VhKU5wCzZI7A0bTBZBSrWBV0d9Ll9YjiWpV5l9sGRZ5cskoYk8K6kpVP01
+ eZ9MF2N15IxoRobjcyhi7SBCIcIycZuKrUw03vjNAB3GyIt6xSXN6ykWG4MYrmKa+fcSWCO
+ 66+hrU58g7TtPRPKLyPBxRyAe1JXA5/UuJkg35NAwW0Xycj7vnOCo16SHoNxCf3NPaKaILE
+ mc3izQhI5noA2dbJpF4+b0eX6BotF7S0XFTeQitY9nR3G+9yOpIApy8ViG8w==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab news - innovation grants
+Date: Tue, 22 Dec 2026 09:30:00 +0000
+Message-ID: <e3-test-0031@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+No action is needed if you have already registered.
+This month's Partner Lab briefing covers the innovation grants and the record=
+s retention notice.
+Read the full briefing: http://news.partner-lab.test/briefing/records-retenti=
+on-notice-7163
+
+Thank you,
+Partner Lab News

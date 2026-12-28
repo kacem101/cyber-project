@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074900; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=T3C2JmcioBNvxNAiB0FYjCmK9EdsU1TvSFSSe/JowVI=;
+ b=RgN77s6GfHL5DzzIbTw+WObzAiEsoHvtjPm/xdLFyjVKkshxzTqyyHQU2XqI+ilovy/vl
+ iaAorZ93/QxqjExwQfjtw4Jgam3gNdGVoeWD7T2WgFJhIZFlt3NX0QdDayq7H5mseu5INF/
+ edNxYBy4wiZGm0GV3qHqU2zJgiynQcd8Jhp/MIHBY5x3WnDWz85ipL9wgkDnInoP17wuZgc
+ xk27SZcJWQyxBNPkMHgG7Uh0dGW03doL9pOrh02o8U27KV66Bt+1Y3Aa4NJrwJnWcJTmlSF
+ FgfXKWJNfDzzOCTQ+ZVLJf2901H9qENyjSjIAshMdyLKtaPtA1OYpeoEpyvw==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-320069
+Date: Sun, 20 Dec 2026 11:56:00 +0000
+Message-ID: <e3-dev-0177@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+No immediate action is required.
+Here is the summary for invoice PL-320069 covering the Facilities account and=
+ the lab safety handbook.
+Online copy: http://billing.partner-lab.test/invoices/PL-320069
+
+Regards,
+Partner Lab Billing

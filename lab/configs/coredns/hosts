@@ -1,0 +1,9 @@
+# Lab service names resolved only by this CoreDNS instance (no external forwarder)
+10.77.0.53 dns.se-lab.test dns
+10.77.0.25 mail-gateway.se-lab.test mail-gateway mail.acme-lab.test
+10.77.0.27 rspamd.se-lab.test rspamd
+10.77.0.26 mailpit.se-lab.test mailpit
+10.77.0.70 policy-engine.se-lab.test policy-engine
+10.77.0.80 portal.se-lab.test portal portal.acme-lab.test portal.acme-l4b.test news.partner-lab.test billing.partner-lab.test
+10.77.0.40 sender-legit.se-lab.test sender-legit
+10.77.0.99 sender-sim.se-lab.test sender-sim

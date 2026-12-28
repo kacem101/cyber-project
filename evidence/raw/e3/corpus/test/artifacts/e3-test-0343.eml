@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=3HZRATUG/9aGtWuh16Y+bfr12/B3Gve/olqKJwMjNew=;
+ b=Ydf/ErnfsDwkzBSUW+ft90TAdSK1JPxFc6reehaH6ZNnnma+9BbJOGpLRWcmZNjnU1KBv
+ 2mgHHLZLJgq/vLQ+oGZYXLBmhConKr7+W/X5sxJ9FogInW//Ae6OVfhlu2UxkmVdh/N2/7J
+ 9mjaGB7lCoK1gn0m3ykbb6pZhauUVJX+EVS2olASQRL4acmWDeDIrLdF+YzUCg5gZq4CDy9
+ k5q5dq5MHtaoIZSfqHYEvMXJrsSWSFyoSK22WSS865mMRG7ewWkx4Fkd9M1il0N6n72qXjs
+ +qjEpXlzJ1inQ67ECVrliM+GqpTXoXWa0GoDWkoENBmHm2XAnl5HSEYOXprg==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab briefing: spring collaboration
+Date: Tue, 22 Dec 2026 14:42:00 +0000
+Message-ID: <e3-test-0343@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+No action is needed if you have already registered.
+This month's Partner Lab briefing covers the spring collaboration and the ven=
+dor onboarding checklist.
+Read the full briefing: http://news.partner-lab.test/briefing/vendor-onboardi=
+ng-checklist-5258
+
+Best,
+Partner Lab News

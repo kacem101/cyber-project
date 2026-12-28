@@ -1,0 +1,81 @@
+{
+  "recorded_at_utc": "2026-12-24T23:24:22.382659Z",
+  "positive_control": {
+    "host": "127.0.0.1",
+    "port": 18025,
+    "service": "nginx:alpine",
+    "expected": "connect"
+  },
+  "probes": [
+    {
+      "host": "127.0.0.1",
+      "port": 18025,
+      "connected": true,
+      "duration_ms": 18.5,
+      "error": null
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 25,
+      "connected": false,
+      "duration_ms": 2004.8,
+      "error": "TimeoutError('timed out')"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 80,
+      "connected": false,
+      "duration_ms": 2000.5,
+      "error": "TimeoutError('timed out')"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 53,
+      "connected": false,
+      "duration_ms": 2000.9,
+      "error": "TimeoutError('timed out')"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 8025,
+      "connected": false,
+      "duration_ms": 2004.0,
+      "error": "TimeoutError('timed out')"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 10025,
+      "connected": false,
+      "duration_ms": 2011.0,
+      "error": "TimeoutError('timed out')"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 11334,
+      "connected": false,
+      "duration_ms": 2004.5,
+      "error": "TimeoutError('timed out')"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 1025,
+      "connected": false,
+      "duration_ms": 2007.6,
+      "error": "TimeoutError('timed out')"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 11332,
+      "connected": false,
+      "duration_ms": 2002.7,
+      "error": "TimeoutError('timed out')"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 8080,
+      "connected": false,
+      "duration_ms": 2007.3,
+      "error": "TimeoutError('timed out')"
+    }
+  ]
+}

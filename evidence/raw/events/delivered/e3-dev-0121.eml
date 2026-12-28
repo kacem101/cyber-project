@@ -1,0 +1,65 @@
+Return-Path: <news@partner-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:22 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id A1BBE1DFD7B
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:22 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=partner-lab.test header.s=s1 header.b="M5+/kx8r";
+	spf=pass (mail.acme-lab.test: domain of news@partner-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=news@partner-lab.test;
+	dmarc=pass (policy=quarantine) header.from=partner-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=xwIM/5q6iglznILFcgtwyqyeZXp+PBnrLIu4JS1f8Kg=;
+ b=M5+/kx8rHewe2o+vm5Gb/Oy/9BGlbGCR3IurTa/6THuWLwkKV5v9hRxkJQ3Bz9IrkxgyG
+ hH5S+/CK2qSYXwh5zVkvjPeUAdFt0CJfRogJvWbl7qkbVIWcPFIs4fUXLmbuONqJTM1fp++
+ 5B8cyXdmr8Mm6DfaKwB1e5Z62vBaZw9XYYWvMWZI7pT/vqnXJkT79JIvvRfCHgpMvT2uuZ5
+ FxyP+Ys99rC8J1+PgIc5i2OWpZ+ilcw3okuqq9HVCxPBkIUmzj0QssL4eHuSJVEU9dxYyxF
+ 3VUah+aY5ILqeJ43tk+2bOuVdLBWcLL1GST7hEVYpZ1I50nvfmKOij5lf7Xw==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab briefing: spring collaboration
+Date: Sun, 20 Dec 2026 11:00:00 +0000
+Message-ID: <e3-dev-0121@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[86];
+	DMARC_POLICY_ALLOW(-0.50)[partner-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	R_DKIM_ALLOW(-0.10)[partner-lab.test:s=s1];
+	MISSING_XM_UA(0.00)[];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_DN_NONE(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	DKIM_TRACE(0.00)[partner-lab.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: A1BBE1DFD7B
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Dear staff,
+
+This week's highlight is now online.
+This month's Partner Lab briefing covers the spring collaboration and the win=
+ter closure plan.
+Read the full briefing: http://news.partner-lab.test/briefing/winter-closure-=
+plan-9580
+
+Thank you,
+Partner Lab News

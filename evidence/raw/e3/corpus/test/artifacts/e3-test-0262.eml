@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074908; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=kIq3zMB9e5m+czd5Q8Tmua/qixks0/Iiv6k5paqX6No=;
+ b=Lmwrme3luTX6TtAV8y3Ut/YK8cGAWdc9TztYEnWhEtGlQ2ECzOEu1TZIGYGuged4xVhm7
+ gHDmle5vQ9zWjvSV6lwg209XSKbdA1TolUdjUcVhOShzDBe8nwYIW8nMgzQ+CB+ClEWBT7w
+ 7e6bq5SrcKXWOQ67A8BDdF9MGY6p8JbekVclJ/n79lhwQ6VYRB0HS5ZqfyEE9RjDe4S465g
+ 4h8ATzRp5TtT67Rcp0jMe2d+uoX6RKhMc06EMuC4ICOz6ZAB3x5TtXM90HOVTabV/nREkmJ
+ MVqZqy9N3fgdVLQt8eFQho358fBHZG9pgIuF/nT9cSEQErf/AQe3e6xzXTnQ==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Calendar note: HR review
+Date: Tue, 22 Dec 2026 13:21:00 +0000
+Message-ID: <e3-test-0262@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello,
+
+You are invited to the HR planning session. No immediate action is required.
+Agenda: workshop schedule.
+Joining notes: http://portal.acme-lab.test/calendar/workshop-schedule-8011
+
+Regards,
+ACME Lab Scheduling

@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074904; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=d9ShGAU4ENlaECL2Qx918BI2dt9VlYprnTSYO6E7YkA=;
+ b=XYMSdfGKt2JHhDGDg0MFIZdQ7Xj4MkUPCU73TeFjpkQGLbROY3wPkxmTozFwyKdO9rjw9
+ LffV3n4YMWIzBu0B/DrgmywkSsysZnR2212wCcBNB8p73QOKF6EJXAfxt4icBXimHAkeFOJ
+ iJUvmI1A83k+MVtjxY9YzTgwSJEGWqr7iTyv45jsCktwntFC7lp+qnYJ2oCbDj4fIam7y9K
+ Oa/j+99DL/tTg70DNRxJosXg082IKPf/E25CgCVSOjfuV8zbsyMJP+Yue5yj8Oqn4Z5JKd5
+ Qe2TvNje26jSHhXNaxRneRYg2mLg3rClfGfK3hxx+WjHLGchvjKgOoBxVAow==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-859747
+Date: Sun, 20 Dec 2026 13:51:00 +0000
+Message-ID: <e3-dev-0292@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+Please check at your convenience.
+Here is the summary for invoice PL-859747 covering the Operations account and=
+ the benefits summary.
+A printed copy will follow.
+
+Regards,
+Partner Lab Billing

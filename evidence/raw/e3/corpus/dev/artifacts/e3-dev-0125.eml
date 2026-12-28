@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=2yz9Mngh+99i5C10zVG66NkHN/TMt8Nz0Ly6lzFsMu0=;
+ b=IsbsNxi7lV1m8LvGZcW+Zp0qenOPcKl9c8Z/wNtWNm4j1Fl30FqaS+ZxV4MH87KQtPRZo
+ OUz4BAsEbhj+hWBvbCn4LJ0+NmAtF898BkUri7Ng8Fc0smMlvNZV8w6UgPz3dvSKYm+Eujq
+ xubh5vazZzP9q+Tc/6rQcoJ46q2mUSpHuXPKWIlAlAiwB3a7nNF1DBrphbf8tX3aHkj+CHU
+ /2mQzZ2YZg227p9+kelTWLL50XaXV36dIXQ/+JXmOCmGPPKzv8/BGqQs1VnX5mzBdUSCrwa
+ xn4r9sfSVJKGVvJZ6IApSf2sDlTQ14crprH/zdq6T9L6AwSht7I9puvSK5yw==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-520218
+Date: Sun, 20 Dec 2026 11:04:00 +0000
+Message-ID: <e3-dev-0125@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+For your records this week.
+Here is the summary for invoice PL-520218 covering the HR account and the ven=
+dor onboarding checklist.
+Online copy: http://billing.partner-lab.test/invoices/PL-520218
+
+Best,
+Partner Lab Billing

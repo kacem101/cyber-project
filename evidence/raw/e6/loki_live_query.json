@@ -1,0 +1,175 @@
+{
+  "queried_at_utc": "2026-12-24T13:08:13Z",
+  "phase_label_values_last_1h": [
+    "e2",
+    "e3",
+    "live"
+  ],
+  "live_count_15m": 8,
+  "live_dmarc_nonpass_15m": 3,
+  "live_lookalike_15m": 2,
+  "all_phase_count_15m": 813,
+  "live_entries": [
+    {
+      "loki_ts_ns": "1798116107626612956",
+      "artifact_id": "e6-live-05",
+      "timestamp_utc": "2026-12-24T01:45:18.831Z",
+      "dmarc": "pass",
+      "lookalike_from_domain": 0,
+      "from_domain": "partner-lab.test",
+      "source_ip": "10.77.0.40",
+      "d3_risk": 4.1
+    },
+    {
+      "loki_ts_ns": "1798116107629347558",
+      "artifact_id": "e6-live-01",
+      "timestamp_utc": "2026-12-24T01:45:18.914Z",
+      "dmarc": "pass",
+      "lookalike_from_domain": 0,
+      "from_domain": "acme-lab.test",
+      "source_ip": "10.77.0.40",
+      "d3_risk": -0.9
+    },
+    {
+      "loki_ts_ns": "1798116107629395804",
+      "artifact_id": "e6-live-06",
+      "timestamp_utc": "2026-12-24T01:45:19.540Z",
+      "dmarc": "pass",
+      "lookalike_from_domain": 0,
+      "from_domain": "acme-lab.test",
+      "source_ip": "10.77.0.40",
+      "d3_risk": -0.9
+    },
+    {
+      "loki_ts_ns": "1798116107630145929",
+      "artifact_id": "e6-live-08",
+      "timestamp_utc": "2026-12-24T01:45:21.270Z",
+      "dmarc": "pass",
+      "lookalike_from_domain": 1,
+      "from_domain": "acme-l4b.test",
+      "source_ip": "10.77.0.99",
+      "d3_risk": 6.1
+    },
+    {
+      "loki_ts_ns": "1798116107630164872",
+      "artifact_id": "e6-live-07",
+      "timestamp_utc": "2026-12-24T01:45:21.303Z",
+      "dmarc": "fail",
+      "lookalike_from_domain": 0,
+      "from_domain": "acme-lab.test",
+      "source_ip": "10.77.0.99",
+      "d3_risk": 14.0
+    },
+    {
+      "loki_ts_ns": "1798116107631231336",
+      "artifact_id": "e6-live-04",
+      "timestamp_utc": "2026-12-24T01:45:21.339Z",
+      "dmarc": "fail",
+      "lookalike_from_domain": 0,
+      "from_domain": "acme-lab.test",
+      "source_ip": "10.77.0.99",
+      "d3_risk": 15.0
+    },
+    {
+      "loki_ts_ns": "1798116107699731064",
+      "artifact_id": "e6-live-03",
+      "timestamp_utc": "2026-12-24T01:45:21.378Z",
+      "dmarc": "pass",
+      "lookalike_from_domain": 1,
+      "from_domain": "acme-l4b.test",
+      "source_ip": "10.77.0.99",
+      "d3_risk": 6.1
+    },
+    {
+      "loki_ts_ns": "1798116107703419738",
+      "artifact_id": "e6-live-02",
+      "timestamp_utc": "2026-12-24T01:45:21.411Z",
+      "dmarc": "fail",
+      "lookalike_from_domain": 0,
+      "from_domain": "acme-lab.test",
+      "source_ip": "10.77.0.99",
+      "d3_risk": 14.0
+    },
+    {
+      "loki_ts_ns": "1798117621415715632",
+      "artifact_id": "e6-live-05",
+      "timestamp_utc": "2026-12-24T01:45:18.831Z",
+      "dmarc": "pass",
+      "lookalike_from_domain": 0,
+      "from_domain": "partner-lab.test",
+      "source_ip": "10.77.0.40",
+      "d3_risk": 4.1
+    },
+    {
+      "loki_ts_ns": "1798117621416250878",
+      "artifact_id": "e6-live-01",
+      "timestamp_utc": "2026-12-24T01:45:18.914Z",
+      "dmarc": "pass",
+      "lookalike_from_domain": 0,
+      "from_domain": "acme-lab.test",
+      "source_ip": "10.77.0.40",
+      "d3_risk": -0.9
+    },
+    {
+      "loki_ts_ns": "1798117621416278336",
+      "artifact_id": "e6-live-06",
+      "timestamp_utc": "2026-12-24T01:45:19.540Z",
+      "dmarc": "pass",
+      "lookalike_from_domain": 0,
+      "from_domain": "acme-lab.test",
+      "source_ip": "10.77.0.40",
+      "d3_risk": -0.9
+    },
+    {
+      "loki_ts_ns": "1798117621416790562",
+      "artifact_id": "e6-live-08",
+      "timestamp_utc": "2026-12-24T01:45:21.270Z",
+      "dmarc": "pass",
+      "lookalike_from_domain": 1,
+      "from_domain": "acme-l4b.test",
+      "source_ip": "10.77.0.99",
+      "d3_risk": 6.1
+    },
+    {
+      "loki_ts_ns": "1798117621416843633",
+      "artifact_id": "e6-live-07",
+      "timestamp_utc": "2026-12-24T01:45:21.303Z",
+      "dmarc": "fail",
+      "lookalike_from_domain": 0,
+      "from_domain": "acme-lab.test",
+      "source_ip": "10.77.0.99",
+      "d3_risk": 14.0
+    },
+    {
+      "loki_ts_ns": "1798117621417481860",
+      "artifact_id": "e6-live-04",
+      "timestamp_utc": "2026-12-24T01:45:21.339Z",
+      "dmarc": "fail",
+      "lookalike_from_domain": 0,
+      "from_domain": "acme-lab.test",
+      "source_ip": "10.77.0.99",
+      "d3_risk": 15.0
+    },
+    {
+      "loki_ts_ns": "1798117621417487996",
+      "artifact_id": "e6-live-03",
+      "timestamp_utc": "2026-12-24T01:45:21.378Z",
+      "dmarc": "pass",
+      "lookalike_from_domain": 1,
+      "from_domain": "acme-l4b.test",
+      "source_ip": "10.77.0.99",
+      "d3_risk": 6.1
+    },
+    {
+      "loki_ts_ns": "1798117621418758223",
+      "artifact_id": "e6-live-02",
+      "timestamp_utc": "2026-12-24T01:45:21.411Z",
+      "dmarc": "fail",
+      "lookalike_from_domain": 0,
+      "from_domain": "acme-lab.test",
+      "source_ip": "10.77.0.99",
+      "d3_risk": 14.0
+    }
+  ],
+  "live_entries_count": 16
+}

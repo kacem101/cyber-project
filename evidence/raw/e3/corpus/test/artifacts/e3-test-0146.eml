@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074906; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=4DLsuel89OIYoA9rzlmtjA8fA9jOeZepXeFP4JZdM8M=;
+ b=nwXNQwNdITHHewKIvfIZB1/L5fnR95+dYwiwpO+VSZEa3UzVNwhdJeHizOzAXdbJC0vDu
+ tjLUjjrHhKyGV/zWEh8AqLJ90ldgjUJ2R+4+feNwHipwmiy9KigNecd2jaVqsobwhvE5io6
+ gFRhh/yWtziyOAT6tucUL3/Zw3OsEL9O+YOKml6Oju9ZWlq02eCk3d8MF4lu4cUa/1K4cc6
+ 52sALRbKBxx5rZ2e6tEL3QoKckq40besWuI8ZV+1XK4vW5eaNe8J3yGPp3Oyw8RqR+96CmD
+ RPtYAcGfgNxRA8JO/c3Gs2QD5tFNW3BsBCQuYpSrfaxlOOFewCIzGDkd8IMw==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Calendar note: Operations review
+Date: Tue, 22 Dec 2026 11:25:00 +0000
+Message-ID: <e3-test-0146@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+You are invited to the Operations planning session. Please review before end =
+of day.
+Agenda: equipment return form.
+Joining notes: http://portal.acme-lab.test/calendar/equipment-return-form-2331
+
+Best,
+ACME Lab Scheduling

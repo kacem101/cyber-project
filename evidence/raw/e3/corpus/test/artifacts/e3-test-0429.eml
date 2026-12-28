@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074911; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=RKnuYhjktBYqIHQKeyK327CR1//QVVLeLtqG1PnSkBQ=;
+ b=SthwQDWQyqc9LH7Xbi97gdds3Sgnm30I8S1PDBzD57zHB8ZSzQA53I3q4aVLs4fGhsLTD
+ attj3c3LDGAKdmF8MkN8mwy2GNK8anbKiZ8R2S4iGrrfrButCg6eqsCMO9nXrCIiC3wbtid
+ ZOZrUVeQR8BLO7vW49gE8GBOeHCuyzjUYRo0Xh3ZDh1PQWCl9qa1srZJvDmU5xoGr5e28AT
+ +hNhslm4JpwShYV8caBpmCD8H7ZzRppl+uc1mEajJNLUiTtJhoYVYbtutenFgf+vXv+BB8L
+ 7cQxoxNEdOzpMKncabkMRt+D3X7fReyt8k6EgyU8e3uz49Vn944y+dDoUFrQ==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab briefing: research workshop
+Date: Tue, 22 Dec 2026 16:08:00 +0000
+Message-ID: <e3-test-0429@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+No action is needed if you have already registered.
+This month's Partner Lab briefing covers the research workshop and the benefi=
+ts summary.
+Read the full briefing: http://partner-lab.test/updates/benefits-summary-5710
+
+Regards,
+Partner Lab News

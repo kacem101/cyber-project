@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=3Vw4L1W26Fu6AYjOoP+kusl0amzejBR/mFYFkX0X8g0=;
+ b=JormrRcLxmuCnrR3Bv4X+jKww5vgF7Qs1qUh2ABTVLhSf2uaNWaSMw1ceNWacybthS87Y
+ k3nBh37lHD1l3srkgfTf5i9eEVpPZk6NkILnFo2qoeBoeqwJDfXVGB9tZ2x6SHa3K0jSXu9
+ xpBWDTEGs309UN78fO/ym98UvNey2QodVaN4DWUB8Qd6tNb+2J4fWYLpJmUTpKiBssO6vN1
+ VcII5lrIeV4E1CSU/IboB7VAkNd0NlzQ86e4nKJhGww25LKrTUp1YxDnAbQb/stV8YlOpm2
+ PfuMMo4wPKM8CWeyZVLZY30Q6qv7213mGVkWaGnLMMUS1/rIT4munu4ovTWA==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Calendar note: Procurement review
+Date: Tue, 22 Dec 2026 14:24:00 +0000
+Message-ID: <e3-test-0325@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+You are invited to the Procurement planning session. No immediate action is r=
+equired.
+Agenda: Q4 travel policy.
+Joining notes: http://portal.acme-lab.test/calendar/q4-travel-policy-5589
+
+Thank you,
+ACME Lab Scheduling

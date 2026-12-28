@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074905; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=hbNkhOON6MlgJSrcScdyRWt9/43jPmg9LUSVZXwlVxY=;
+ b=gM7r/hfUKIt4zgSsxP5GiP+8+PzR9gY4YXLAvlwunr94tqlZTFZoABmHndZQqcXcUojoj
+ sf3qh2iSeBgsLF81TaQ8zWyMTfKvdHFGKsFeGQO0qZOUdLhxYBxF+4SruGTjMMozR0X8hFN
+ SOMfkwhAp8go8Wb/9opQ2iCylvwupe7XuJMEgCgPcGFD1NUSTtfdVSLTcFbv9jXLO/bXa1t
+ sJAmxgKtZtn9hSeybFXjLpi5ziF1JOGstzzyf5plnuqgCrkFJI5G+1MFv8dP0pKtYhwRkOe
+ QL1v8B38fR6wAbmbd5OHlpFBKxyBAyr1PTMC3svGEviKCzMNAF7MJvyvlNUA==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Invitation: Procurement planning session
+Date: Tue, 22 Dec 2026 10:20:00 +0000
+Message-ID: <e3-test-0081@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+You are invited to the Procurement planning session. Reminder: please review =
+at your convenience.
+Agenda: expense guidelines.
+Joining notes: http://portal.acme-lab.test/calendar/expense-guidelines-5169
+
+Thanks,
+ACME Lab Scheduling

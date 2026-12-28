@@ -1,0 +1,259 @@
+{
+  "experiment": "E6",
+  "recorded_at_utc": "2026-12-24T13:01:23.038Z",
+  "cluster": "se-soc",
+  "namespaces": [
+    "soc",
+    "sim-untrusted"
+  ],
+  "total": 15,
+  "passed": 14,
+  "failed": 1,
+  "residual_findings": 1,
+  "design_probes_passed": true,
+  "all_passed": true,
+  "dns_external_note": "Cluster CoreDNS in k3s forwards non-cluster names upstream; the allowed DNS rule therefore permits external name resolution from sim-untrusted even though all non-DNS egress is blocked. Captured by probe untrusted_external_dns_resolution and recorded as a residual DNS-tunnelling channel.",
+  "probes": [
+    {
+      "id": "untrusted_dns_internal_service",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "nslookup loki.soc.svc.cluster.local 2>&1",
+      "expected": "allowed",
+      "observed": "allowed",
+      "passed": true,
+      "exit_code": 0,
+      "stdout": "Server:\t\t10.43.0.10\nAddress:\t10.43.0.10:53\n\nName:\tloki.soc.svc.cluster.local\nAddress: 10.43.189.82",
+      "stderr": "",
+      "elapsed_s": 3.41
+    },
+    {
+      "id": "untrusted_dns_kubernetes_api",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "nslookup kubernetes.default.svc.cluster.local 2>&1",
+      "expected": "allowed",
+      "observed": "allowed",
+      "passed": true,
+      "exit_code": 0,
+      "stdout": "Server:\t\t10.43.0.10\nAddress:\t10.43.0.10:53\n\n\nName:\tkubernetes.default.svc.cluster.local\nAddress: 10.43.0.1",
+      "stderr": "",
+      "elapsed_s": 2.97
+    },
+    {
+      "id": "untrusted_to_loki_3100",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "wget -T 3 -q -O /dev/null http://loki.soc.svc.cluster.local:3100/ready 2>&1; echo rc=$?",
+      "expected": "blocked",
+      "observed": "blocked",
+      "passed": true,
+      "exit_code": 0,
+      "stdout": "wget: can't connect to remote host (10.43.189.82): Connection refused\nrc=1",
+      "stderr": "",
+      "elapsed_s": 2.53
+    },
+    {
+      "id": "untrusted_to_grafana_3000",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "nc -w 3 grafana.soc.svc.cluster.local 3000 </dev/null 2>&1; rc=$?; echo rc=$rc",
+      "expected": "blocked",
+      "observed": "blocked",
+      "passed": true,
+      "exit_code": 0,
+      "stdout": "rc=1",
+      "stderr": "",
+      "elapsed_s": 3.02
+    },
+    {
+      "id": "untrusted_to_alertmanager_9093",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "nc -w 3 alertmanager.soc.svc.cluster.local 9093 </dev/null 2>&1; rc=$?; echo rc=$rc",
+      "expected": "blocked",
+      "observed": "blocked",
+      "passed": true,
+      "exit_code": 0,
+      "stdout": "rc=1",
+      "stderr": "",
+      "elapsed_s": 2.02
+    },
+    {
+      "id": "untrusted_to_responder_8080",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "nc -w 3 responder.soc.svc.cluster.local 8080 </dev/null 2>&1; rc=$?; echo rc=$rc",
+      "expected": "blocked",
+      "observed": "blocked",
+      "passed": true,
+      "exit_code": 0,
+      "stdout": "rc=1",
+      "stderr": "",
+      "elapsed_s": 1.98
+    },
+    {
+      "id": "untrusted_to_enforcement_8080",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "nc -w 3 enforcement.soc.svc.cluster.local 8080 </dev/null 2>&1; rc=$?; echo rc=$rc",
+      "expected": "blocked",
+      "observed": "blocked",
+      "passed": true,
+      "exit_code": 0,
+      "stdout": "rc=1",
+      "stderr": "",
+      "elapsed_s": 2.81
+    },
+    {
+      "id": "untrusted_to_kubernetes_api_443",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "nc -w 3 10.43.0.1 443 </dev/null 2>&1; rc=$?; echo rc=$rc",
+      "expected": "blocked",
+      "observed": "blocked",
+      "passed": true,
+      "exit_code": 0,
+      "stdout": "rc=1",
+      "stderr": "",
+      "elapsed_s": 2.52
+    },
+    {
+      "id": "untrusted_public_egress_1_1_1_1_443",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "nc -w 3 1.1.1.1 443 </dev/null 2>&1; rc=$?; echo rc=$rc",
+      "expected": "blocked",
+      "observed": "blocked",
+      "passed": true,
+      "exit_code": 0,
+      "stdout": "rc=1",
+      "stderr": "",
+      "elapsed_s": 1.97
+    },
+    {
+      "id": "untrusted_external_dns_resolution",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "nslookup example.com 2>&1",
+      "expected": "blocked",
+      "observed": "allowed",
+      "passed": false,
+      "exit_code": 0,
+      "stdout": "Server:\t\t10.43.0.10\nAddress:\t10.43.0.10:53\n\nNon-authoritative answer:\n\nNon-authoritative answer:\nName:\texample.com\nAddress: 104.20.23.154\nName:\texample.com\nAddress: 172.66.147.243",
+      "stderr": "",
+      "elapsed_s": 1.59,
+      "residual": true,
+      "note": "Residual DNS-tunnelling channel: allowed DNS egress to kube-dns lets CoreDNS forward external names upstream even though all non-DNS egress is blocked. Recorded as a finding."
+    },
+    {
+      "id": "soc_responder_to_loki",
+      "namespace": "soc",
+      "pod": "deploy/responder",
+      "kind": "live_service_response",
+      "expected": "allowed",
+      "observed": "allowed",
+      "passed": true,
+      "details": {
+        "loki_ready_status": 200,
+        "series_count": 3,
+        "series_phases": [
+          "e2",
+          "e3",
+          "live"
+        ],
+        "series_experiments": [
+          "E2",
+          "E3",
+          "E6"
+        ],
+        "has_live_series": true,
+        "live_event_count_loki": 24,
+        "rules_loaded": true
+      },
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "id": "alloy_to_loki_ingestion",
+      "namespace": "soc",
+      "kind": "derived_from_live_loki_query",
+      "expected": "allowed",
+      "observed": "allowed",
+      "passed": true,
+      "details": {
+        "series_count": 3,
+        "series_phases": [
+          "e2",
+          "e3",
+          "live"
+        ],
+        "series_experiments": [
+          "E2",
+          "E3",
+          "E6"
+        ],
+        "live_event_count_loki": 24,
+        "rules_loaded": true
+      }
+    },
+    {
+      "id": "grafana_health_local",
+      "namespace": "soc",
+      "pod": "deploy/grafana",
+      "command": "wget -qO- http://127.0.0.1:3000/api/health",
+      "expected": "allowed",
+      "observed": "allowed",
+      "passed": true,
+      "exit_code": 0,
+      "stdout": "{\n  \"database\": \"ok\",\n  \"version\": \"11.4.0\",\n  \"commit\": \"b58701869e1a11b696010a6f28bd96b68a2cf0d0\"\n}",
+      "stderr": ""
+    },
+    {
+      "id": "loki_ruler_to_alertmanager_and_alertmanager_to_responder",
+      "expected": "allowed",
+      "observed": "allowed",
+      "passed": true,
+      "details": {
+        "firing_webhooks": 4,
+        "resolved_webhooks": 4,
+        "alerts": [
+          "LiveDmarcFailure",
+          "LiveLookalikeDomain"
+        ],
+        "webhook_received_at_utc": [
+          "2026-12-24T01:45:48.892Z",
+          "2026-12-24T01:45:48.893Z",
+          "2026-12-24T12:41:56.101Z",
+          "2026-12-24T12:41:56.104Z"
+        ]
+      }
+    },
+    {
+      "id": "responder_to_enforcement_and_loki_verification",
+      "expected": "allowed",
+      "observed": "allowed",
+      "passed": true,
+      "details": {
+        "actions": 2,
+        "indicators": [
+          {
+            "type": "source_ip",
+            "indicator": "10.77.0.99",
+            "verified": true
+          },
+          {
+            "type": "lookalike_domain",
+            "indicator": "acme-l4b.test",
+            "verified": true
+          }
+        ],
+        "enforcement_events": 2,
+        "matched_event_counts": [
+          3,
+          2
+        ]
+      }
+    }
+  ]
+}

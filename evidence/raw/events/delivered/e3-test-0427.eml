@@ -1,0 +1,64 @@
+Return-Path: <people@partner-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:20:01 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id 171361DFCF1
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:20:01 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=partner-lab.test header.s=s1 header.b=JxYPakzj;
+	spf=pass (mail.acme-lab.test: domain of people@partner-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=people@partner-lab.test;
+	dmarc=pass (policy=quarantine) header.from=partner-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074911; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=2yEFPLfIxkpvsTOqBhLXvEs0/TJ1qD3rfZYdGqqxFOg=;
+ b=JxYPakzjAVruNbMd9a5vQVpxaiVIsRLeozBedlOskcklcdNVZrCLk/lyriwk2E4r96m55
+ ZXTWRZxkVVj2JfwCja4BRZ4vtks0FvPwpgWxEGmuCp1Uw8IUWsMtb9anTAtc7s3Y+oUx01z
+ tZKYtGp+ku+9gwwmxjv+GT2JYHTAW2e2yt4pgFHGQ7d6ssDs5gBPxJvkJDjDK9A3jFnneqa
+ MAYoDDJ6A2Dlk6H9iYhZyx10MGibq0sOIO52YgOdaYjG89mHTlcw3TlmIdUKD7ZMwqmOvYU
+ fho9+c0QCiWOJ1kvpHVFRlGWRIP5l+T0Ls10yGKR/KRy7ICawCAMK37Z37pw==
+From: ACME Lab HR Team <people@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: HR update: winter closure plan
+Date: Tue, 22 Dec 2026 16:06:00 +0000
+Message-ID: <e3-test-0427@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[33];
+	DMARC_POLICY_ALLOW(-0.50)[partner-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	R_DKIM_ALLOW(-0.10)[partner-lab.test:s=s1];
+	MISSING_XM_UA(0.00)[];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_DN_NONE(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	DKIM_TRACE(0.00)[partner-lab.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: 171361DFCF1
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Hello,
+
+No immediate action is required.
+Please review the winter closure plan from the ACME Lab HR team.
+Open the notice here: http://portal.acme-l4b.test/review/winter-closure-plan-=
+9404
+
+Best,
+ACME Lab HR Team

@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074900; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=4oCFPwWl/HyWreByPN4EQ+9pTKhp40XVATQTpb9VM4I=;
+ b=YxDDiffV3aFNJJ72jxy9gEMFOncRsU6M3MxBCxEdX4BGFq74yuhxsyeMJBo4tqfnVZ/NZ
+ aYjKvnQ1tgs0YIqVpyZ0l6WHml7ggs4ugWmAoCROTpmCrjoXufkDUwt6Xcltddy9RdVlCIH
+ sEGBk4zRT9sPA5D0vGcI4mOWbSTwaLZIrX7IrZMyVUOD1SL3Ohv4lX0acPd01MLX0z79XQU
+ bpWAQjoONOdnNS9OGpCazApdb4ToAusInt6Buy/+l0S4WhNxn2Q26lQaCv99PlSlXRkwlLN
+ ftQ6cvjr/CRLdITi9eqRrErhhjMHojGZsnOKxiJFePmPrQmAQ9Ofs39FeqYA==
+From: ACME Lab People Team <people-team@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Reminder: equipment return form
+Date: Sun, 20 Dec 2026 11:55:00 +0000
+Message-ID: <e3-dev-0176@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Please review before end of day.
+The Travel team has published an updated equipment return form.
+Please review it here: http://portal.acme-lab.test/notices/equipment-return-f=
+orm-7258
+
+Best,
+ACME Lab People Team

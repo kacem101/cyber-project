@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074905; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=fvXYZjU9ruYnNeh9Aspqd3ZRZdVGQraJI5in+oUXlU8=;
+ b=GCVyY9hKnCRBC15l2modAJ20gShG/2r6Nz1ptwxZgFyTsO98LimeFpvoq6xU3xuskUw3p
+ dhu/AUoMpt0rMmORWbXcywpRFnT1E6dxNGDnVhH0iFSintoR980tdvLvkZL3Jf6jAEZKPfs
+ DTfrGY5KxjcT9OZ3wqjbUWH7h+/wi8JJpTfT2+6asS9xikUoBbhh/5mpjt86D3yN0tOuyI9
+ Z70kB2t0BeCdWAcCMS9cgXMeQ1tsiCto3Tgcig7wMXg5v6IxG0jheBHk/7z7+HdJ2kFwGey
+ 6XQU9fsS03XK3eJeXW6jYRob1bypKHVyjnPdvDs115YdIF8rK9TKBvez8nnQ==
+From: ACME Lab People Team <people@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Updated winter closure plan
+Date: Tue, 22 Dec 2026 10:40:00 +0000
+Message-ID: <e3-test-0101@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+No immediate action is required.
+The People Team has posted the latest winter closure plan for Procurement.
+Review the details here: http://portal.acme-lab.test/policies/winter-closure-=
+plan-6934
+
+Best,
+ACME Lab People Team

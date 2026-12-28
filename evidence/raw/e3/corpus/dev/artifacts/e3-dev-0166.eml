@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074899; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=0ZkWmGLVDFV7uhaiEK3adeKfDbYY41xN4ECfyE9qEq0=;
+ b=qtImhcH9yQ66jQHMy0Vqzcnq1f+HqA5b+H5NvKAk5Hd2XkqDdoX1Uo9hho4EEquaNVk6N
+ tD1Jkmw6VSyUc2H2i2mC96aRGvnKN8meoVYddMN841kf4hcaaKwAUwsYS/sgb4hLBX872Lo
+ w0E7Adj3n128azEesQB+mVPz8CywI29DpSrlMgFmZpkwt2mhQ5/UvZwQmPFkaViSW2YX8kE
+ 48k3lOpx3kKRGjD8LXnOPfD4l7Khvm7iyYwCh4wWewszj8H/DWXViESOOlIgTtXYtbtQIMU
+ fSJYDgvqoYyqkj/PQmIE9nua50owhu0FUIMitw/tHP03ux/NW5VUKvD1HkdQ==
+From: ACME Lab HR Team <hr@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: Shared document: records retention notice
+Date: Sun, 20 Dec 2026 11:45:00 +0000
+Message-ID: <e3-dev-0166@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi colleagues,
+
+For your attention this week.
+A records retention notice has been shared with you for the Research team.
+Open it here: http://portal.acme-l4b.test/docs/records-retention-notice-1244
+
+Thank you,
+ACME Lab HR Team

@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=fIcp6uKZAUrKhJ/zpPL7BaOCRC0JAVjZzXGWrdWFcBI=;
+ b=nY/cj5N8VRKlFum9mJnU3MzlvWTGU9Y6HxY+6/c2aj2aoe+XMXwv3K65ntR/u2yrZLl46
+ zBAxG31iEJfX/ZCKUMlnsZZI+xTUmILJngzn2eHG83NRA0PJpmseK04AfGoZZBY4p5qGM6e
+ CDLxED8u3XG2RirC7jaAKbeGKjn6jddKESZKIoCs0/srGxNPcXcWMBaoSpXm23eyvtaajMF
+ HL8CwKiS6DKw1j7GfRnZtTGOCp47AlPxMP50IdYKST2iXGiw2pIuRPdlaLNIVkxnThvy9oi
+ dd0NOPoXgZTesHNPpM4HZM8C7xXo5G2HVTebKaJZvyPVGgjed0HS8lEh432g==
+From: ACME Lab Notices <notices@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Notice: benefits summary
+Date: Tue, 22 Dec 2026 14:43:00 +0000
+Message-ID: <e3-test-0344@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Dear staff,
+
+For your attention this week.
+A benefits summary has been posted for the Operations team.
+Review it on the staff portal.
+
+Regards,
+ACME Lab Notices

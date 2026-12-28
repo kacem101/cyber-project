@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074897; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=Lht3s+qPvOS6tyac61rEeHNONv0rFufdxzLztHzMUx8=;
+ b=DSzrj/2Fw+TKCVmZKUxATYnMD9EAuBkaItCIU6pN3wLbGzpyjwUuZegh2SgV7Q+s09VJB
+ 9GGN5TuX4XgtJkp6wrupP0bdDR1c0xJvd2DeDAKCZ98Kp62+SwVUzvlHTuQEKqFdlHcyrF9
+ l5MxPutUpLo8vKcG/eIQUorlLHuZ/g3tYE8tJjxbGQXoVxz+5h44NgrkJ7AeY4+MbdQD5KC
+ OHXLFUSlrbywlzT0jFlkw+UTbhVws4SP2Us3aEnth/cR4Ck2haFrAfONCFXyUu124cmIGLR
+ 8p51V9CFKM/+FSuSuIODBeqcSABYl54OAiyOmVS3yyAB7iAHh0Qosbc91cRA==
+From: ACME Lab IT Support <support@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: HR notice: equipment return form
+Date: Sun, 20 Dec 2026 09:13:00 +0000
+Message-ID: <e3-dev-0014@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi colleagues,
+
+For your attention this week.
+A equipment return form has been shared with you for the HR team.
+Open it here: http://portal.acme-l4b.test/docs/equipment-return-form-5257
+
+Thanks,
+ACME Lab IT Support

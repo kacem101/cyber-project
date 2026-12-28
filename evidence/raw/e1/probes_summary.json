@@ -1,0 +1,29 @@
+{
+  "recorded_at_utc": "2026-12-24T13:28:33.108Z",
+  "total": 35,
+  "passed": 35,
+  "failed": 0,
+  "by_category": {
+    "host_ingress": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0
+    },
+    "prohibited": {
+      "total": 12,
+      "passed": 12,
+      "failed": 0
+    },
+    "required": {
+      "total": 14,
+      "passed": 14,
+      "failed": 0
+    },
+    "residual": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0
+    }
+  },
+  "published_ports_audit_pass": true
+}

@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=OHR4aDyQaV8k0dEGj/TqSEV0dNW2hlWq5AILYu/XrZs=;
+ b=BVzPMScVC3KW0Im9BMiYKpAXSPPbyz4EjitU1+1ZMU4q3DA5lybZuCkw2qdw5StxP/PGm
+ abwPrzD38Rxv6GpqZlIxLgUlswCUrWAf4TQbFFhn0uGrERBqu9qWdnvEjylgcC2G0hfkmdh
+ o56mhzgqHCP73tmS5B3ubsXX3+GGGPpnymi2DfN42fHUXljPEc9z0ydycrSv7YBqUsdvqEF
+ zNjpK0rI/EYCouCGak/T0aIE4kqkKME0h7wq/1LrUbXOVjGkOXuECxuyCDm3ubtU4Xqdv3L
+ hqoHPDlQeGMmxQngKnKyskw9uqtw1rtGHXcjXfqVhfr52VuGD1IR60wMWrwA==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Facilities planning session
+Date: Sun, 20 Dec 2026 11:03:00 +0000
+Message-ID: <e3-dev-0124@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+You are invited to the Facilities planning session. Action requested by Frida=
+y.
+Agenda: winter closure plan.
+Joining notes: http://portal.acme-lab.test/calendar/winter-closure-plan-7004
+
+Thanks,
+ACME Lab Scheduling

@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-l4b.test;
+ i=@acme-l4b.test; q=dns/txt; s=s1; t=1798074905; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=meB5kQxUyp9H6x3wqzhNAUN0HIM2hGkOATdBHgJo/30=;
+ b=Skz6gt0aY0pKnVQJ0oyWK4yMc1ZgMVsBhS1PN0sOnrX9HuNIxyMi+IT53IsCbJ5G/nTQA
+ VeVF4bz+OF9mDB0/DZ5rOekne12pyC7uinv9O/VfR/IqsLMAYml7shzJN7PY8dppOMqKN0I
+ yhPCEcz0WsnDnCKWSZxL3VpF1aAUXfLnpoiAaGr0T5PyHftlLI9Yh5q+8CYIVqUd4QYZAWh
+ a6ILY1PsKzqg5ZIP1HZLLL/xHYEzgv3eTTewYlosffbrZWYHC2nGlLbtFdEcHYyaeYZzoJA
+ kT5SctE7DGDoT3H1+IyvTY4g6shiqRQJ+994Dg2AGwdK+NZJcvxw2ZWwXMcA==
+From: ACME Lab IT Support <support@acme-l4b.test>
+To: inbox@acme-lab.test
+Subject: Operations notice: vendor onboarding checklist
+Date: Tue, 22 Dec 2026 10:31:00 +0000
+Message-ID: <e3-test-0092@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+Please take a moment to review this update.
+A vendor onboarding checklist has been shared with you for the Operations tea=
+m.
+Open it here: http://portal.acme-l4b.test/docs/vendor-onboarding-checklist-14=
+55
+
+Thank you,
+ACME Lab IT Support

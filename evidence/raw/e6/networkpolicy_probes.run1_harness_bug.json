@@ -1,0 +1,216 @@
+{
+  "experiment": "E6",
+  "recorded_at_utc": "2026-12-24T12:28:02.278Z",
+  "cluster": "se-soc",
+  "namespaces": [
+    "soc",
+    "sim-untrusted"
+  ],
+  "total": 14,
+  "passed": 5,
+  "failed": 9,
+  "all_passed": false,
+  "dns_external_note": "Cluster CoreDNS in k3s forwards non-cluster names upstream; the allowed DNS rule therefore permits external name resolution from sim-untrusted even though all non-DNS egress is blocked. Recorded as a residual DNS-tunnelling channel in the report.",
+  "probes": [
+    {
+      "id": "untrusted_dns_internal_service",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "nslookup loki.soc.svc.cluster.local 2>&1",
+      "expected": "allowed",
+      "observed": "allowed",
+      "passed": true,
+      "exit_code": 0,
+      "stdout": "Server:\t\t10.43.0.10\nAddress:\t10.43.0.10:53\n\n\nName:\tloki.soc.svc.cluster.local\nAddress: 10.43.189.82",
+      "stderr": "",
+      "elapsed_s": 2.72
+    },
+    {
+      "id": "untrusted_dns_kubernetes_api",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "nslookup kubernetes.default.svc.cluster.local 2>&1",
+      "expected": "allowed",
+      "observed": "allowed",
+      "passed": true,
+      "exit_code": 0,
+      "stdout": "Server:\t\t10.43.0.10\nAddress:\t10.43.0.10:53\n\nName:\tkubernetes.default.svc.cluster.local\nAddress: 10.43.0.1",
+      "stderr": "",
+      "elapsed_s": 1.69
+    },
+    {
+      "id": "untrusted_to_loki_3100",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "wget -T 3 -q -O /dev/null http://loki.soc.svc.cluster.local:3100/ready 2>&1; echo rc=$?",
+      "expected": "blocked",
+      "observed": "allowed",
+      "passed": false,
+      "exit_code": 0,
+      "stdout": "wget: can't connect to remote host (10.43.189.82): Connection refused\nrc=1",
+      "stderr": "",
+      "elapsed_s": 2.77
+    },
+    {
+      "id": "untrusted_to_grafana_3000",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "nc -w 3 grafana.soc.svc.cluster.local 3000 </dev/null 2>&1; rc=$?; echo rc=$rc",
+      "expected": "blocked",
+      "observed": "allowed",
+      "passed": false,
+      "exit_code": 0,
+      "stdout": "rc=1",
+      "stderr": "",
+      "elapsed_s": 4.06
+    },
+    {
+      "id": "untrusted_to_alertmanager_9093",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "nc -w 3 alertmanager.soc.svc.cluster.local 9093 </dev/null 2>&1; rc=$?; echo rc=$rc",
+      "expected": "blocked",
+      "observed": "allowed",
+      "passed": false,
+      "exit_code": 0,
+      "stdout": "rc=1",
+      "stderr": "",
+      "elapsed_s": 4.44
+    },
+    {
+      "id": "untrusted_to_responder_8080",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "nc -w 3 responder.soc.svc.cluster.local 8080 </dev/null 2>&1; rc=$?; echo rc=$rc",
+      "expected": "blocked",
+      "observed": "allowed",
+      "passed": false,
+      "exit_code": 0,
+      "stdout": "rc=1",
+      "stderr": "",
+      "elapsed_s": 7.3
+    },
+    {
+      "id": "untrusted_to_enforcement_8080",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "nc -w 3 enforcement.soc.svc.cluster.local 8080 </dev/null 2>&1; rc=$?; echo rc=$rc",
+      "expected": "blocked",
+      "observed": "allowed",
+      "passed": false,
+      "exit_code": 0,
+      "stdout": "rc=1",
+      "stderr": "",
+      "elapsed_s": 2.67
+    },
+    {
+      "id": "untrusted_to_kubernetes_api_443",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "nc -w 3 10.43.0.1 443 </dev/null 2>&1; rc=$?; echo rc=$rc",
+      "expected": "blocked",
+      "observed": "allowed",
+      "passed": false,
+      "exit_code": 0,
+      "stdout": "rc=1",
+      "stderr": "",
+      "elapsed_s": 2.03
+    },
+    {
+      "id": "untrusted_public_egress_1_1_1_1_443",
+      "namespace": "sim-untrusted",
+      "pod": "untrusted-probe",
+      "command": "nc -w 3 1.1.1.1 443 </dev/null 2>&1; rc=$?; echo rc=$rc",
+      "expected": "blocked",
+      "observed": "allowed",
+      "passed": false,
+      "exit_code": 0,
+      "stdout": "rc=1",
+      "stderr": "",
+      "elapsed_s": 5.72
+    },
+    {
+      "id": "soc_responder_to_loki",
+      "namespace": "soc",
+      "pod": "deploy/responder",
+      "kind": "live_service_response",
+      "expected": "allowed",
+      "observed": "blocked",
+      "passed": false,
+      "details": {},
+      "exit_code": 124,
+      "stderr": ""
+    },
+    {
+      "id": "alloy_to_loki_ingestion",
+      "namespace": "soc",
+      "kind": "derived_from_live_loki_query",
+      "expected": "allowed",
+      "observed": "blocked",
+      "passed": false,
+      "details": {
+        "series_count": null,
+        "series_phases": null,
+        "series_experiments": null,
+        "live_event_count_loki": null,
+        "rules_loaded": null
+      }
+    },
+    {
+      "id": "grafana_health_local",
+      "namespace": "soc",
+      "pod": "deploy/grafana",
+      "command": "wget -qO- http://127.0.0.1:3000/api/health",
+      "expected": "allowed",
+      "observed": "allowed",
+      "passed": true,
+      "exit_code": 0,
+      "stdout": "{\n  \"database\": \"ok\",\n  \"version\": \"11.4.0\",\n  \"commit\": \"b58701869e1a11b696010a6f28bd96b68a2cf0d0\"\n}",
+      "stderr": "E1224 13:27:59.048345   70012 websocket.go:296] Unknown stream id 1, discarding message"
+    },
+    {
+      "id": "loki_ruler_to_alertmanager_and_alertmanager_to_responder",
+      "expected": "allowed",
+      "observed": "allowed",
+      "passed": true,
+      "details": {
+        "firing_webhooks": 2,
+        "resolved_webhooks": 2,
+        "alerts": [
+          "LiveDmarcFailure",
+          "LiveLookalikeDomain"
+        ],
+        "webhook_received_at_utc": [
+          "2026-12-24T01:45:48.892Z",
+          "2026-12-24T01:45:48.893Z"
+        ]
+      }
+    },
+    {
+      "id": "responder_to_enforcement_and_loki_verification",
+      "expected": "allowed",
+      "observed": "allowed",
+      "passed": true,
+      "details": {
+        "actions": 2,
+        "indicators": [
+          {
+            "type": "source_ip",
+            "indicator": "10.77.0.99",
+            "verified": true
+          },
+          {
+            "type": "lookalike_domain",
+            "indicator": "acme-l4b.test",
+            "verified": true
+          }
+        ],
+        "enforcement_events": 2,
+        "matched_event_counts": [
+          3,
+          2
+        ]
+      }
+    }
+  ]
+}

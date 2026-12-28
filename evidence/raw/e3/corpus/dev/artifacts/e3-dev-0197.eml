@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074900; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=RaJCmUMT0LEg3Y4hn3sf1OUfqCSLPYoClAvXwDurXOU=;
+ b=PdRRFSQK6XCKoqTsrKPrmXvJxmRVnN9Z+lunjC5+7Mh6f4Gmooif/QpN/18Y0TnBrIP2S
+ PMAm8gZ8jxwZkZELUWbbmPAa1E9IYI2/oEzKiAWaeRUTzj5XyTdRLqzqLzj2tKLIwhBSsN3
+ AoIkAoHYQ89EAj0sPanj1FGBheMAeajTajYwMGeICX8lb4r0jyP2Aa9yZeRBd0nq9Aq4XFa
+ s2NpweFx0mOMFAae4vgszr4cCj/OJsPGbr95nLFjM0vMvzN3AAna5BmvM5JxPy1swNH+2HS
+ vAyJviB0tE4/MH3k1o1ZFCxR+CF28Tu+MZys+kfYYR8401cfFHgWvXLt2F6g==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Remittance summary PL-922188
+Date: Sun, 20 Dec 2026 12:16:00 +0000
+Message-ID: <e3-dev-0197@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+For your records this week.
+Here is the summary for invoice PL-922188 covering the IT account and the lab=
+ safety handbook.
+Online copy: http://billing.partner-lab.test/invoices/PL-922188
+
+Thanks,
+Partner Lab Billing

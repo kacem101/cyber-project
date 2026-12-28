@@ -1,0 +1,28 @@
+{
+  "experiment": "E3",
+  "split": "test",
+  "seed": 2026122402,
+  "generator_version": "se-lab-generator-1.0.0",
+  "generated_at_utc": "2026-12-24T01:15:12.306Z",
+  "total": 500,
+  "counts_by_label": {
+    "ham": 250,
+    "phish": 250
+  },
+  "counts_by_family": {
+    "H2_meeting_invite": 50,
+    "P4_brand_mismatch_legit_sender": 63,
+    "H5_partner_invoice": 50,
+    "P1_direct_spoof": 62,
+    "P3_lookalike_domain": 63,
+    "H4_partner_newsletter": 50,
+    "H1_internal_notice": 50,
+    "P2_forged_dkim": 62,
+    "H3_hr_policy": 50
+  },
+  "counts_by_sender_role": {
+    "legit": 313,
+    "sim": 187
+  },
+  "manifest_sha256": "72b9fdb87fa75a7071748f559788273e1d9d403422f1d1d769a91ac2ec14deaf"
+}

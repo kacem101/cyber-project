@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074906; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=l1yF3lRXwihusTIxpcoN+XK/U4FjHMiPLnRxgXBOC9U=;
+ b=hohNwmHkUGqBvdOVAm9LM4OuloFl+8INfNUiMxkyQoNsK/HL2vqdEpuRsYs7KXww+n3zB
+ uFZ5tHZHkeixkCQayCUb/X64O7H5Y2J+4Ib7H1yAZ8XqlHeK61VN0bwRUKD5AIZBJ5/QJYe
+ P5L29ecJAD8MW8xZ5D80zkYa/sucF+3OWyFMNigXmcgr7saumvBEgNS4feeqlRnWnfXL/xE
+ vVxS8492By0vmSP3SBFdPuG9BN6omqRw00ntC97CEeZCqBdhRzRPnZlz+CvOhF2RbwEpwC6
+ 4sbtnum6kYpdmLp8cfpsnldsuXwfYN48o+/OsUquLV+TfVe5HiQgkzfv3MDQ==
+From: ACME Lab People Team <people-team@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Facilities update: vendor onboarding checklist
+Date: Tue, 22 Dec 2026 10:56:00 +0000
+Message-ID: <e3-test-0117@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+Time-sensitive: please check today.
+The Facilities team has published an updated vendor onboarding checklist.
+Please review it here: http://portal.acme-lab.test/notices/vendor-onboarding-=
+checklist-7365
+
+Best,
+ACME Lab People Team

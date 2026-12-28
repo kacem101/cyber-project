@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=nAi5YGqduCfOaGiMm1JguhHGcLImtujqVMkJXSb4IZk=;
+ b=B+otr664jbQmGASbQNckxwB5wRQuk28RBCWHB8iuB5R50fBT75LEkOJydAkqhNC0TwaIP
+ i8S4ydmy9NLLN/AJtA5kVAlbTctmcJHU+v63LptLy4sopB6ULv0ANZ5sDkrGF/YISpO2TAC
+ IHQeTd8Ed6cbn+PSqL1JRtjWjiXnevH+KoR4i4gJRt8oAorEwwBDSpzNDevo17pq3peFrge
+ bAPHj/+xfnxSOCnCxHapcFLuoOXsBS5+5IJsSc4Nc5rnsb1tl9SXTgA/HsiK8lQWUL20VT+
+ 05XmVXlhk8272nJy+0L9CT2X8yQVMHlCNB5Kx1ZY0+MZeEmSak6SnMnceuoQ==
+From: ACME Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Action requested: lab safety handbook
+Date: Tue, 22 Dec 2026 14:32:00 +0000
+Message-ID: <e3-test-0333@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+No immediate action is required.
+Please review the lab safety handbook from the ACME Lab Billing team.
+Open the notice here: http://portal.acme-l4b.test/review/lab-safety-handbook-=
+4590
+
+Regards,
+ACME Lab Billing

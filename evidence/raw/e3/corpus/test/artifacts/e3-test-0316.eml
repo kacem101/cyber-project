@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=j8fY25nEXX1od940+FRojYRiTftHRjBDtxc/mlnoI34=;
+ b=hgqfaWz4Vp2nAJJUedRymjhYMczXF8fGe5fqMmJXC/dDGo04yOFiky/E9+7ghXcrQD4CK
+ gT/9/sYzBtU4jK4G/K+IpZzGanIEPEFNe+uAQrZu+PA0EjgrQvy2ixXMAptznOCTcErMsH0
+ uln+h9mVZ/9Ipbtq3vkLd4fCkie7j8hP3TUIQ9QWsoyf+lNF/21kvhvmo/uCVhA6jFkHlD/
+ Mr3ee4bRa829j7eltU3ls4u14ro3ehoihKe1S7OOCVtixR6cuymeX9miNslJDuZgs/6sUCz
+ pFs+BUj5C5voEe2ehjvwKFKeoMOfQwvVNSStSqL/j6y83FgbPw/BbsqgaD0w==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Billing update PL-760487 - Travel
+Date: Tue, 22 Dec 2026 14:15:00 +0000
+Message-ID: <e3-test-0316@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+No immediate action is required.
+Here is the summary for invoice PL-760487 covering the Travel account and the=
+ benefits summary.
+Online copy: http://billing.partner-lab.test/invoices/PL-760487
+
+Regards,
+Partner Lab Billing

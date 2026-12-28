@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074910; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=o3N7DVf7d0iz+An51UfMyE+Hk67moXOK4uruy+b4u/s=;
+ b=BKEUIoOI4RtwY795aicGIWl9AIt8y/6TARPo4skK3pxMERRbJFiXmt6RbbQvCUIlp8YpF
+ 7B90Us+NKvEERMYymxe2WPav9FJ/WANrM1VsVMAVACtKfKUuk/6ZoWUKeHb4MMTrcRsThGz
+ WhJVJeXHOlOisuewI/5GStqUGSbPoHTHXAIP3SPmEY9nXHQqayD1L78v+MXJ7R44pOMtRry
+ S6gLu4zos3UEMQdN6nxvySMLI0LfGDOJb+ZbPQltaO+6pfsVH2BBd2kJMLkndGMxzEs2jDf
+ Hs15SkIiKgEQoSNIVfBE0bIG6vC6nU/Ln34910DxTXA4ZSaEvlGv4nm86Jmg==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: This week at Partner Lab: innovation grants
+Date: Tue, 22 Dec 2026 15:49:00 +0000
+Message-ID: <e3-test-0410@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+This week's highlight is now online.
+This month's Partner Lab briefing covers the innovation grants and the vendor=
+ onboarding checklist.
+Read the full briefing: http://partner-lab.test/updates/vendor-onboarding-che=
+cklist-5785
+
+Thanks,
+Partner Lab News

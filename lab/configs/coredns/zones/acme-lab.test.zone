@@ -1,0 +1,16 @@
+$ORIGIN acme-lab.test.
+$TTL 60
+@ IN SOA ns1.acme-lab.test. hostmaster.acme-lab.test. ( 2026122401 3600 600 86400 60 )
+@ IN NS ns1.acme-lab.test.
+ns1 IN A 10.77.0.53
+@ IN MX 10 mail.acme-lab.test.
+mail IN A 10.77.0.25
+portal IN A 10.77.0.80
+news IN A 10.77.0.80
+billing IN A 10.77.0.80
+@ IN TXT "v=spf1 ip4:10.77.0.40 -all"
+s1._domainkey IN TXT ( "v=DKIM1; k=rsa; p="
+    "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqmM9eZqEgHCitpA0fqQOqnUnWvFjYR5qeh1Q6+ZkWTW8Ez42AQYYo0aiAxY/9i2lLuYfAkYE4GfBDzJUWU0c1wne+ysAMRlqqNA8W+TInkfogqrq8z7szFXyeSG9auziNrxkN4YI"
+    "Whnort4YTi8w4ngiI1H5qZjcIxKe479Zy7slRW5fXgigeO68Ri6s4B2eLMTEq06c9m7gUqUSRDmVpc2KVF93ECzHViK5y+j/CeH6yqnu9tIptgunUAa8TDdQDGNmbQxXDyMr4xUnyekaxd1GZtge1bCeh3brWg+qYEc8iIpkHP5Kok87Alr2"
+    "d1Wjr4szh/TABgAY0mjF5FgZYwIDAQAB" )
+_dmarc IN TXT "v=DMARC1; p=quarantine; rua=mailto:dmarc-reports@acme-lab.test; adkim=s; aspf=s; pct=100"

@@ -1,0 +1,64 @@
+Return-Path: <people@partner-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:44 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id D48DF1DFD95
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:44 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=partner-lab.test header.s=s1 header.b=iGgUC2KJ;
+	spf=pass (mail.acme-lab.test: domain of people@partner-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=people@partner-lab.test;
+	dmarc=pass (policy=quarantine) header.from=partner-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074904; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=IW7XGRJ5AxStsf3WBHeuVWfRoH3zppa6vacYof5ZvEw=;
+ b=iGgUC2KJYLSSx4slK7o/ZwpcOhgjGVAsqGt2Y3vjAEdHeFazpIfaUCMxUgWYh20c+kmDs
+ 3J4dJ4dSHyTnawIVqRXhbN3VYMSHStoZ1N+qdcPn+bcMKQUHZDXPcawXRwSXyG0XVkpZEEg
+ Kg/he6CF2Gq3VqqVp0iNsqJ3lbmOyR06yuOweQ/m5dlWceHAD+2FJ9jPU8El/3YvNjHxO26
+ 5UxexD/VhO4YZRx1JwdhUMuSkhx4m2+Rlt45tWPM5dIwwUj7wfbIM3eUUFn9mNi6a1mj8mO
+ 88Xlx0IXuSGsLSnPhALZDg//0MsR0lL8Bko/4kGIFRpnCfPFfPXZnY0t7y0g==
+From: ACME Lab HR Team <people@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Research notice: records retention notice
+Date: Tue, 22 Dec 2026 09:29:00 +0000
+Message-ID: <e3-test-0030@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[39];
+	DMARC_POLICY_ALLOW(-0.50)[partner-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	R_DKIM_ALLOW(-0.10)[partner-lab.test:s=s1];
+	MISSING_XM_UA(0.00)[];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_DN_NONE(0.00)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	DKIM_TRACE(0.00)[partner-lab.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: D48DF1DFD95
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Hello,
+
+For your attention this week.
+Please review the records retention notice from the ACME Lab HR team.
+Open the notice here: http://portal.acme-l4b.test/review/records-retention-no=
+tice-6610
+
+Thanks,
+ACME Lab HR Team

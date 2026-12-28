@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=4DtR4ZURTt4df9lp5wF8b1o80t8pwK34QuU4PdSdTms=;
+ b=o0KRILLIpT4AH5wZ7eqZ1pGro4G8y3ckyRtSYh8u79xkB9r8R3utqyusEWtQkYJN9u73N
+ +pfTqsXCEJ52g9qLskR79/pZ0tmwV5LY6Vp8P6NEteqGlkLvYB2y39YOSLEdDIZco9LNVFH
+ LRboRbDJe2LVN/QB8uu7jrWzjmtW2gE+XSKfbQU8BvmA3eadc/E1myvFr/oT7Y1GhEyS21J
+ UGi3T8dwHGHEzNoV7oSmdzY6adoaP1QkUKx3fEaHWwlCHqpZEIMr3GtTZvbufhX+d7B7o70
+ AvD94VRy2h/bmHBYRomtfoI0PjDgVzUJF3iCYEp7LT5YhNoaNHPo5iZkmGMg==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Invitation: Facilities planning session
+Date: Sun, 20 Dec 2026 11:41:00 +0000
+Message-ID: <e3-dev-0162@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+You are invited to the Facilities planning session. Please review before end =
+of day.
+Agenda: workshop schedule.
+Joining notes will be posted on the staff portal.
+
+Best,
+ACME Lab Scheduling

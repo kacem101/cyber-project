@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074910; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=RZht4jxEBipDjfH4o4zlb0f3Pr6NXRMY7iPQk9QRUfo=;
+ b=MMmx3Ei2nH4dedgMAMcR/BEIM635Hu8tVaxKcOcSDl1tgyYbxPEfy/tmrimjZtwIKl3GC
+ p4EwqjZ9vngI2pG7Mn59m7mNCAI2QKnoVrCbqQtk31Xg8RcFZDPA8KbEaSR+xBRhuEivni5
+ JcGxtopcd1cNE6USpgMr3bGyB4L7FYas9dN66mwRk3lkjS6c8PUY6XMawE2iuCzvOz09Lpk
+ o6yjnKYtsJMMC8r9C442ahfxP/ctx0rpsU75ht/Xcc1m4sUvQ+sjQqUyFAfaje5pXYZ7rOd
+ AS55wf2hLyKoSniQarm7JqKRISHH2FL1CpkAX1SLpXheCCfTnQ9rg8s5nGWg==
+From: ACME Lab People Ops <people-ops@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Facilities briefing: expense guidelines
+Date: Tue, 22 Dec 2026 15:07:00 +0000
+Message-ID: <e3-test-0368@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi colleagues,
+
+Action requested by Friday.
+A expense guidelines has been posted for the Facilities team.
+Review it here: http://portal.acme-lab.test/policies/expense-guidelines-4319
+
+Thank you,
+ACME Lab People Ops

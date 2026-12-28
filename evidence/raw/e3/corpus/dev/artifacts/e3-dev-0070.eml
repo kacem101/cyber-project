@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074898; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=gZdM2nO5v4d8rdPWh5QBHx37AKygQ1bodT1FZY36+Ao=;
+ b=P8/kSlmmR4PgVh1TpfkqMIkj+X5ydE4L114wlB9YaHyGYbwE6YuvYwviX1EjlJXE0RyAl
+ xIAQMluHxuDwLo7UQMdWniGZmklQUGIlib2rGqEzcA7CAQUBjwaf/WzBy6MBZRd/eo514Hn
+ /5HlPZ6cB3njSlMrsHEkHahqG7TtTLO5jNWHSG1YpMcpD+qkWqiAeXXH4cbUS/AsOHEP8QM
+ qMKo07M/k+oejGgdcxyC8m6BLtYVvd6jtkjy2Xpn6WJ4uiV32W7nUBQYPK1iIa3CAaIp+Xs
+ blak1xmaCAiCcD8H5kovbo7PZYbQKUZ903dqDJJZu+LqR40+MHRhU6nj/H5Q==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-557190
+Date: Sun, 20 Dec 2026 10:09:00 +0000
+Message-ID: <e3-dev-0070@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+Please review before Friday.
+Here is the summary for invoice PL-557190 covering the Finance account and th=
+e expense guidelines.
+Online copy: http://billing.partner-lab.test/invoices/PL-557190
+
+Best,
+Partner Lab Billing

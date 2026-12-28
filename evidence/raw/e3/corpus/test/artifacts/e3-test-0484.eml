@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074912; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=nsoIos5IYl82P3aouLyf9wkehsb/Vjl7sR8ZOLLxAXA=;
+ b=BdBbIsGSYp7zJbQ07V+Tp7wMkScyPFsY3qAbp5HrDb5e/iKd0abv+r5xZ5sN3NtRop3aE
+ Mdc62CqEMPuQRTaDQe9v9r235m99ejbMGNNhZ0MgyE7LObZyXNhWfdRaHS/7tiUv5yLDN9V
+ XVyVVH+YChVi8V852ylzYFJmgARtwNnlz6XIUpJi9P2hQzcizShm0oq2tG7C0gxIRe2GsZW
+ 1yB4iwWmwBHb+XyO12QPha6ZaX/yR1JQlni4LrktZgwt7BAHIDtA3A1GstxJRiMEtdPHzTr
+ sZRq4QkbGZv0GA2geMcXGCCxhOxAtouWiBSy2aXZaYyMP7rQ2BFCOcPwiyiQ==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Invoice notice PL-117779
+Date: Tue, 22 Dec 2026 17:03:00 +0000
+Message-ID: <e3-test-0484@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+Please review before Friday.
+Here is the summary for invoice PL-117779 covering the Travel account and the=
+ winter closure plan.
+A printed copy will follow.
+
+Best,
+Partner Lab Billing

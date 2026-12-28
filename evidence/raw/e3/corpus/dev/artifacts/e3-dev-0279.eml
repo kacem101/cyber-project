@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074902; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=6HJsFXVI3lUiiSzkQ+kuxxjkRQzBq0fW+CA/G8qL17w=;
+ b=HRLn+PcOLTfFVmxAw8SG6KEL2YZE5o25/2R6h3CnG9XT/h9upoveJBdB+UaFhYyzfPBXA
+ Q/6pttvPdO4KIpj7xIgOBc/qehKP9FChyCVshqZrs9n9sNGJnXek77P4GH++T9++lawYSyx
+ VQ2XvIzF+Zhhw9bz0iZGXRYdMuvUaDQtYMgrUZtRMA64rff6WhLHHfV0JBWy5Eq5CB4A/gJ
+ qXVVdcGhggA+D3cYhIBeG3LWyjeaeVN3HBx7KzOCzAeQXyr5F7LUK09Zt3gHc+1VxyaNF+V
+ dg6sShJQHRTT1idn1qJ15G3ACHT+Hhq/zyvozajOQH9eY53a5qtt+7Quz8SA==
+From: ACME Lab Payroll <payroll@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Action requested: lab safety handbook
+Date: Sun, 20 Dec 2026 13:38:00 +0000
+Message-ID: <e3-dev-0279@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Time-sensitive: please check today.
+Please review the lab safety handbook from the ACME Lab Payroll team.
+Open the notice here: http://portal.acme-l4b.test/review/lab-safety-handbook-=
+9118
+
+Regards,
+ACME Lab Payroll

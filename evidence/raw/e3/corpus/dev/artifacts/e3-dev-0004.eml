@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074896; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=sSTvBg88wVho3fxs/Vft63sBXz6MRgVInXDRKPmYSKA=;
+ b=l4QPLkabCzSnCKALvkYDtPi2RfgpADxn9ill9TpJEtIE+BVkG5RVnhhbYxz/8OMpnUnyK
+ l9s7VAYrBkHxXmgG+4EQEVzhKNGYBxTu/t5RtH0Qpli0PF/aA4l0xasnejqG6FdQmooZDJz
+ vZOXJI4sYWrxEGaiUGcnSmTljF6TzDEDsWA1nONqPtl0qL40AKLJcmc/Zza9og9P7agDUen
+ N92KuueIVujytSi3Zp3wVJnUSYoX2K9vu9mnidTXnh3TQkrB+QL5z5aa8RyFCG2mpRm8MHW
+ ykzClN5EWUSksPHsMjNVkEEhc9ys5GVw9BpqWuLdAA6aXnJByOkS3NphIUtw==
+From: ACME Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Billing update: benefits summary
+Date: Sun, 20 Dec 2026 09:03:00 +0000
+Message-ID: <e3-dev-0004@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi colleagues,
+
+Time-sensitive: please check today.
+Please review the benefits summary from the ACME Lab Billing team.
+Open the notice here: http://portal.acme-l4b.test/review/benefits-summary-1409
+
+Best,
+ACME Lab Billing

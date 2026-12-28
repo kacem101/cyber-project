@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=Gu3XzuM+BLOs8BRoHHyOVK/b+bRv7Zr+gBAUt7+Ngtg=;
+ b=qIXUICJQdJY66A0vOKKpGuZDzMxJ1nHRDXSWGya8K46hOrCSIEnpdd5NjsLWhAJh1M6G2
+ 7UTj3WF8Be/D3pwH8MaS+H4ndkA17cBHq4vZ+qHZfhcZxxuDVf1YBXnsYK0BgXe/TOYvKbW
+ C9ND9pFSDpuXW7YVDMGRrPWQWXqtz3CngRz3t49SbnzoAX7ePqlkA/pI9bpf9iT9yPG+Sac
+ u+pGvBQyv70x5vJEzx8oyyLzAJSqVhTqjOKxkHs6Bg/tzTUqwC6BgLMSxM/lztxovfZMrrJ
+ s7MnstD/EMPbYtFlVdiqtcw/+7my/iM1JzzNDT73QcYQO9IOMzMgoSu51QpQ==
+From: ACME Lab IT Desk <it-desk@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Finance update: workshop schedule
+Date: Sun, 20 Dec 2026 11:28:00 +0000
+Message-ID: <e3-dev-0149@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+Time-sensitive: please check today.
+The Finance team has published an updated workshop schedule.
+Please review it here: http://portal.acme-lab.test/notices/workshop-schedule-=
+5551
+
+Thank you,
+ACME Lab IT Desk

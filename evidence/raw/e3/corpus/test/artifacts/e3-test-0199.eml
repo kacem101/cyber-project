@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074907; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=hy8L3iSbnZ34mPMNvUKUcOJRNJ40iW2xx7/0+AGcoFY=;
+ b=Jh08wUmtIpnZFvuysv22T5sBXpxbnSWWbAWLYly4R+SZMpwwjQcHnncEAMsKhEFwGqVrh
+ BLbMRYiHMwT0YNdSTxk12mrEN0S/EjabF4R+bjVauKDHDcOBsU/z/SUrdK4GpmhsjkFa7Ka
+ 5t1U0kezO/nnNHDVXATaireNVBENhpfsXosByJxZltVcBUQOHv+wjuGj3jzFtu6f6Go/l7z
+ rGeIu6z0ybCQj5Nx+sjoZ1TOk5hlwgpWqE76brbvni8Arv6g74zIzfT7AZJ47OW1Blcb3c9
+ b3eTW0iRnUBjeW6CcUw/EAMfwXBgWztxdxHFPpyP4uVZiddLNLRfcZ9BNxaw==
+From: ACME Lab People Team <people@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Facilities briefing: equipment return form
+Date: Tue, 22 Dec 2026 12:18:00 +0000
+Message-ID: <e3-test-0199@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+For your attention this week.
+The People Team has posted the latest equipment return form for Facilities.
+Review the details here: http://portal.acme-lab.test/policies/equipment-retur=
+n-form-3791
+
+Regards,
+ACME Lab People Team

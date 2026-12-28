@@ -1,0 +1,27 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074904; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=ASNz+RmjYr/oRHFlI/i8tTadqYP1ruEp9L1IaqfiQcM=;
+ b=S6nYE7QdJnTMtux9CBASefWLuen/N84ZfFINjYobEEK/f6zEylUqHXD1ix1N552Hyaot8
+ n0PgrNg1DZVKbsNW6PYPPX8Q4PPX3CnOlyFEQN0o4gTzSHFX+rXVlfb/4EtmiqXYLCgb1Fy
+ UfzOqQmgpeb6MphLvDNqyJJp9NA2vefEyO1QiI8QKNyjPHohk91tthAZ12U4S279yjmN8kv
+ tk8OqQhLYPXjvZSw+tyiDy9l1D4yQqLvC8OsN11xj5dmPSBk28+qYCh2Ezf8xJjpfYIVvnv
+ lzilgifZqpCIxuCxxaubVgkLqx4tnnHYYU+UmPlwidzh1OjVaNzoUzCoy0eA==
+From: ACME Lab Notices <notices@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Please review: workshop schedule
+Date: Tue, 22 Dec 2026 09:19:00 +0000
+Message-ID: <e3-test-0020@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello,
+
+For your attention this week.
+A workshop schedule has been posted for the IT team.
+Review it here: http://portal.acme-lab.test/policies/workshop-schedule-7216
+
+Thank you,
+ACME Lab Notices

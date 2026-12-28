@@ -1,0 +1,30 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074904; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=fF5fkl5Msjb78dmFALNpnTfWhQAqgGOBf4BpGgvoCAs=;
+ b=LA/LQRc7C7QG1M+WVifK9TIUpQWuwKChDNtSDEPzdkmXc5sxYLe9C0Pqt7nTj6Lo7HYEG
+ iEu50CdffLRPT3r/e1qmG4LwZR4A35Qlest8FwDr9IWkuubqwrVtrSGEX8E6RguqrDgDIpI
+ DZqGu/UL2CAIMzVBXY+auOEalzKS7l1241EYsz62RDzIrlq6Ul1ky40PG/2wQ48VAxyotV4
+ 8mL7l5w/dcc+8U22wGfvz3WXFacaNNZDLV30UM8p8oDmgLdK3YqaKkLxFIJXqKbnpSaW6Pw
+ XFO2Q2QWoc+I5C071ppsbxh5jCPcq4lfQyoW3z68pIOiHoVy6cJbbENw7EIw==
+From: ACME Lab Payroll <payroll@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Payroll update: annual security awareness module
+Date: Tue, 22 Dec 2026 09:39:00 +0000
+Message-ID: <e3-test-0040@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning,
+
+Please take a moment to review this update.
+Please review the annual security awareness module from the ACME Lab Payroll =
+team.
+Open the notice here: http://portal.acme-l4b.test/review/annual-security-awar=
+eness-module-5822
+
+Thanks,
+ACME Lab Payroll

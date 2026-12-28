@@ -1,0 +1,35 @@
+# Lab-only Postfix configuration for the isolated se-lab network.
+compatibility_level = 3.7
+myhostname = mail.acme-lab.test
+mydomain = acme-lab.test
+myorigin = $myhostname
+inet_interfaces = all
+inet_protocols = ipv4
+mydestination = localhost
+mynetworks = 10.77.0.0/24
+relayhost = [10.77.0.26]:1025
+smtpd_banner = $myhostname ESMTP se-lab isolated gateway
+disable_vrfy_command = yes
+smtpd_helo_required = yes
+message_size_limit = 1048576
+bounce_queue_lifetime = 1h
+maximal_queue_lifetime = 1h
+maillog_file = /dev/stdout
+maillog_file_permissions = 0644
+
+# Rspamd milter (authentication + scoring). All decisions are logged; no SMTP rejection is desired in this lab.
+smtpd_milters = inet:10.77.0.27:11332
+milter_default_action = accept
+milter_protocol = 6
+milter_connect_macros = j {daemon_name} v {if_name} _
+milter_helo_macros = {tls_version} {cipher} {cipher_bits} {cert_subject} {cert_issuer}
+milter_mail_macros = i {auth_type} {auth_authen} {auth_author} {mail_addr} {mail_host} {mail_mailer}
+milter_rcpt_macros = i {rcpt_addr} {rcpt_host} {rcpt_mailer}
+milter_data_macros = i
+milter_unknown_command_macros = i
+milter_end_of_header_macros = i
+milter_end_of_data_macros = i
+milter_skip_macros = i
+
+smtpd_recipient_restrictions = permit_mynetworks, reject_unauth_destination
+smtpd_relay_restrictions = permit_mynetworks, reject_unauth_destination

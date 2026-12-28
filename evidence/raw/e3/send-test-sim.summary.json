@@ -1,0 +1,11 @@
+{
+  "manifest": "/evidence/raw/e3/corpus/test/manifest.jsonl",
+  "role": "sim",
+  "selected": 187,
+  "sent": 187,
+  "failed": 0,
+  "batch_started_utc": "2026-12-24T01:19:43.256Z",
+  "first_started_utc": "2026-12-24T01:19:43.256Z",
+  "last_finished_utc": "2026-12-24T01:19:59.691Z",
+  "log": "/evidence/raw/e3/send-test-sim.jsonl"
+}

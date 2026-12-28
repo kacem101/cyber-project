@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=33I+TZ41hBhljPIFseLbVrzHgfFWUZQd8o5AETEQ86o=;
+ b=jVG8HbdG5831OAtH0fnbdSJZ172zxlUOBsGqjS+P0r94pzQ22WKwEsHVr9fMmvatvdNat
+ J3gdUOtBGbRtUMieHu/K8ZLRkMMZBkgUTFk7Kn6w9zP6Ot6DH4xMHk3f0ddMpDDAtC/7FzC
+ c/swNPQJj7/jpyuEkGkUX5bMLzy8/UFnj1ESRmvLi5nR/7jGFDEIoUlbgb61F2WLF39kgjL
+ UBwYEIQ1q3uF7IIv0yGAEMVO1lvroMzPMS6+BqGsXaWwpLUDhTvgpluLbWMdiUFRqc+195B
+ OxV4eL+sKB6JjI+NOxhUkEjYHBxKgzrNIeT4s+CTaDOSwWncdPvXv0utSeAg==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Invitation: Facilities planning session
+Date: Sun, 20 Dec 2026 10:59:00 +0000
+Message-ID: <e3-dev-0120@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+You are invited to the Facilities planning session. Reminder: please review a=
+t your convenience.
+Agenda: annual security awareness module.
+Joining notes: http://portal.acme-lab.test/calendar/annual-security-awareness=
+-module-7179
+
+Regards,
+ACME Lab Scheduling

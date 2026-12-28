@@ -1,0 +1,28 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074911; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=1hjoKS9Br5yAuuIqYIk8TuK/IpD6EGacyxlvTCeftjE=;
+ b=CgI2uuBt8bOuPqhH6p1aSPgaYi9ujWx2HLKWsH1JdqVTQXR4SjUVMni5hd/qsUQsP4IVg
+ E/z0MgskDaywAcAN+ev00u1Y9u9GEoCfBmTpGp0l19EwPmUht0mBHURRsXe6qzPcrtR4gqc
+ mVBmPrbstFZ0ltOxMO3/EYdXV/xgQexI9UNCCA9tV0kV+/x7O3ey0FE2Ga4sTGdzLj9snmg
+ ZULmlPMnpsjrjO7y7hWtdsprZS7f/X0ppH3/056UkQKmZ3768ltHxFD9a97g5Z2Q2Ol3Edc
+ GVyYf/auTqWVa0pt6P84Icjs3nn2YNzzfL7sh+r9k7KDqFZhPVXf/cJaf/Ug==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Research planning session
+Date: Tue, 22 Dec 2026 16:31:00 +0000
+Message-ID: <e3-test-0452@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+You are invited to the Research planning session. For your attention this wee=
+k.
+Agenda: lab safety handbook.
+Joining notes: http://portal.acme-lab.test/calendar/lab-safety-handbook-7128
+
+Thank you,
+ACME Lab Scheduling

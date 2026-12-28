@@ -1,0 +1,63 @@
+Return-Path: <operations@acme-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:51 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id AEFF51DFCF1
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:19:51 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=acme-lab.test header.s=s1 header.b=PXUM8Quv;
+	spf=pass (mail.acme-lab.test: domain of operations@acme-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=operations@acme-lab.test;
+	dmarc=pass (policy=quarantine) header.from=acme-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074907; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=4T0rK8mPA4lDpJMtxKf5eA4etYF2m6c17y28Wh+qs5w=;
+ b=PXUM8QuvQ51qmQ1ItaUhuVlocRi6ifICTDWseslIWd1ShaY4bH5Sefl1WsLAqXSa+48P7
+ QRcYFj6KHpV3jbRFDdgGdesFtBj+meEZrbxQELqcTFaR3mhgdMLJAvl93eveGR3RMLnB+N3
+ 7IbCYqa2Zo/YYYZlKy4CfTv6pYtccXgA+uqIYwOCQjCeGvretUgtUSRf2Umy5vTamorg0XV
+ obuH28LKgRz4OWWy8qmLEFtbjDSAAUbHHBLwZaLnMqcXlrugp35fFmODBfD03MFtDfUAGN3
+ RGvnkajEWQp38d+rZ/6gn42yXONATeypgRX5mga1R3Yi+Y1Kc0EKI56EPkjw==
+From: ACME Lab Operations <operations@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Reminder: expense guidelines
+Date: Tue, 22 Dec 2026 11:52:00 +0000
+Message-ID: <e3-test-0173@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[37];
+	DMARC_POLICY_ALLOW(-0.50)[acme-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40:c];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	R_DKIM_ALLOW(-0.10)[acme-lab.test:s=s1];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	MIME_TRACE(0.00)[0:+];
+	RCPT_COUNT_ONE(0.00)[1];
+	ARC_NA(0.00)[];
+	MISSING_XM_UA(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	FROM_HAS_DN(0.00)[];
+	TO_DOM_EQ_FROM_DOM(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	TO_DN_NONE(0.00)[];
+	DKIM_TRACE(0.00)[acme-lab.test:+]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: AEFF51DFCF1
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Hi colleagues,
+
+No immediate action is required.
+The Research team has published an updated expense guidelines.
+It is available on the staff portal.
+
+Regards,
+ACME Lab Operations

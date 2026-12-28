@@ -1,0 +1,215 @@
+{
+  "experiment": "reproducibility",
+  "generated_at_utc": "2026-12-24T21:02:52Z",
+  "started_at_utc": "2026-12-24T21:02:28.847Z",
+  "method": "Snapshot evidence/analysis, re-run E2-E6 analysis scripts from raw inputs with their fixed seeds, compare CSV bytes and JSON after removing volatile timestamp keys.",
+  "volatile_json_keys_ignored": [
+    "generated_at_utc",
+    "recorded_at_utc"
+  ],
+  "steps": [
+    {
+      "id": "E2",
+      "command": "python.exe analysis/e2_auth.py",
+      "json": [
+        {
+          "file": "e2_results.json",
+          "ok": true,
+          "volatile_keys_ignored": [
+            "generated_at_utc",
+            "recorded_at_utc"
+          ],
+          "before_sha256_raw": "a83e3fe90d32e3c86e5b292dca51251c42d87e11c98676cf6f3720a89628ee6f",
+          "after_sha256_raw": "6e7b376170839512259d706ca21c5539553ee649f5999e6d81b14537e409f1a5",
+          "canonical_before_sha256": "14cb6fe51f2030a5740815210391c984747837f3893750aac095a8ba48638a09",
+          "canonical_after_sha256": "14cb6fe51f2030a5740815210391c984747837f3893750aac095a8ba48638a09",
+          "diffs": []
+        }
+      ],
+      "csv": [],
+      "exit_code": 0,
+      "ok": true,
+      "stdout_tail": "auth_only': 'quarantine', 'D2_rspamd_only': 'quarantine', 'D3_layered': 'quarantine'}\ne2-c-forged-dkim auth {'spf': 'fail', 'dkim': 'fail', 'dmarc': 'fail'} match True D1/D2/D3 {'D1_auth_only': 'quarantine', 'D2_rspamd_only': 'quarantine', 'D3_layered': 'quarantine'}\ne2-d-lookalike auth {'spf': 'pass', 'dkim': 'pass', 'dmarc': 'pass'} match True D1/D2/D3 {'D1_auth_only': 'allow', 'D2_rspamd_only': 'allow', 'D3_layered': 'quarantine'}\ne2-e-partner auth {'spf': 'pass', 'dkim': 'pass', 'dmarc': 'pass'} match True D1/D2/D3 {'D1_auth_only': 'allow', 'D2_rspamd_only': 'allow', 'D3_layered': 'allow'}",
+      "stderr_tail": ""
+    },
+    {
+      "id": "E3",
+      "command": "python.exe analysis/detection_roc.py evaluate",
+      "json": [
+        {
+          "file": "e3_results.json",
+          "ok": true,
+          "volatile_keys_ignored": [
+            "generated_at_utc",
+            "recorded_at_utc"
+          ],
+          "before_sha256_raw": "293831841e73f98540f226694a9ecfc52119703ddd9b76e9ef648053014839c8",
+          "after_sha256_raw": "3b149903ae2edb38e64f378bfd08efcee01d2a65c07d6a8af690cd8acb374cb8",
+          "canonical_before_sha256": "8ced46c0202a8c572238ba5c83aeaf8fb08ea36403482263fa0b93c8c474fac0",
+          "canonical_after_sha256": "8ced46c0202a8c572238ba5c83aeaf8fb08ea36403482263fa0b93c8c474fac0",
+          "diffs": []
+        }
+      ],
+      "csv": [
+        {
+          "file": "e3_cost_curve.csv",
+          "ok": true,
+          "before_sha256": "c1e7a3ddcc97d03c67d041b7877dfbd6de689037a50c1ed7370a550f9320e417",
+          "after_sha256": "c1e7a3ddcc97d03c67d041b7877dfbd6de689037a50c1ed7370a550f9320e417"
+        },
+        {
+          "file": "e3_family_errors.csv",
+          "ok": true,
+          "before_sha256": "0ae5a1273b06b97d0c90d8546835510516860e9226d369247a280b7a63b6a034",
+          "after_sha256": "0ae5a1273b06b97d0c90d8546835510516860e9226d369247a280b7a63b6a034"
+        },
+        {
+          "file": "e3_roc_curves.csv",
+          "ok": true,
+          "before_sha256": "8a9175f2b5c2efe01c91188bfc3b95459c5c7f8567adc3b0e10254ed0d8ac8b5",
+          "after_sha256": "8a9175f2b5c2efe01c91188bfc3b95459c5c7f8567adc3b0e10254ed0d8ac8b5"
+        }
+      ],
+      "exit_code": 0,
+      "ok": true,
+      "stdout_tail": "    \"precision\": 1.0,\n      \"f1\": 1.0\n    }\n  },\n  \"cost_marks\": {\n    \"D1\": {\n      \"primary_threshold\": 0.5,\n      \"primary_cost_per_1000\": 252.0,\n      \"dev_cost_optimal_threshold\": 0.5,\n      \"dev_cost_optimal_cost_per_1000\": 252.0\n    },\n    \"D2\": {\n      \"primary_threshold\": 0.1,\n      \"primary_cost_per_1000\": 252.0,\n      \"dev_cost_optimal_threshold\": 0.099999,\n      \"dev_cost_optimal_cost_per_1000\": 950.0\n    },\n    \"D3\": {\n      \"primary_threshold\": 0.1,\n      \"primary_cost_per_1000\": 0.0,\n      \"dev_cost_optimal_threshold\": 0.1,\n      \"dev_cost_optimal_cost_per_1000\": 0.0\n    }\n  }\n}",
+      "stderr_tail": ""
+    },
+    {
+      "id": "E4",
+      "command": "python.exe analysis/susceptibility_loss.py",
+      "json": [
+        {
+          "file": "e4_results.json",
+          "ok": true,
+          "volatile_keys_ignored": [
+            "generated_at_utc",
+            "recorded_at_utc"
+          ],
+          "before_sha256_raw": "886a7cff2782e9ec632f6e2ca8f615747f0b9eaec53bb686e76b0574367b00c2",
+          "after_sha256_raw": "cfdd310cc181e97253071a216a48da819dca7d4a25d76507bfff15be8117d35c",
+          "canonical_before_sha256": "2740719ad557dfdd9111f405a1724872ad3f511c4497571b75071e89b908a917",
+          "canonical_after_sha256": "2740719ad557dfdd9111f405a1724872ad3f511c4497571b75071e89b908a917",
+          "diffs": []
+        }
+      ],
+      "csv": [
+        {
+          "file": "e4_grid.csv",
+          "ok": true,
+          "before_sha256": "5e8dfadb7c9d6134bcc284bdb2961fb593d0a31de644c304b285d62498a11d87",
+          "after_sha256": "5e8dfadb7c9d6134bcc284bdb2961fb593d0a31de644c304b285d62498a11d87"
+        },
+        {
+          "file": "e4_scenarios.csv",
+          "ok": true,
+          "before_sha256": "8f3f5c4bd529f80c7f42a30b63025359d14a70dc09c081143b590a7cf7efd165",
+          "after_sha256": "8f3f5c4bd529f80c7f42a30b63025359d14a70dc09c081143b590a7cf7efd165"
+        },
+        {
+          "file": "e4_tornado.csv",
+          "ok": true,
+          "before_sha256": "abafff94e2b4a983fdba1b92040bc41f66b6883bf1fccadcb45d97284772881a",
+          "after_sha256": "abafff94e2b4a983fdba1b92040bc41f66b6883bf1fccadcb45d97284772881a"
+        }
+      ],
+      "exit_code": 0,
+      "ok": true,
+      "stdout_tail": " \"mc\": 0.77608\n    },\n    \"ci95_coverage_fraction\": 0.8333333333333334,\n    \"ci95_coverage_count\": 60\n  },\n  \"report_example\": {\n    \"analytic_probability\": 0.9977387589900042,\n    \"analytic_percent\": 99.77387589900042,\n    \"claimed_exceeds_threshold\": false,\n    \"shortfall_in_percentage_points\": 0.026124100999580513,\n    \"smallest_n_reaching_99_8pct\": 205\n  },\n  \"base_loss_c50\": 49886.93794950021,\n  \"tornado\": [\n    [\n      \"I\",\n      224491.22\n    ],\n    [\n      \"c\",\n      84807.79\n    ],\n    [\n      \"n\",\n      10903.26\n    ],\n    [\n      \"p\",\n      6698.98\n    ]\n  ],\n  \"determinism\": true\n}",
+      "stderr_tail": ""
+    },
+    {
+      "id": "E5",
+      "command": "python.exe analysis/awareness_metrics.py",
+      "json": [
+        {
+          "file": "e5_results.json",
+          "ok": true,
+          "volatile_keys_ignored": [
+            "generated_at_utc",
+            "recorded_at_utc"
+          ],
+          "before_sha256_raw": "67deca8b8de12ad61b4679a2e989af32f4ff923b1592bb1595b514880a326516",
+          "after_sha256_raw": "427d5d265c22c1f04513c447db566339242361e90a76799a30eeeba077049ab3",
+          "canonical_before_sha256": "0a3c1d01f1f18edfe86da1c0a69a73211e1867ab0c7fe53af95d9abd7f8498d2",
+          "canonical_after_sha256": "0a3c1d01f1f18edfe86da1c0a69a73211e1867ab0c7fe53af95d9abd7f8498d2",
+          "diffs": []
+        }
+      ],
+      "csv": [
+        {
+          "file": "e5_arm_cycle_rates.csv",
+          "ok": true,
+          "before_sha256": "f9648c49232bdcfbedada266277bd4ebea845179c5208e49387f450700978a6b",
+          "after_sha256": "f9648c49232bdcfbedada266277bd4ebea845179c5208e49387f450700978a6b"
+        },
+        {
+          "file": "e5_replication_rates.csv",
+          "ok": true,
+          "before_sha256": "69db69528c0f47de96511ca8b37ef76291e0145f9fbab67e4a120595458c0381",
+          "after_sha256": "69db69528c0f47de96511ca8b37ef76291e0145f9fbab67e4a120595458c0381"
+        },
+        {
+          "file": "e5_treatment_effects.csv",
+          "ok": true,
+          "before_sha256": "8b28c895f2bc59067d8008645230c09fcb5f9f2186cc649c9a9f6f1f40cebbf0",
+          "after_sha256": "8b28c895f2bc59067d8008645230c09fcb5f9f2186cc649c9a9f6f1f40cebbf0"
+        }
+      ],
+      "exit_code": 0,
+      "ok": true,
+      "stdout_tail": " -0.0273\n    ],\n    [\n      3,\n      \"reporting_rate\",\n      0.0722,\n      0.0416,\n      0.1029\n    ],\n    [\n      4,\n      \"ctr\",\n      -0.0706,\n      -0.088,\n      -0.0531\n    ],\n    [\n      4,\n      \"reporting_rate\",\n      0.125,\n      0.0927,\n      0.1573\n    ],\n    [\n      5,\n      \"ctr\",\n      -0.115,\n      -0.1345,\n      -0.0955\n    ],\n    [\n      5,\n      \"reporting_rate\",\n      0.175,\n      0.1467,\n      0.2033\n    ],\n    [\n      6,\n      \"ctr\",\n      -0.1039,\n      -0.127,\n      -0.0807\n    ],\n    [\n      6,\n      \"reporting_rate\",\n      0.2072,\n      0.1766,\n      0.2378\n    ]\n  ]\n}",
+      "stderr_tail": ""
+    },
+    {
+      "id": "E6",
+      "command": "python.exe analysis/siem_metrics.py",
+      "json": [
+        {
+          "file": "e6_results.json",
+          "ok": true,
+          "volatile_keys_ignored": [
+            "generated_at_utc",
+            "recorded_at_utc"
+          ],
+          "before_sha256_raw": "b78a2bc2eab1abc064a8b6e9347cc74dc62d91080e458bb4363a68a788e73515",
+          "after_sha256_raw": "fecfea9dd852e0fb870fa598254bc0dcfa6654949bad6b1e158de19a075773e9",
+          "canonical_before_sha256": "85c0adea996414d4f58f3cbab8117e649d7d2a93b525250db04fdb203d5ca99c",
+          "canonical_after_sha256": "85c0adea996414d4f58f3cbab8117e649d7d2a93b525250db04fdb203d5ca99c",
+          "diffs": []
+        }
+      ],
+      "csv": [
+        {
+          "file": "e6_live_events.csv",
+          "ok": true,
+          "before_sha256": "71a5634eaf7c9291b53c0d3f0bbda31d5a415541bd1c72d1e4f01361ee8a36ab",
+          "after_sha256": "71a5634eaf7c9291b53c0d3f0bbda31d5a415541bd1c72d1e4f01361ee8a36ab"
+        },
+        {
+          "file": "e6_latency.csv",
+          "ok": true,
+          "before_sha256": "15ac2a098265555c7fada2bc0c2738136cbe7ef6189836d550dd2bce404e4834",
+          "after_sha256": "15ac2a098265555c7fada2bc0c2738136cbe7ef6189836d550dd2bce404e4834"
+        },
+        {
+          "file": "e6_networkpolicy_probes.csv",
+          "ok": true,
+          "before_sha256": "7799a8664b5d590a888cddcc2ea07cfe76d37cfd9f0cd2dafc9f4c558b24f415",
+          "after_sha256": "7799a8664b5d590a888cddcc2ea07cfe76d37cfd9f0cd2dafc9f4c558b24f415"
+        }
+      ],
+      "exit_code": 0,
+      "ok": true,
+      "stdout_tail": "{\n  \"live_events\": 8,\n  \"actions\": 2,\n  \"webhooks\": 12,\n  \"all_pass\": true,\n  \"checks_failed\": []\n}",
+      "stderr_tail": ""
+    }
+  ],
+  "e4_in_process_determinism": {
+    "recomputed_in_process": true,
+    "recompute_hash_equal": true,
+    "canonical_content_sha256": "3c7f26ba8a352f1a4856f7ee490ea2dedc3c0b496ffc4c704d999c1cc999c9dd"
+  },
+  "all_checks_pass": true,
+  "note": "Raw-evidence hashes were not changed by this harness; only re-generated analysis outputs are rewritten (identical numeric content, new generated_at_utc)."
+}

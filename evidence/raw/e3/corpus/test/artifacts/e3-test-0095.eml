@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074905; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=IzaVinxel7xE2zHkuPKFVTrKP6i4YfJPruORrH51O7M=;
+ b=eocosnJB3qIRjToZTlUYBYwyz7alpJ0Bot8CQJCiAV49epFmOW0gBgonfBHrEAgm36eza
+ sTC2KO/IXVg0SDWkD42Js3c21Aj0Z5zgwSk0DkTCDwFW0sAY1m2yDpKhyuIv6HdvXZo0CpH
+ hWd4zXtBjnlrAfdYtze12Z8syveH74m4OcfezWsj+AgTXyL1oTiK9Mms+eBtWBEcMQb4XbK
+ d6qdW+YQewC5QES5wG0WnG67ABuiJOZ2gxLH7tqvxVFBJEpLwVIZG/+sBvh+uE1MXrPOHwq
+ aCvZoX78qqtTOT1fmNagtQVOC8hG4SvGnCZNKUBGwhO4mdS1lppnp0ZPEaYw==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab news - autumn seminar series
+Date: Tue, 22 Dec 2026 10:34:00 +0000
+Message-ID: <e3-test-0095@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+Registration closes Friday.
+This month's Partner Lab briefing covers the autumn seminar series and the an=
+nual security awareness module.
+Read the full briefing on the Partner Lab website.
+
+Thanks,
+Partner Lab News

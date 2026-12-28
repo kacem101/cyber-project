@@ -1,0 +1,78 @@
+Return-Path: <news@partner-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 00:51:40 +0000 (UTC)
+Received: from legit.se-lab.test (unknown [10.77.0.40])
+	by mail.acme-lab.test (Postfix) with ESMTP id A2F1B1DFCFE
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 00:51:40 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=pass header.d=partner-lab.test header.s=s1 header.b=SJqm1Lra;
+	spf=pass (mail.acme-lab.test: domain of news@partner-lab.test designates 10.77.0.40 as permitted sender) smtp.mailfrom=news@partner-lab.test;
+	dmarc=pass (policy=quarantine) header.from=partner-lab.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798073490; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=tapt6b3mcxvJ8PLdD/uN7flUP5HjqfRBg4MafSbBCss=;
+ b=SJqm1Lra/DejGSDtOni+Z09vkweKVRQp8G0t3KWx/qCjetlk17Jb9+n1zznK5ucgsC49G
+ NzRtoO/yFX5o6qGk5mFE09nDA+FJnYzNQgf8bZew/muOxDu4uG3L8+vnzGiiIa6DwMcnl2q
+ 8CZjy/Cdnuy9dBVhtlKktSKdJOufXOIsP9Qy5NQHKM857ImMjHNj5MY/Gg2sW8oqWaXdzv8
+ 1t2QBe14REVh6fgbJrQTRxChK1O62Ld3bGtpii5RG6vPi14jgLi3o70oFAzoMZrnRZKvrVi
+ +O+NHRVTznSikOjCeZcEBdjgkFq0M6F9yBb5FkpWrmnqjOy76QAoLDloI4yg==
+From: Partner Lab News <news@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Partner Lab monthly briefing
+Date: Sat, 19 Dec 2026 09:04:00 +0000
+Message-ID: <e2-e-partner@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+X-Spam-Status: No, score=0.10
+X-Spamd-Result: default: False [0.10 / 999.00];
+	DATE_IN_PAST(1.00)[111];
+	DMARC_POLICY_ALLOW(-0.50)[partner-lab.test,quarantine];
+	R_SPF_ALLOW(-0.20)[+ip4:10.77.0.40];
+	R_DKIM_ALLOW(-0.10)[partner-lab.test:s=s1];
+	R_DKIM_ALIGNED(-0.10)[strict];
+	ONCE_RECEIVED(0.10)[];
+	MIME_GOOD(-0.10)[text/plain];
+	DKIM_TRACE(0.00)[partner-lab.test:+];
+	SEM_URIBL_UNKNOWN_FAIL(0.00)[lab.test:server fail,partner-lab.test:server fail];
+	SPAMHAUS_FAIL(0.00)[10.77.0.40:server fail];
+	URIBL_MULTI_FAIL(0.00)[partner-lab.test:server fail,legit.se-lab.test:server fail,sender-legit.se-lab.test:server fail,lab.test:server fail];
+	ARC_NA(0.00)[];
+	MIME_TRACE(0.00)[0:+];
+	RSPAMD_EMAILBL_FAIL(0.00)[news@partner-lab.test:server fail];
+	RCPT_COUNT_ONE(0.00)[1];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	RSPAMD_URIBL_FAIL(0.00)[partner-lab.test:server fail,lab.test:server fail];
+	DWL_DNSWL_FAIL(0.00)[partner-lab.test:server fail];
+	MISSING_XM_UA(0.00)[];
+	BLOCKLISTDE_FAIL(0.00)[10.77.0.40:server fail];
+	MSBL_EBL_FAIL(0.00)[news@partner-lab.test:server fail];
+	TO_DN_NONE(0.00)[];
+	MAILSPIKE_FAIL(0.00)[10.77.0.40:server fail];
+	FROM_HAS_DN(0.00)[];
+	FROM_EQ_ENVFROM(0.00)[];
+	ASN_FAIL(0.00)[40.0.77.10.asn.rspamd.com:server fail];
+	RBL_VIRUSFREE_UNKNOWN_FAIL(0.00)[10.77.0.40:server fail];
+	RBL_SEM_FAIL(0.00)[10.77.0.40:server fail];
+	RCVD_IN_DNSWL_FAIL(0.00)[10.77.0.40:server fail];
+	DBL_FAIL(0.00)[legit.se-lab.test:server fail,sender-legit.se-lab.test:server fail,lab.test:server fail,partner-lab.test:server fail];
+	RCVD_COUNT_ZERO(0.00)[0];
+	SEM_URIBL_FRESH15_UNKNOWN_FAIL(0.00)[lab.test:server fail,partner-lab.test:server fail];
+	SURBL_MULTI_FAIL(0.00)[sender-legit.se-lab.test:server fail,legit.se-lab.test:server fail,lab.test:server fail,partner-lab.test:server fail]
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: A2F1B1DFCFE
+X-Spamd-Bar: /
+X-Rspamd-Action: no action
+
+Hello,
+
+This month's Partner Lab briefing covers the research workshop schedule and t=
+he spring collaboration fair.
+Read the full briefing: http://news.partner-lab.test/briefing/monthly
+
+Regards,
+Partner Lab News

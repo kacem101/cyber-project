@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074906; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=irPnwjl8p2eNPe9igDk2RG/NJHQSWC79MaqmgmldXLQ=;
+ b=RSAZHl0UbKalaytwG7xPaA51nFHyz9lTK2QBvDpwSmP79eJaA52I25WrZa8Vx8zgSNsEF
+ sQgo4AG6OW87Nta8G+nBtw1ovp8/GJDQdhyLgcyrrha725W4gb9QST+euOPlN+XEojWg5zG
+ gOhOmQKa0VJA76fN2S+aqQphkfDhTlnjgVve7HcA+fvebC8Ry7cK6jTva0xHen1bpsiw9aH
+ 3R0CROOjI6wWVJ4TGFFY4v+M8lzbP9/U1AUZsI5KWjrGSHqwHTM7NihJQecoq9gCtTv7x2s
+ 5Mxs6o5MR5qV99vd4s6E1ZLk3bEk5SDKgGRmHdkvX4h+Q+cU2UNKmzWVv8cw==
+From: ACME Lab Scheduling <scheduling@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Finance planning session
+Date: Tue, 22 Dec 2026 11:47:00 +0000
+Message-ID: <e3-test-0168@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear staff,
+
+You are invited to the Finance planning session. Please take a moment to revi=
+ew this update.
+Agenda: records retention notice.
+Joining notes: http://portal.acme-lab.test/calendar/records-retention-notice-=
+1023
+
+Best,
+ACME Lab Scheduling

@@ -1,0 +1,125 @@
+# Responder and Enforcement API share the locally built, imported image
+# se-soc-tools:local (stdlib-only Python services).
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: responder
+  namespace: soc
+  labels:
+    app: responder
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: responder
+  template:
+    metadata:
+      labels:
+        app: responder
+    spec:
+      containers:
+        - name: responder
+          image: se-soc-tools:local
+          imagePullPolicy: IfNotPresent
+          command: ["python", "/app/responder.py"]
+          env:
+            - name: LOKI_URL
+              value: http://loki.soc.svc.cluster.local:3100
+            - name: ENFORCEMENT_URL
+              value: http://enforcement.soc.svc.cluster.local:8080
+            - name: EVIDENCE_DIR
+              value: /evidence
+            - name: LOOKBACK_MINUTES
+              value: "15"
+          ports:
+            - name: http
+              containerPort: 8080
+          volumeMounts:
+            - name: action-evidence
+              mountPath: /evidence/raw/e6
+          resources:
+            requests:
+              cpu: 20m
+              memory: 32Mi
+            limits:
+              cpu: 100m
+              memory: 96Mi
+      volumes:
+        - name: action-evidence
+          hostPath:
+            path: /evidence/raw/e6
+            type: Directory
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: responder
+  namespace: soc
+  labels:
+    app: responder
+spec:
+  selector:
+    app: responder
+  ports:
+    - name: http
+      port: 8080
+      targetPort: 8080
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: enforcement
+  namespace: soc
+  labels:
+    app: enforcement
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: enforcement
+  template:
+    metadata:
+      labels:
+        app: enforcement
+    spec:
+      containers:
+        - name: enforcement
+          image: se-soc-tools:local
+          imagePullPolicy: IfNotPresent
+          command: ["python", "/app/enforcement.py"]
+          env:
+            - name: EVIDENCE_DIR
+              value: /evidence
+          ports:
+            - name: http
+              containerPort: 8080
+          volumeMounts:
+            - name: action-evidence
+              mountPath: /evidence/raw/e6
+          resources:
+            requests:
+              cpu: 20m
+              memory: 32Mi
+            limits:
+              cpu: 100m
+              memory: 96Mi
+      volumes:
+        - name: action-evidence
+          hostPath:
+            path: /evidence/raw/e6
+            type: Directory
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: enforcement
+  namespace: soc
+  labels:
+    app: enforcement
+spec:
+  selector:
+    app: enforcement
+  ports:
+    - name: http
+      port: 8080
+      targetPort: 8080

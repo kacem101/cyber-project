@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074909; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=CTKp0/wCOPg8Fc7UKCE5rD6WP+EqmMW9GvepzvudyJU=;
+ b=fNaAvL89O1+ustix33Y5aehaVVpxz2rILMExXRrzrYm5ZmLYodn5dCMfCXvdSPNvxGATk
+ OgHQFt97Ol2c1lb63r4YXusxVpMBR/p3CjAvJlwJrTxH3o06iBy7YoWLpTX8rzuMJpFd92u
+ h76ZDQjF1Mx/qrPYFXHX+5C1KqjF3yiQ0BeCoiZ6OPoPi8wBWfVpSDQp+mRubsPHT+sZFxb
+ kuIyqgtu4IkVtyJkZHyjTT5g1pXwVWa1Svl+BwR7Llb2xBvVKEQJGRYjzErLS+4ej1ZsgFz
+ uGXLMNW/CkpqxNjWrquoR48/5+cojokmnYSaCi0btm2U/xLyLqCcHCCBEYdA==
+From: ACME Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: IT notice: vendor onboarding checklist
+Date: Tue, 22 Dec 2026 14:18:00 +0000
+Message-ID: <e3-test-0319@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi colleagues,
+
+Please review before end of day.
+Please review the vendor onboarding checklist from the ACME Lab Billing team.
+Open the notice here: http://portal.acme-l4b.test/review/vendor-onboarding-ch=
+ecklist-3308
+
+Thank you,
+ACME Lab Billing

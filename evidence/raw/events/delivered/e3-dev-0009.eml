@@ -1,0 +1,64 @@
+Return-Path: <notices@acme-lab.test>
+Received: from mail.acme-lab.test (se-lab-mail-gateway.se-lab-net. [10.77.0.25])
+        by mailpit.se-lab.test (Mailpit) with SMTP
+        for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:19 +0000 (UTC)
+Received: from sim.se-lab.test (unknown [10.77.0.99])
+	by mail.acme-lab.test (Postfix) with ESMTP id E241F1E8166
+	for <inbox@acme-lab.test>; Thu, 24 Dec 2026 01:15:19 +0000 (UTC)
+Authentication-Results: mail.acme-lab.test;
+	dkim=fail ("headers rsa verify failed") header.d=acme-lab.test header.s=s1 header.b="V/ZSgR0N";
+	spf=fail (mail.acme-lab.test: domain of notices@acme-lab.test does not designate 10.77.0.99 as permitted sender) smtp.mailfrom=notices@acme-lab.test;
+	dmarc=fail reason="No valid SPF" header.from=acme-lab.test (policy=quarantine)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-lab.test;
+ i=@acme-lab.test; q=dns/txt; s=s1; t=1798074897; h=from : to : subject
+ : date : message-id : content-type : content-transfer-encoding :
+ mime-version : from; bh=4aqe4lkvqZQ2bFEm0ybzhI5g/Md8bLtcY+n1Ieqge+w=;
+ b=V/ZSgR0N5IxWWrkPjGIHCacO3elZdamWxT8jP4bTKkN517n3QHqJDgqPLYAoU1gnR+9RN
+ /Cuq6GcnQTH41WmtHR3V4y08OXvull46iMh7yxgdQCwqij8BoKy4+qPzVhdtCckYH6Y4qJ9
+ ZY7oWIZsAxv+Sgj5VzN2LTbXKzTggNFc4TWz1aMaAdPJAtzRpZWVP4Ds8zuDbXxWoHgb0/A
+ G2wFC5/eaYjVu/QWQQLfNqYKrzstE8tu0fR3S931vA0aG3sQnbgzOuh/Cnv6UaBxKMLy8cl
+ RwBU7dt2wxOChH24YVI5BeZ30BopCrDO10Fr3X+o4FXKOZch5dzK1uKfGOcg==
+From: ACME Lab Notices <notices@acme-lab.test>
+To: inbox@acme-lab.test
+Subject: Facilities briefing: lab safety handbook
+Date: Sun, 20 Dec 2026 09:08:00 +0000
+Message-ID: <e3-dev-0009@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+X-Spam-Status: No, score=8.00
+X-Spamd-Result: default: False [8.00 / 999.00];
+	VIOLATED_DIRECT_SPF(3.50)[];
+	DMARC_POLICY_QUARANTINE(1.50)[acme-lab.test : No valid SPF,quarantine];
+	DATE_IN_PAST(1.00)[88];
+	R_DKIM_REJECT(1.00)[acme-lab.test:s=s1];
+	R_SPF_FAIL(1.00)[-all];
+	MIME_GOOD(-0.10)[text/plain];
+	ONCE_RECEIVED(0.10)[];
+	TO_MATCH_ENVRCPT_ALL(0.00)[];
+	ASN_FAIL(0.00)[99.0.77.10.asn.rspamd.com:server fail];
+	FROM_HAS_DN(0.00)[];
+	ARC_NA(0.00)[];
+	MIME_TRACE(0.00)[0:+];
+	MISSING_XM_UA(0.00)[];
+	RCPT_COUNT_ONE(0.00)[1];
+	FROM_EQ_ENVFROM(0.00)[];
+	TO_DN_NONE(0.00)[];
+	TO_DOM_EQ_FROM_DOM(0.00)[];
+	RCVD_COUNT_ZERO(0.00)[0];
+	DKIM_TRACE(0.00)[acme-lab.test:-]
+X-Rspamd-Action: no action
+X-Rspamd-Server: rspamd.se-lab.test
+X-Rspamd-Queue-Id: E241F1E8166
+X-Spamd-Bar: ++++++++
+X-Spam-Level: ********
+
+Dear staff,
+
+No immediate action is required.
+A lab safety handbook has been posted for the Facilities team.
+Review it here: http://portal.acme-lab.test/policies/lab-safety-handbook-5759
+
+Thanks,
+ACME Lab Notices

@@ -1,0 +1,29 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=partner-lab.test;
+ i=@partner-lab.test; q=dns/txt; s=s1; t=1798074899; h=from : to :
+ subject : date : message-id : content-type : content-transfer-encoding
+ : mime-version : from;
+ bh=2TNWlHJ1THJkiguVuGpsF2zRYwpmONNN2oS5zn5dUqo=;
+ b=bclhSDWtJmtyjWU4Xj/VqYHhi9yX0A/g0fnOscbdUxV3S7+kYp1E+OxWzLKZnxL6r7MwB
+ tHbWwZbsQ56K+AskNMnBR00TKRikTSKHsLuDqymvu9cTTNA2ZLaxD02XQlPOLVLiEAGnFs2
+ ysiZxutO4/xssXTaNktzvNDdoLHO4UeIYb4zqT0G5HUUFWYKKtqRYyuJ9+Z++DFtbCQsCXy
+ FtPKXzlyHUI6PtWtMSZSNE9PX6iDlj1PWKe62g0y4oidLbw+p24m0p53QxDHYIIjQ5rR8wA
+ 3ldsE+1mYgHPPRGw4fD5RL1Xe4q6QDpkJz4UnFZNbDhhbhsVBHp5K8Rvq6gA==
+From: Partner Lab Billing <billing@partner-lab.test>
+To: inbox@acme-lab.test
+Subject: Billing update PL-217522 - Operations
+Date: Sun, 20 Dec 2026 11:15:00 +0000
+Message-ID: <e3-dev-0136@lab.test>
+X-Lab-Simulation: authorized-academic-lab-benign
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello team,
+
+No immediate action is required.
+Here is the summary for invoice PL-217522 covering the Operations account and=
+ the lab safety handbook.
+Online copy: http://billing.partner-lab.test/invoices/PL-217522
+
+Best,
+Partner Lab Billing
