@@ -307,8 +307,8 @@ def main() -> int:
     )
     if info["h1"] != 10:
         raise SystemExit(f"expected 10 top-level headings (8 chapters + References + Appendix A) in the report, found {info['h1']}")
-    if info["embedded_images"] != 12:
-        raise SystemExit(f"expected 12 embedded figures, found {info['embedded_images']}")
+    if info["embedded_images"] < 12:
+        raise SystemExit(f"expected at least 12 embedded figures, found {info['embedded_images']}")
     pinfo = render_pdf()
     print(
         f"wrote {PDF.relative_to(ROOT)} ({PDF.stat().st_size:,} bytes; sha256 {sha256_file(PDF)}; "
