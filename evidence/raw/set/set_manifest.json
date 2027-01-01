@@ -1,0 +1,85 @@
+{
+  "generated_at_utc": "2027-01-01T12:59:56Z",
+  "networking_mode": "WSL2 mirrored",
+  "captured_count": 7,
+  "total_expected": 7,
+  "captures": [
+    {
+      "index": "1",
+      "filename": "set_01_os_release_setoolkit.png",
+      "shows": "Kali release (`/etc/os-release`) and `which setoolkit`",
+      "step": "§4.1 verification",
+      "placeholder": "[SCREENSHOT: Kali (WSL2) verification — cat /etc/os-release showing the Kali release and which setoolkit confirming the installed SET package]",
+      "status": "captured",
+      "timestamp_utc": "2027-01-01T12:37:42Z",
+      "sha256": "31fff37bb50bdf1e799cc613c7e29aa81c411c3bf924c5a03e8277835d94f1e0",
+      "bytes": 52726
+    },
+    {
+      "index": "2",
+      "filename": "set_02_main_menu.png",
+      "shows": "SET main menu after terms-of-service acceptance, version banner",
+      "step": "`setoolkit` launch, ToS `y`",
+      "placeholder": "[SCREENSHOT: SET main menu in the Kali (WSL2) console after accepting the terms of service, showing the version banner and the top-level menu entries]",
+      "status": "captured",
+      "timestamp_utc": "2027-01-01T12:39:34Z",
+      "sha256": "632c15cd509438aa8734111f07f743b69eeeae34127a23572df81a1c34ac7e6a",
+      "bytes": 101862
+    },
+    {
+      "index": "3",
+      "filename": "set_03_harvester_path.png",
+      "shows": "Credential-harvester menu path and port-80 listener",
+      "step": "1 -> 2 -> 3 -> 2",
+      "placeholder": "[SCREENSHOT: SET terminal showing the credential-harvester menu path (1 -> 2 -> 3 -> 2) and the site-cloner listener running on port 80]",
+      "status": "captured",
+      "timestamp_utc": "2027-01-01T12:45:58Z",
+      "sha256": "72dc7e849d019ca1246bee897d690bb804b4d73d4c5cdb58d745fc391c3a515e",
+      "bytes": 109675
+    },
+    {
+      "index": "4",
+      "filename": "set_04_cloned_page_browser.png",
+      "shows": "Cloned login page at `http://localhost` in the Windows browser",
+      "step": "§4.3 step 4",
+      "placeholder": "[SCREENSHOT: cloned login page at http://localhost in the Windows browser (WSL2 mirrored networking)]",
+      "status": "captured",
+      "timestamp_utc": "2027-01-01T12:47:09Z",
+      "sha256": "8ac31a34629ac2581fe47c451bf98cecd872e4d7f3c0c0c08b45bbff16ce6012",
+      "bytes": 17353
+    },
+    {
+      "index": "5",
+      "filename": "set_05_captured_credentials.png",
+      "shows": "SET terminal showing the captured submission",
+      "step": "§4.3 step 5",
+      "placeholder": "[SCREENSHOT: SET terminal showing the captured test submission (synthetic test credentials only)]",
+      "status": "captured",
+      "timestamp_utc": "2027-01-01T12:48:44Z",
+      "sha256": "21314a18754201846a18530467034349bc1f20faa41d17f4e5be5711fab7d92b",
+      "bytes": 23530
+    },
+    {
+      "index": "6",
+      "filename": "set_06_phish_template.png",
+      "shows": "Spear-phishing menu path and generated email template",
+      "step": "1 -> 1, benign path",
+      "placeholder": "[SCREENSHOT: SET terminal showing the spear-phishing menu path and the generated email template (attacker@test.local -> victim@test.local, local targets only)]",
+      "status": "captured",
+      "timestamp_utc": "2027-01-01T12:57:54Z",
+      "sha256": "a4b9a4c42cab4750353a44306ff8c8b134d8e6d5489dc2349d84fd9063231269",
+      "bytes": 53207
+    },
+    {
+      "index": "7",
+      "filename": "set_07_smtp_debug_output.png",
+      "shows": "Debug SMTP server output for the delivery attempt",
+      "step": "§4.4 step 4",
+      "placeholder": "[SCREENSHOT: local SMTP debug-server output showing the delivery attempt to victim@test.local (loopback only)]",
+      "status": "captured",
+      "timestamp_utc": "2027-01-01T12:58:50Z",
+      "sha256": "f860d7a8e01d2a6dbe330f5c3e7950c794614938bbc8f5affb0637873130599c",
+      "bytes": 106378
+    }
+  ]
+}

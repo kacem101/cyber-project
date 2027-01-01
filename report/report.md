@@ -138,7 +138,7 @@ The prerequisites used by this project go beyond the package requirements, becau
 
 **Authorization status (important).** The rules of engagement that governed the executed experimental program (E1–E7, chapter 7) explicitly prohibited operational offensive tooling, and SET was not installed, configured, or operated during that program (§5.4). The two demonstrations specified in §4.3 and §4.4 are a separate component of the merged assignment that requires its own supervised session under the same isolation regime; they are specified here in full but have **not yet been executed** at submission time, so the exact Kali release and SET package version are recorded from the launch banner and are deliberately not stated here. Every screenshot the demonstrations will produce is left as a visible `[SCREENSHOT: ...]` placeholder below — none is invented, described as captured, or synthesized.
 
-[SCREENSHOT: Kali (WSL2) verification — cat /etc/os-release showing the Kali release and which setoolkit confirming the installed SET package]
+![Kali (WSL2) verification — cat /etc/os-release showing the Kali release and which setoolkit confirming the installed SET package](../evidence/screenshots/set_01_os_release_setoolkit.png)
 
 ## 4.2 Documented architecture and menu structure
 
@@ -146,7 +146,7 @@ At a high level, SET's publicly documented architecture is organized into attack
 
 SET is organized as a menu-driven console application rather than a single command, reflecting its purpose as a scaffold for many distinct attack-simulation modules rather than one fixed procedure. After launch, the documented top-level menu presents numbered entries of the form: 1) Social-Engineering Attacks, 2) Fast-Track Penetration Testing, 3) Third Party Modules, 4) Update the Social-Engineer Toolkit, 5) Update SET configuration, and 6) Help, credits, and about [6]. The Social-Engineering Attacks collection contains the vector groups relevant to this report — spear-phishing/email delivery and the web-attack vectors that include page cloning — each of which then walks the operator through the collect-parameters → generate-artifact → start-listener pattern described above. The features this report relies on for its demonstrations are exactly two: the page-cloning scaffolding of the web-attack vectors and the email-delivery module of the spear-phishing vector; infectious media and third-party exploitation-framework integration are documented features but are out of scope here (§1.4).
 
-[SCREENSHOT: SET main menu in the Kali (WSL2) console after accepting the terms of service, showing the version banner and the top-level menu entries]
+![SET main menu in the Kali (WSL2) console after accepting the terms of service, showing the version banner and the top-level menu entries](../evidence/screenshots/set_02_main_menu.png)
 
 ## 4.3 Practical demonstration 1: website cloning with the credential harvester (Kali/WSL2)
 
@@ -164,11 +164,11 @@ SET is organized as a menu-driven console application rather than a single comma
 4. From the Windows browser, open `http://localhost`, inspect the served page, and submit the synthetic test credentials created for the exercise — a non-real username/password pair used nowhere else.
 5. Return to the SET terminal, read the captured-submission record, stop the listener, and close the session with the sign-off of §4.1.
 
-[SCREENSHOT: SET terminal showing the credential-harvester menu path (1 -> 2 -> 3 -> 2) and the site-cloner listener running on port 80]
+![SET terminal showing the credential-harvester menu path (1 -> 2 -> 3 -> 2) and the site-cloner listener running on port 80](../evidence/screenshots/set_03_harvester_path.png)
 
-[SCREENSHOT: cloned login page at http://localhost in the Windows browser (WSL2 mirrored networking)]
+![cloned login page at http://localhost in the Windows browser (WSL2 mirrored networking)](../evidence/screenshots/set_04_cloned_page_browser.png)
 
-[SCREENSHOT: SET terminal showing the captured test submission (synthetic test credentials only)]
+![SET terminal showing the captured test submission (synthetic test credentials only)](../evidence/screenshots/set_05_captured_credentials.png)
 
 **Expected result and what a defender should look for.** When executed, the demonstration is expected to show SET reproducing the dummy page's front-end — its markup and referenced assets — under its own listener, and recording the submitted synthetic values in the SET terminal: the same collect-parameters → generate-artifact → listener pattern of §4.2 applied to a two-input page, in minutes and with no exploit code. The defensive reading follows §4.2's architecture: cloning any page's front-end is a low-barrier operation, so defenders should not rely on visual fidelity as a signal — what matters is where a form posts (here the harvester's `127.0.0.1` POST-back; on a real look-alike, a domain the user does not own), the absence of the genuine service's backend behavior and certificate details, and the network controls (egress filtering, DNS filtering) that make an off-host listener unreachable in any real deployment. Any credential entered on such a page must be treated as compromised, which is why phishing-resistant multi-factor authentication (§8.2, R4) reduces the value of a captured password.
 
@@ -188,9 +188,9 @@ SET is organized as a menu-driven console application rather than a single comma
 4. Attempt delivery with `localhost` as the SMTP host; the debug server's terminal output prints the generated message, which is documented (subject, body, and any link field) for the evidence manifest of §4.6.
 5. Stop the debug server and the SET session; record the generated template verbatim.
 
-[SCREENSHOT: SET terminal showing the spear-phishing menu path and the generated email template (attacker@test.local -> victim@test.local, local targets only)]
+![SET terminal showing the spear-phishing menu path and the generated email template (attacker@test.local -> victim@test.local, local targets only)](../evidence/screenshots/set_06_phish_template.png)
 
-[SCREENSHOT: local SMTP debug-server output showing the delivery attempt to victim@test.local (loopback only)]
+![local SMTP debug-server output showing the delivery attempt to victim@test.local (loopback only)](../evidence/screenshots/set_07_smtp_debug_output.png)
 
 **Expected result and what a defender should look for.** When executed, the demonstration is expected to show the full artifact chain on one host: an operator-authored message between synthetic addresses, delivered only to the debug server, whose terminal output documents exactly what a target would have received. The defensive reading follows §4.2 and is quantified by this project's experiments: because SET emails are authored by the operator rather than pulled from a compromised legitimate mail server, header-level authentication (SPF, DKIM, DMARC) is disproportionately effective against *directly spoofed* senders of this class [6] — E2 quarantined every direct-spoof and forged-signature case (§7.5) — but authentication is structurally blind to a look-alike domain that publishes its own valid SPF/DKIM/DMARC or to a compromised legitimate account (E2 Case D, E3 families P3/P4, §7.5–§7.6), which is why display-name, link-host, and look-alike-domain policy layers are required in addition (§8.2, R1/R2).
 
@@ -206,13 +206,13 @@ The demonstration session records its evidence in a manifest with one row per ca
 
 | # | Capture (filename pattern) | Shows | Menu path / step | UTC timestamp | SHA-256 |
 |---|---|---|---|---|---|
-| 1 | `set_01_os_release_setoolkit.png` | Kali release (`/etc/os-release`) and `which setoolkit` | §4.1 verification | pending capture | pending capture |
-| 2 | `set_02_main_menu.png` | SET main menu after terms-of-service acceptance, version banner | `setoolkit` launch, ToS `y` | pending capture | pending capture |
-| 3 | `set_03_harvester_path.png` | Credential-harvester menu path and port-80 listener | 1 -> 2 -> 3 -> 2 | pending capture | pending capture |
-| 4 | `set_04_cloned_page_browser.png` | Cloned login page at `http://localhost` in the Windows browser | §4.3 step 4 | pending capture | pending capture |
-| 5 | `set_05_captured_credentials.png` | SET terminal showing the captured submission | §4.3 step 5 | pending capture | pending capture |
-| 6 | `set_06_phish_template.png` | Spear-phishing menu path and generated email template | 1 -> 1, benign path | pending capture | pending capture |
-| 7 | `set_07_smtp_debug_output.png` | Debug SMTP server output for the delivery attempt | §4.4 step 4 | pending capture | pending capture |
+| 1 | `set_01_os_release_setoolkit.png` | Kali release (`/etc/os-release`) and `which setoolkit` | §4.1 verification | `2027-01-01T12:37:42Z` | `31fff37bb50bdf1e799cc613c7e29aa81c411c3bf924c5a03e8277835d94f1e0` |
+| 2 | `set_02_main_menu.png` | SET main menu after terms-of-service acceptance, version banner | `setoolkit` launch, ToS `y` | `2027-01-01T12:39:34Z` | `632c15cd509438aa8734111f07f743b69eeeae34127a23572df81a1c34ac7e6a` |
+| 3 | `set_03_harvester_path.png` | Credential-harvester menu path and port-80 listener | 1 -> 2 -> 3 -> 2 | `2027-01-01T12:45:58Z` | `72dc7e849d019ca1246bee897d690bb804b4d73d4c5cdb58d745fc391c3a515e` |
+| 4 | `set_04_cloned_page_browser.png` | Cloned login page at `http://localhost` in the Windows browser | §4.3 step 4 | `2027-01-01T12:47:09Z` | `8ac31a34629ac2581fe47c451bf98cecd872e4d7f3c0c0c08b45bbff16ce6012` |
+| 5 | `set_05_captured_credentials.png` | SET terminal showing the captured submission | §4.3 step 5 | `2027-01-01T12:48:44Z` | `21314a18754201846a18530467034349bc1f20faa41d17f4e5be5711fab7d92b` |
+| 6 | `set_06_phish_template.png` | Spear-phishing menu path and generated email template | 1 -> 1, benign path | `2027-01-01T12:57:54Z` | `a4b9a4c42cab4750353a44306ff8c8b134d8e6d5489dc2349d84fd9063231269` |
+| 7 | `set_07_smtp_debug_output.png` | Debug SMTP server output for the delivery attempt | §4.4 step 4 | `2027-01-01T12:58:50Z` | `f860d7a8e01d2a6dbe330f5c3e7950c794614938bbc8f5affb0637873130599c` |
 
 One further manifest row records the captured-submission artifact of §4.3 step 5 (if SET writes it to disk): its filename, byte size, and SHA-256, with the synthetic-credentials-only check (no real credential ever appears). The manifest is completed during the supervised session and added to the evidence pack under the same payload-proof rule as Appendix A.
 
@@ -325,7 +325,7 @@ The environment baseline was captured before lab construction (`evidence/raw/env
 | Helm | v4.3.3+gcd79a89 |
 | Python | Python 3.10.10 |
 | Node.js | v22.15.0 |
-| Pandoc | pandoc 3.1.11.1 |
+| Pandoc | pandoc.EXE 3.6.2 |
 | Report PDF renderer | Playwright (headless Chromium print-to-PDF) |
 | Lab container images | coredns/coredns:1.11.3; rspamd/rspamd:latest; axllent/mailpit:v1.21.7; se-lab-gateway:local; se-lab-tools:local; se-lab-browser-capture:local |
 | SOC images | grafana/loki:3.3.2; grafana/alloy:v1.5.1; prom/alertmanager:v0.27.0; grafana/grafana:11.4.0; se-soc-tools:local; busybox:1.36 |
@@ -341,16 +341,16 @@ The environment baseline was captured before lab construction (`evidence/raw/env
 | E6 | 58 |
 | REPORT | 28 |
 | E2 | 23 |
+| LAB | 16 |
 | E1 | 14 |
 | E5 | 14 |
 | E2/E3 | 12 |
 | E4 | 7 |
 | E1/E2/E3 | 5 |
 | E2/E3/E6 | 5 |
-| LAB | 5 |
-| PROGRAM | 4 |
+| PROGRAM | 5 |
+| PROTOCOL | 4 |
 | E7 | 3 |
-| PROTOCOL | 3 |
 | E2-E6 | 2 |
 | E2/E5/E6 | 2 |
 | E3/E6 | 1 |
@@ -361,14 +361,14 @@ The environment baseline was captured before lab construction (`evidence/raw/env
 |---|---:|
 | raw_artifact | 813 |
 | raw_delivered_eml | 813 |
-| raw | 42 |
+| raw | 44 |
 | analysis | 19 |
+| screenshot | 16 |
 | lab_config | 15 |
 | report | 14 |
+| script | 13 |
 | figure | 12 |
-| script | 11 |
 | lab_code | 10 |
-| screenshot | 9 |
 | k3s_manifest | 8 |
 | raw_snapshot | 8 |
 | analysis_script | 7 |
@@ -376,9 +376,10 @@ The environment baseline was captured before lab construction (`evidence/raw/env
 | k3s_code | 3 |
 | protocol | 3 |
 | transcript_snapshot | 3 |
+| doc | 2 |
+| test | 2 |
 | transcript | 2 |
 | analysis_doc | 1 |
-| doc | 1 |
 | figure_manifest | 1 |
 | lab_script | 1 |
 | plan | 1 |
@@ -387,17 +388,16 @@ The environment baseline was captured before lab construction (`evidence/raw/env
 | report_style | 1 |
 | screenshot_archive | 1 |
 | source_document | 1 |
-| test | 1 |
 | tracker | 1 |
 
 | Anchor document | SHA-256 | Bytes |
 |---|---|---|
 | Source PDF (`Social_Engineering_Report.pdf`) | `a4aeafd0b6c34f19556ab7e10cede1470be5ad15db7cd8bba901ce864492b8c9` | 210,869 |
-| Experiment protocol v1.0 (`docs/experiment-protocol.md`) | `e6cd036e81e894726ba51d7cec3f63fcc00c59290367d1fcf5b8a9fb733d5df4` | 25,032 |
-| Rules of engagement v1.0 (`docs/rules-of-engagement.md`) | `de9b52a5eef1c68cc6339c453be3248341141fb22a87885282844e897377e28f` | 6,528 |
-| Source audit (`docs/source-audit.md`) | `7fd1e6e231f9f644e5329d0e1b8f00ac97203b4203aaa5f943452bf91d136158` | 8,632 |
+| Experiment protocol v1.0 (`docs/experiment-protocol.md`) | `651e3a45b885051e468802b21ff5b7f265e011dbc6d40cf9ea8f46b13769029f` | 25,436 |
+| Rules of engagement v1.0 (`docs/rules-of-engagement.md`) | `44370390e4345405b30f9bd4e9415ec89ec1e151d95dfd55f174a06a55409cf9` | 6,622 |
+| Source audit (`docs/source-audit.md`) | `950d5f955ea4c622ecc3c0adafa4b2d4b38b9c48ec6be36cab4b7fdb047821e4` | 8,745 |
 | Frozen E3 thresholds (`evidence/raw/e3/thresholds.json`) | `a85121938244f7a235387333c8eb4ee21e976e41ade5ffb98db274289dce6a39` | 3,575 |
-| Report figures manifest (`report/figures/manifest.json`) | `10c8ad4c14a1b8ef8a63aaf76c806fd15d5374380431c8f58cca4da6226cc051` | 4,991 |
+| Report figures manifest (`report/figures/manifest.json`) | `dba3d167512f2a43c782d260677347f324d3ea58443497f9a0470c94021df45b` | 5,109 |
 
 ## 5.10 Automated verification and build provenance
 
