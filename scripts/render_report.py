@@ -82,12 +82,13 @@ COVER = """\
     </div>
   </div>
   <dl class="cover-meta">
-    <div><dt>Case ref</dt><dd>SEL-2026 &middot; E1&ndash;E7 &middot; complete</dd></div>
-    <div><dt>Date</dt><dd>25 December 2026 (experimental program frozen 24 December 2026)</dd></div>
-    <div><dt>Program</dt><dd>Protocol v1.0 frozen before any experiment was executed; merged from two authors&rsquo; components (ch. 1.4)</dd></div>
-    <div><dt>Environment</dt><dd>Docker Compose lab <code>se-lab</code> + k3d cluster <code>se-soc</code>, single host, internal-only networks</dd></div>
-    <div><dt>Scope</dt><dd>Synthetic <code>.test</code> domains only; no real users, brands, or credentials; no malware or credential capture</dd></div>
-    <div><dt>Evidence</dt><dd><code>evidence/manifest.json</code> &mdash; full SHA-256 inventory of the delivered tree</dd></div>
+    <div><dt>Case ref</dt><dd>SEL-2026 &middot; E1&ndash;E7 + SET</dd></div>
+    <div><dt>Date</dt><dd>1 January 2027 (E1&ndash;E7 frozen 24 December 2026)</dd></div>
+    <div><dt>Team</dt><dd>Medjitna Belkacem; Yakoubi Ahmed Mounssif; Harnane Sami Youcef; Cherfaoui Abderahim; Reffas Chouaib; Bekkas Yahia Abdeldjalil</dd></div>
+    <div><dt>Program</dt><dd>Protocol v1.0 frozen before E1&ndash;E7 execution; merged with Kali/WSL2 SET session (1 January 2027, ch. 4)</dd></div>
+    <div><dt>Environment</dt><dd>Docker Compose lab <code>se-lab</code> + k3d cluster <code>se-soc</code> + Kali WSL2 mirrored (<code>setoolkit</code> 8.1.3)</dd></div>
+    <div><dt>Scope</dt><dd>Synthetic <code>.test</code> domains and loopback only; no real users, brands, or credentials; no malware</dd></div>
+    <div><dt>Evidence</dt><dd><code>evidence/manifest.json</code> &amp; <code>evidence/raw/set/set_manifest.json</code></dd></div>
   </dl>
   <ul class="cover-tags">
     <li data-n="E1">Isolation</li>
@@ -309,6 +310,9 @@ def main() -> int:
         raise SystemExit(f"expected 10 top-level headings (8 chapters + References + Appendix A) in the report, found {info['h1']}")
     if info["embedded_images"] < 12:
         raise SystemExit(f"expected at least 12 embedded figures, found {info['embedded_images']}")
+    if "--html-only" in sys.argv[1:]:
+        print("skipping report/report.pdf (--html-only); final deliverable is report/casefile.pdf")
+        return 0
     pinfo = render_pdf()
     print(
         f"wrote {PDF.relative_to(ROOT)} ({PDF.stat().st_size:,} bytes; sha256 {sha256_file(PDF)}; "
